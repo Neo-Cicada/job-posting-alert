@@ -17,6 +17,8 @@ sources:
   remoteok: true
   weworkremotely: true
   jsearch: true # needs the JSEARCH_API_KEY secret
+  himalayas: true # remote jobs open to the Philippines; fetched every 3 hours
+  jobicy: true # remote jobs worldwide; fetched every 2 hours
 
 # JSearch finds jobs located in this country (posts from LinkedIn, Indeed,
 # JobStreet and others). It uses one request per job title per fetch, so the

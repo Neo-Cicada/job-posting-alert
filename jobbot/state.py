@@ -10,6 +10,8 @@ from pathlib import Path
 from .models import Job
 
 SEEN_TTL = timedelta(days=7)
+RECENT_TTL = timedelta(days=14)
+RECENT_MAX = 100
 
 
 class State:
@@ -22,6 +24,14 @@ class State:
         self.last_fetch: dict[str, str] = dict(data.get("last_fetch", {}))  # source -> ISO time
         # Telegram chat id -> ISO time joined. Chat ids only; no names are stored.
         self.subscribers: dict[str, str] = dict(data.get("subscribers", {}))
+        # New subscribers who have not had their first batch of jobs yet.
+        self.welcome_pending: list[str] = list(data.get("welcome_pending", []))
+        # Matching jobs from the last 14 days, kept so a new subscriber can be
+        # sent recent jobs straight away. job id -> job
+        self.recent: dict[str, Job] = {
+            j["id"]: Job.from_dict(j) for j in data.get("recent", [])
+        }
+        self.just_sent: list[str] = []  # job ids sent in this run; not saved
 
     @classmethod
     def load(cls, path: Path) -> "State":
@@ -33,9 +43,11 @@ class State:
         data = {
             "initialized": self.initialized,
             "subscribers": dict(sorted(self.subscribers.items())),
+            "welcome_pending": self.welcome_pending,
             "failures": dict(sorted(self.failures.items())),
             "last_fetch": dict(sorted(self.last_fetch.items())),
             "pending": [j.to_dict() for j in self.pending],
+            "recent": [j.to_dict() for j in self.recent_jobs()],
             "seen": dict(sorted(self.seen.items())),
         }
         path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -45,9 +57,24 @@ class State:
 
     def subscribe(self, chat_id: str, now: datetime) -> None:
         self.subscribers.setdefault(str(chat_id), now.isoformat())
+        if str(chat_id) not in self.welcome_pending:
+            self.welcome_pending.append(str(chat_id))
 
     def unsubscribe(self, chat_id: str) -> None:
         self.subscribers.pop(str(chat_id), None)
+        if str(chat_id) in self.welcome_pending:
+            self.welcome_pending.remove(str(chat_id))
+
+    def recent_jobs(self) -> list[Job]:
+        """Newest first."""
+        return sorted(self.recent.values(), key=lambda j: j.posted_at, reverse=True)
+
+    def remember_recent(self, jobs: list[Job], now: datetime) -> None:
+        for job in jobs:
+            self.recent[job.id] = job
+        cutoff = now - RECENT_TTL
+        kept = [j for j in self.recent_jobs() if j.posted_at >= cutoff][:RECENT_MAX]
+        self.recent = {j.id: j for j in kept}
 
     def is_known(self, job_id: str) -> bool:
         return job_id in self.seen or any(j.id == job_id for j in self.pending)

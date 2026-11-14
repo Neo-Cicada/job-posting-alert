@@ -157,8 +157,9 @@ def handle_command(
             return "This bot needs an invite code. Send: /start <code>", False
         state.subscribe(chat_id, now)
         return (
-            "You are subscribed. New matching jobs are checked every hour, and "
-            "commands are answered on the next hourly check.\n\n"
+            "You are subscribed. You will get a few recent jobs now, then new "
+            "matching jobs as they are posted (checked every hour). Commands are "
+            "answered on the next hourly check.\n\n"
             + _titles_text(config) + "\n\n" + esc(USAGE)
         ), False
 

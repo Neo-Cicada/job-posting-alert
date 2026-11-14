@@ -15,12 +15,14 @@ from __future__ import annotations
 
 import requests
 
-from . import jsearch, remoteok, weworkremotely
+from . import himalayas, jobicy, jsearch, remoteok, weworkremotely
 
 SOURCES = {
     "remoteok": remoteok,
     "weworkremotely": weworkremotely,
     "jsearch": jsearch,
+    "himalayas": himalayas,
+    "jobicy": jobicy,
 }
 
 USER_AGENT = "job-alert-bot/1.0 (personal hourly job alert script)"

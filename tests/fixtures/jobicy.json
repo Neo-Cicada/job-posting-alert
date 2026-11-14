@@ -1,0 +1,103 @@
+{
+ "apiVersion": "2.2.19",
+ "jobCount": 8,
+ "jobs": [
+  {
+   "id": 162073,
+   "url": "https://jobicy.com/jobs/162073-outbound-growth-associate",
+   "jobTitle": "Outbound Growth Associate",
+   "companyName": "SmithRx",
+   "jobGeo": "USA",
+   "pubDate": "2026-11-13T18:54:39+00:00",
+   "salaryMin": 80800,
+   "salaryMax": 114000,
+   "salaryCurrency": "USD",
+   "salaryPeriod": "yearly"
+  },
+  {
+   "id": 162076,
+   "url": "https://jobicy.com/jobs/162076-head-of-risk",
+   "jobTitle": "Head of Risk",
+   "companyName": "Keyrock",
+   "jobGeo": "Belgium,  France,  Germany,  Netherlands,  Poland,  Portugal,  Spain,  Switzerland,  UK",
+   "pubDate": "2026-11-13T18:54:31+00:00",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryCurrency": null,
+   "salaryPeriod": null
+  },
+  {
+   "id": 162071,
+   "url": "https://jobicy.com/jobs/162071-compliance-officer-mlro-switzerland-liechtenstein",
+   "jobTitle": "Compliance Officer / MLRO Switzerland & Liechtenstein",
+   "companyName": "Keyrock",
+   "jobGeo": "Switzerland",
+   "pubDate": "2026-11-13T18:54:24+00:00",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryCurrency": null,
+   "salaryPeriod": null
+  },
+  {
+   "id": 162054,
+   "url": "https://jobicy.com/jobs/162054-marketing-and-commercial-specialist-canada",
+   "jobTitle": "Marketing and Commercial Specialist (Canada)",
+   "companyName": "Who Gives A Crap",
+   "jobGeo": "Canada",
+   "pubDate": "2026-11-13T15:47:55+00:00",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryCurrency": null,
+   "salaryPeriod": null
+  },
+  {
+   "id": 162050,
+   "url": "https://jobicy.com/jobs/162050-marketing-manager-3",
+   "jobTitle": "Marketing Manager",
+   "companyName": "Tenable",
+   "jobGeo": "UAE",
+   "pubDate": "2026-11-13T15:47:50+00:00",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryCurrency": null,
+   "salaryPeriod": null
+  },
+  {
+   "id": 161954,
+   "url": "https://jobicy.com/jobs/161954-payroll-coordinator-6-months-ftc",
+   "jobTitle": "Payroll Coordinator (6 Months FTC)",
+   "companyName": "Who Gives A Crap",
+   "jobGeo": "Philippines",
+   "pubDate": "2026-11-13T15:04:15+00:00",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryCurrency": null,
+   "salaryPeriod": null
+  },
+  {
+   "id": 161952,
+   "url": "https://jobicy.com/jobs/161952-field-intelligence-analyst-tokyo",
+   "jobTitle": "Field Intelligence Analyst (Tokyo)",
+   "companyName": "Sayari",
+   "jobGeo": "Japan",
+   "pubDate": "2026-11-13T15:03:53+00:00",
+   "salaryMin": 7800000,
+   "salaryMax": 11900000,
+   "salaryCurrency": "USD",
+   "salaryPeriod": "yearly"
+  },
+  {
+   "id": 161951,
+   "url": "https://jobicy.com/jobs/161951-senior-sales-associate-api-l3",
+   "jobTitle": "Senior Sales Associate, API (L3)",
+   "companyName": "CoinGecko",
+   "jobGeo": "Malaysia",
+   "pubDate": "2026-11-13T15:03:29+00:00",
+   "salaryMin": 89048,
+   "salaryMax": 136864,
+   "salaryCurrency": "MYR",
+   "salaryPeriod": "yearly"
+  }
+ ],
+ "success": true
+}

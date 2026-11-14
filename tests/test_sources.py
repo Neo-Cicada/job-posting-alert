@@ -4,7 +4,7 @@ import json
 from datetime import datetime, timezone
 
 from jobbot.matching import is_recent, region_allowed
-from jobbot.sources import SOURCES, jsearch, remoteok, weworkremotely
+from jobbot.sources import SOURCES, himalayas, jobicy, jsearch, remoteok, weworkremotely
 
 from .conftest import FIXTURES
 
@@ -147,3 +147,52 @@ def test_jsearch_interval_fits_the_monthly_quota():
         hours = jsearch.min_interval_hours(config)
         assert (24 * 31 / hours) * titles <= 200
     assert jsearch.min_interval_hours({"job_titles": ["a", "b"]}) == 9
+
+
+# --- Himalayas --------------------------------------------------------------
+
+def test_himalayas_parse():
+    jobs = himalayas.parse((FIXTURES / "himalayas.json").read_text())
+    assert len(jobs) == 13
+    job = jobs[3]
+    assert job.title == "Virtual Assistant (Property Management)"
+    assert job.company == "Remote VA"
+    assert job.location == "Philippines"
+    assert job.posted_at == datetime.fromtimestamp(1794602013, tz=timezone.utc)
+    assert job.url.startswith("https://himalayas.app/")  # their terms: use applicationLink
+    assert job.id.startswith("himalayas:https://himalayas.app/companies/")
+    assert job.source == "Himalayas"
+    assert jobs[7].pay == "USD 2,000–3,000/mo"
+    assert jobs[5].pay == "USD 560/fortnightly"
+
+
+def test_himalayas_location_and_region_rule():
+    assert himalayas._location([]) == "Worldwide"
+    assert himalayas._location(["Japan", "Malaysia", "Philippines"]) == "Philippines, Japan, Malaysia"
+    long_list = ["American Samoa", "Australia", "Bangladesh", "Fiji", "Philippines"]
+    assert himalayas._location(long_list) == "Philippines, American Samoa, Australia (+2 others)"
+    jobs = himalayas.parse((FIXTURES / "himalayas.json").read_text())
+    dropped = {j.location for j in jobs if not region_allowed(j, allow_unstated=False)}
+    assert dropped == {"Brazil", "United States"}
+
+
+# --- Jobicy -----------------------------------------------------------------
+
+def test_jobicy_parse():
+    jobs = jobicy.parse((FIXTURES / "jobicy.json").read_text())
+    assert len(jobs) == 8
+    job = jobs[0]
+    assert job.id == "jobicy:162073"
+    assert job.title == "Outbound Growth Associate"
+    assert job.company == "SmithRx"
+    assert job.location == "USA"
+    assert job.pay == "USD 80,800–114,000/yr"
+    assert job.posted_at == datetime(2026, 11, 13, 18, 54, 39, tzinfo=timezone.utc)
+    assert job.url == "https://jobicy.com/jobs/162073-outbound-growth-associate"
+    assert job.source == "Jobicy"
+
+
+def test_jobicy_region_rule_on_real_data():
+    jobs = jobicy.parse((FIXTURES / "jobicy.json").read_text())
+    allowed = {j.location for j in jobs if region_allowed(j, allow_unstated=False)}
+    assert allowed == {"Philippines"}

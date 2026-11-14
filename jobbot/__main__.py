@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .config import load_config, save_config
-from .matching import job_matches, title_matches
+from .matching import job_matches, region_allowed, title_matches
 from .models import Job
 from .sources import SOURCES
 from .state import State
@@ -21,6 +21,7 @@ log = logging.getLogger("jobbot")
 
 MAX_PER_RUN = 20
 FIRST_RUN_LIMIT = 10
+WELCOME_LIMIT = 10  # jobs a new subscriber gets straight away
 FAILURES_BEFORE_WARNING = 3
 
 
@@ -121,6 +122,7 @@ def deliver(queue: list[Job], telegram: Telegram, state: State, now: datetime, p
             held_back.insert(0, job)
             continue
         state.mark_seen(job.id, now)
+        state.just_sent.append(job.id)
         sent += 1
         time.sleep(pause)  # at most about one message a second per chat
     state.pending = held_back
@@ -128,6 +130,40 @@ def deliver(queue: list[Job], telegram: Telegram, state: State, now: datetime, p
     if len(queue) > MAX_PER_RUN:
         over = len(queue) - MAX_PER_RUN
         broadcast(telegram, state, f"{over} more matching jobs held back; they will be sent on the next run.")
+
+
+def _matches_now(job: Job, config) -> bool:
+    return title_matches(job.title, config["job_titles"], config["exclude"]) and region_allowed(
+        job, config["allow_unstated_region"]
+    )
+
+
+def send_welcomes(telegram: Telegram, config, state: State, now: datetime, pause: float = 1.0) -> None:
+    """Send each new subscriber the most recent matching jobs, so they get
+    something right away. Unlike regular alerts these can be older than 24
+    hours (up to 14 days); each message shows how long ago it was posted."""
+    for chat_id in list(state.welcome_pending):
+        state.welcome_pending.remove(chat_id)
+        if not state.is_subscribed(chat_id):
+            continue
+        already = len(state.just_sent)  # jobs this person just got as regular alerts
+        jobs = [j for j in state.recent_jobs() if j.id not in state.just_sent and _matches_now(j, config)]
+        jobs = jobs[: max(0, WELCOME_LIMIT - already)]
+        try:
+            if jobs:
+                telegram.send(chat_id, f"Here are {len(jobs)} recent matching jobs to start with:")
+                for job in jobs:
+                    telegram.send(chat_id, format_job(job, now))
+                    time.sleep(pause)
+            elif not already:
+                telegram.send(
+                    chat_id,
+                    "No matching jobs right now. You will get new ones as they are posted. "
+                    "Use /add to add more job titles.",
+                )
+        except TelegramError as exc:
+            log.error("Could not send the first batch to a new subscriber: %s", exc)
+        log.info("Sent %d recent jobs to a new subscriber", len(jobs))
 
 
 def print_dry_run(queue: list[Job], now: datetime) -> None:
@@ -181,6 +217,7 @@ def check_jobs(telegram: Telegram | None, config, state: State, args) -> int:
 
     log.info("Job titles: %s", ", ".join(config["job_titles"]) or "(none)")
     jobs, warn, ok = fetch_all(config, state, now)
+    state.remember_recent([j for j in jobs if _matches_now(j, config)], now)
     queue = build_queue(jobs, config, state, now, any_source_ok=ok > 0)
 
     if args.dry_run:
@@ -214,9 +251,13 @@ def serve(telegram: Telegram, config, state: State, args) -> int:
             had_subscribers = bool(state.subscribers)
             handle_commands(telegram, config, state, args, wait=25)
             first_subscriber = not had_subscribers and bool(state.subscribers)
+            state.just_sent = []
             if time.monotonic() >= next_check or first_subscriber:
                 check_jobs(telegram, config, state, args)
                 next_check = time.monotonic() + args.interval * 60
+            if state.welcome_pending:
+                send_welcomes(telegram, config, state, datetime.now(timezone.utc))
+                state.save(args.state)
     except KeyboardInterrupt:
         state.save(args.state)
         log.info("Stopped.")
@@ -248,7 +289,11 @@ def main(argv: list[str] | None = None) -> int:
     if args.serve:
         return serve(telegram, config, state, args)
     handle_commands(telegram, config, state, args)
-    return check_jobs(telegram, config, state, args)
+    code = check_jobs(telegram, config, state, args)
+    if state.welcome_pending:
+        send_welcomes(telegram, config, state, datetime.now(timezone.utc))
+        state.save(args.state)
+    return code
 
 
 if __name__ == "__main__":

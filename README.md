@@ -14,7 +14,7 @@ Each run:
 
 1. Reads the commands people sent the bot (`/start`, `/stop`, `/add`, `/remove`, `/list`),
    updates subscribers and `config.yml`, and replies.
-2. Fetches each enabled source (Remote OK, We Work Remotely, JSearch).
+2. Fetches each enabled source (Remote OK, We Work Remotely, JSearch, Himalayas, Jobicy).
 3. Keeps a job only if **all** of these are true:
    - it was posted within the last 24 hours;
    - its title contains one of the `job_titles` and none of the `exclude` words;
@@ -28,7 +28,11 @@ Each run:
 
 While nobody is subscribed, the bot does nothing. On the first run with a
 subscriber only the 10 newest matches are sent; the rest are marked as seen.
-Someone who subscribes later gets jobs from that point on.
+
+**First batch.** A new subscriber is sent up to 10 of the most recent matching
+jobs straight away, so they are not left waiting for the next new post. This
+batch can include jobs older than 24 hours (up to 14 days); each message shows
+how long ago the job was posted. After that they get the regular alerts.
 
 If a source fails, the error is logged and the other sources still run. If a
 source fails 3 runs in a row, subscribers get a Telegram warning.
@@ -74,6 +78,14 @@ an hour later.
 | Remote OK | remote jobs worldwide | no |
 | We Work Remotely | remote jobs worldwide | no |
 | JSearch | jobs located in the Philippines, from Google for Jobs (includes LinkedIn, Indeed, JobStreet posts) | `JSEARCH_API_KEY` |
+| Himalayas | remote jobs open to the Philippines, searched by job title; fetched every 3 hours | no |
+| Jobicy | the 100 newest remote jobs worldwide; fetched every 2 hours | no |
+
+Each source's terms were checked before it was added. Remote OK, Himalayas and
+Jobicy ask for a visible credit and a link back to their page, which every
+message has. Not included: OnlineJobs.ph (terms forbid automated access without
+permission), LinkedIn, Indeed and JobStreet (forbid or block bots), and Remotive
+(its free API delays jobs by 24 hours, so nothing would pass the 24-hour rule).
 
 **JSearch quota.** The key comes from the OpenWeb Ninja developer portal
 (<https://app.openwebninja.com>); a RapidAPI key will not work. The free plan
@@ -119,6 +131,8 @@ sources:           # switch each source on or off
   remoteok: true
   weworkremotely: true
   jsearch: true
+  himalayas: true
+  jobicy: true
 jsearch:
   country: ph             # where JSearch looks for jobs
   monthly_requests: 200   # your JSearch plan's monthly quota

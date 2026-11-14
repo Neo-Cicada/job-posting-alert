@@ -1,0 +1,262 @@
+{
+ "updatedAt": 1794614788,
+ "limit": 20,
+ "totalCount": 462,
+ "jobs": [
+  {
+   "title": "Corporate rentals Manager & Executive Assistant",
+   "companyName": "Remote VA",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "currency": null,
+   "locationRestrictions": [
+    "Philippines"
+   ],
+   "pubDate": 1794614788,
+   "applicationLink": "https://himalayas.app/companies/remote-va/jobs/corporate-rentals-manager-executive-assistant?utm_source=api",
+   "guid": "https://himalayas.app/companies/remote-va/jobs/corporate-rentals-manager-executive-assistant"
+  },
+  {
+   "title": "Executive Assistant (Quickbooks)",
+   "companyName": "Remote VA",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "currency": null,
+   "locationRestrictions": [
+    "Philippines"
+   ],
+   "pubDate": 1794610599,
+   "applicationLink": "https://himalayas.app/companies/remote-va/jobs/executive-assistant-quickbooks?utm_source=api",
+   "guid": "https://himalayas.app/companies/remote-va/jobs/executive-assistant-quickbooks"
+  },
+  {
+   "title": "Logistics Administrative Virtual Assistant — U.S. Transportation",
+   "companyName": "Truck Driver Nation",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "currency": null,
+   "locationRestrictions": [
+    "Philippines"
+   ],
+   "pubDate": 1794602984,
+   "applicationLink": "https://himalayas.app/companies/truck-driver-nation/jobs/logistics-administrative-virtual-assistant-u-s-transportation?utm_source=api",
+   "guid": "https://himalayas.app/companies/truck-driver-nation/jobs/logistics-administrative-virtual-assistant-u-s-transportation"
+  },
+  {
+   "title": "Virtual Assistant (Property Management)",
+   "companyName": "Remote VA",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "currency": null,
+   "locationRestrictions": [
+    "Philippines"
+   ],
+   "pubDate": 1794602013,
+   "applicationLink": "https://himalayas.app/companies/remote-va/jobs/virtual-assistant-property-management?utm_source=api",
+   "guid": "https://himalayas.app/companies/remote-va/jobs/virtual-assistant-property-management"
+  },
+  {
+   "title": "Admin Assistant",
+   "companyName": "Remote VA",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "currency": null,
+   "locationRestrictions": [
+    "Philippines"
+   ],
+   "pubDate": 1794597644,
+   "applicationLink": "https://himalayas.app/companies/remote-va/jobs/admin-assistant?utm_source=api",
+   "guid": "https://himalayas.app/companies/remote-va/jobs/admin-assistant"
+  },
+  {
+   "title": "Property Management Assistant (Real Estate)",
+   "companyName": "Smartland",
+   "employmentType": "Full Time",
+   "minSalary": 560,
+   "maxSalary": 560,
+   "salaryPeriod": "fortnightly",
+   "currency": "USD",
+   "locationRestrictions": [
+    "Philippines"
+   ],
+   "pubDate": 1794596851,
+   "applicationLink": "https://himalayas.app/companies/smartland/jobs/property-management-assistant-real-estate?utm_source=api",
+   "guid": "https://himalayas.app/companies/smartland/jobs/property-management-assistant-real-estate"
+  },
+  {
+   "title": "Administration and Customer Service",
+   "companyName": "Remote VA",
+   "employmentType": "Part Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "currency": null,
+   "locationRestrictions": [
+    "Philippines"
+   ],
+   "pubDate": 1794596374,
+   "applicationLink": "https://himalayas.app/companies/remote-va/jobs/administration-and-customer-service?utm_source=api",
+   "guid": "https://himalayas.app/companies/remote-va/jobs/administration-and-customer-service"
+  },
+  {
+   "title": "Executive Assistant (Job ID: FLOSAM1EA)",
+   "companyName": "InsideOutVAS",
+   "employmentType": "Full Time",
+   "minSalary": 2000,
+   "maxSalary": 3000,
+   "salaryPeriod": "monthly",
+   "currency": "USD",
+   "locationRestrictions": [
+    "Philippines"
+   ],
+   "pubDate": 1794571549,
+   "applicationLink": "https://himalayas.app/companies/insideoutvas/jobs/executive-assistant-job-id-flosam1ea?utm_source=api",
+   "guid": "https://himalayas.app/companies/insideoutvas/jobs/executive-assistant-job-id-flosam1ea"
+  },
+  {
+   "title": "Japanese / English Customer Support Agent – Remote",
+   "companyName": "Recruityard",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "currency": null,
+   "locationRestrictions": [
+    "Japan",
+    "Malaysia",
+    "Philippines",
+    "Thailand",
+    "Vietnam"
+   ],
+   "pubDate": 1794529625,
+   "applicationLink": "https://himalayas.app/companies/recruityard/jobs/japanese-english-customer-support-agent-remote?utm_source=api",
+   "guid": "https://himalayas.app/companies/recruityard/jobs/japanese-english-customer-support-agent-remote"
+  },
+  {
+   "title": "Cantonese / English Gaming Customer Support Agent – Remote",
+   "companyName": "Recruityard",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "currency": null,
+   "locationRestrictions": [
+    "Indonesia",
+    "Malaysia",
+    "Philippines",
+    "Vietnam"
+   ],
+   "pubDate": 1794515984,
+   "applicationLink": "https://himalayas.app/companies/recruityard/jobs/cantonese-english-gaming-customer-support-agent-remote?utm_source=api",
+   "guid": "https://himalayas.app/companies/recruityard/jobs/cantonese-english-gaming-customer-support-agent-remote"
+  },
+  {
+   "title": "Implementation Engineer, Customer Support (APAC)",
+   "companyName": "Bitwarden",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "currency": null,
+   "locationRestrictions": [
+    "American Samoa",
+    "Australia",
+    "Bangladesh",
+    "Bhutan",
+    "British Indian Ocean Territory",
+    "Brunei Darussalam",
+    "Cambodia",
+    "China",
+    "Christmas Island",
+    "Cocos (Keeling) Islands",
+    "Fiji",
+    "French Polynesia",
+    "Guam",
+    "Hong Kong",
+    "India",
+    "Indonesia",
+    "Japan",
+    "Kiribati",
+    "Lao People's Democratic Republic",
+    "Macao",
+    "Malaysia",
+    "Maldives",
+    "Marshall Islands",
+    "Micronesia, Federated States of",
+    "Mongolia",
+    "Myanmar",
+    "Nauru",
+    "Nepal",
+    "New Caledonia",
+    "New Zealand",
+    "Niue",
+    "Norfolk Island",
+    "Northern Mariana Islands",
+    "Pakistan",
+    "Palau",
+    "Papua New Guinea",
+    "Philippines",
+    "Pitcairn",
+    "Russian Federation",
+    "Samoa",
+    "Singapore",
+    "Solomon Islands",
+    "South Korea",
+    "Sri Lanka",
+    "Taiwan",
+    "Thailand",
+    "Timor-Leste",
+    "Tokelau",
+    "Tonga",
+    "Tuvalu",
+    "United States Minor Outlying Islands",
+    "Vanuatu",
+    "Vietnam",
+    "Wallis and Futuna"
+   ],
+   "pubDate": 1794402194,
+   "applicationLink": "https://himalayas.app/companies/bitwarden/jobs/implementation-engineer-customer-support-apac?utm_source=api",
+   "guid": "https://himalayas.app/companies/bitwarden/jobs/implementation-engineer-customer-support-apac"
+  },
+  {
+   "title": "Product Owner Salesforce Sênior",
+   "companyName": "Compass UOL",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "currency": null,
+   "locationRestrictions": [
+    "Brazil"
+   ],
+   "pubDate": 1794608605,
+   "applicationLink": "https://himalayas.app/companies/compass-uol/jobs/product-owner-salesforce-senior?utm_source=api",
+   "guid": "https://himalayas.app/companies/compass-uol/jobs/product-owner-salesforce-senior"
+  },
+  {
+   "title": "DesignSpark PCB Specialist- Remote",
+   "companyName": "YO AI Labs",
+   "employmentType": "Contractor",
+   "minSalary": 60,
+   "maxSalary": 120,
+   "salaryPeriod": "hourly",
+   "currency": "USD",
+   "locationRestrictions": [
+    "United States"
+   ],
+   "pubDate": 1794608552,
+   "applicationLink": "https://himalayas.app/companies/yo-ai-labs/jobs/designspark-pcb-specialist-remote?utm_source=api",
+   "guid": "https://himalayas.app/companies/yo-ai-labs/jobs/designspark-pcb-specialist-remote"
+  }
+ ]
+}

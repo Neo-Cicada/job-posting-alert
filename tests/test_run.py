@@ -258,3 +258,61 @@ def test_env_file_is_loaded_without_overriding_real_variables(tmp_path, monkeypa
     assert os.environ["JOBBOT_TEST_A"] == "real"
     assert os.environ.pop("JOBBOT_TEST_B") == "from-file"
     assert "JOBBOT_TEST_C" not in os.environ
+
+
+# --- first batch for a new subscriber --------------------------------------
+
+def old_jobs(n, now, start_days=1):
+    return [
+        make_job(id=f"old:{i}", title=f"Virtual Assistant old {i}", posted_at=now - timedelta(days=start_days, hours=i))
+        for i in range(n)
+    ]
+
+
+def test_new_subscriber_gets_up_to_10_recent_jobs_even_if_older_than_24h(now, config):
+    from jobbot.__main__ import send_welcomes
+
+    state = started("111")  # 111 joined earlier and is not waiting for a first batch
+    state.welcome_pending = []
+    state.remember_recent(old_jobs(15, now), now)
+    state.mark_seen("old:0", now)  # already sent to 111 earlier; still fine for a newcomer
+    state.subscribe("222", now)
+    tg = FakeTelegram()
+    send_welcomes(tg, config, state, now, pause=0)
+    texts = tg.texts("222")
+    assert texts[0] == "Here are 10 recent matching jobs to start with:"
+    assert len(texts) == 11 and "Virtual Assistant old 0" in texts[1]
+    assert tg.texts("111") == [] and state.welcome_pending == []
+
+
+def test_first_batch_does_not_repeat_jobs_just_sent_as_alerts(now, config):
+    from jobbot.__main__ import send_welcomes
+
+    state, tg = started("111"), FakeTelegram()
+    fresh = jobs(4, now)
+    state.remember_recent(fresh + old_jobs(15, now), now)
+    deliver(build_queue(fresh, config, state, now), tg, state, now, pause=0)
+    send_welcomes(tg, config, state, now, pause=0)
+    texts = tg.texts("111")
+    assert len(texts) == 4 + 1 + 6  # 4 alerts, intro, 6 older jobs = 10 jobs in total
+    assert len(set(texts)) == len(texts)
+
+
+def test_first_batch_follows_current_titles_and_handles_no_jobs(now, config):
+    from jobbot.__main__ import send_welcomes
+
+    state, tg = started("111"), FakeTelegram()
+    state.remember_recent(old_jobs(3, now), now)
+    config["job_titles"] = ["bookkeeper"]
+    send_welcomes(tg, config, state, now, pause=0)
+    assert len(tg.texts("111")) == 1 and tg.texts("111")[0].startswith("No matching jobs right now")
+
+
+def test_recent_cache_drops_jobs_older_than_14_days_and_is_saved(now, tmp_path):
+    state = State()
+    kept = [make_job(id=f"k:{i}", posted_at=now - timedelta(days=13, hours=i)) for i in range(2)]
+    too_old = [make_job(id="x:0", posted_at=now - timedelta(days=15))]
+    state.remember_recent(kept + too_old, now)
+    assert sorted(state.recent) == ["k:0", "k:1"]
+    state.save(tmp_path / "seen.json")
+    assert sorted(State.load(tmp_path / "seen.json").recent) == ["k:0", "k:1"]
