@@ -16,9 +16,11 @@ exclude: []
 sources:
   remoteok: true
   weworkremotely: true
-  jsearch: true # needs the JSEARCH_API_KEY secret
+  jsearch: true # needs the OpenWeb Ninja API key secret
   himalayas: true # remote jobs open to the Philippines; fetched every 3 hours
   jobicy: true # remote jobs worldwide; fetched every 2 hours
+  indeed: true # jobs on Indeed Philippines; same API key as jsearch
+  linkedin: true # LinkedIn jobs in the Philippines; same API key as jsearch
 
 # JSearch finds jobs located in this country (posts from LinkedIn, Indeed,
 # JobStreet and others). It uses one request per job title per fetch, so the
@@ -27,6 +29,16 @@ sources:
 jsearch:
   country: ph
   monthly_requests: 200
+
+# Indeed and LinkedIn (OpenWeb Ninja) work the same way: one request per job
+# title per fetch, spaced out to fit monthly_requests. Set monthly_requests to
+# the quota of your plan for each API (shown at app.openwebninja.com).
+indeed:
+  country: ph
+  monthly_requests: 100
+linkedin:
+  location: Philippines
+  monthly_requests: 100
 
 # Many Remote OK posts do not say which regions they accept.
 # true  = send them, marked "Region: not stated"

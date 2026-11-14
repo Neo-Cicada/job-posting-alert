@@ -14,7 +14,7 @@ Each run:
 
 1. Reads the commands people sent the bot (`/start`, `/stop`, `/add`, `/remove`, `/list`),
    updates subscribers and `config.yml`, and replies.
-2. Fetches each enabled source (Remote OK, We Work Remotely, JSearch, Himalayas, Jobicy).
+2. Fetches each enabled source (Remote OK, We Work Remotely, JSearch, Himalayas, Jobicy, Indeed, LinkedIn).
 3. Keeps a job only if **all** of these are true:
    - it was posted within the last 24 hours;
    - its title contains one of the `job_titles` and none of the `exclude` words;
@@ -45,7 +45,7 @@ source fails 3 runs in a row, subscribers get a Telegram warning.
    | Secret | Value |
    | --- | --- |
    | `TELEGRAM_BOT_TOKEN` | the token from BotFather |
-   | `JSEARCH_API_KEY` | your OpenWeb Ninja API key for JSearch (only if the `jsearch` source is on) |
+   | `OPENWEBNINJA_API_KEY` | your OpenWeb Ninja API key, used by the `jsearch`, `indeed` and `linkedin` sources. A secret with the older name `JSEARCH_API_KEY` still works, so you do not have to rename it. |
    | `TELEGRAM_INVITE_CODE` | optional; see "Who can use the bot" |
 
 3. **Check workflow permissions.** The workflow asks for `contents: write` so it can commit
@@ -77,15 +77,21 @@ an hour later.
 | --- | --- | --- |
 | Remote OK | remote jobs worldwide | no |
 | We Work Remotely | remote jobs worldwide | no |
-| JSearch | jobs located in the Philippines, from Google for Jobs (includes LinkedIn, Indeed, JobStreet posts) | `JSEARCH_API_KEY` |
+| JSearch | jobs located in the Philippines, from Google for Jobs (includes LinkedIn, Indeed, JobStreet posts) | OpenWeb Ninja key |
 | Himalayas | remote jobs open to the Philippines, searched by job title; fetched every 3 hours | no |
 | Jobicy | the 100 newest remote jobs worldwide; fetched every 2 hours | no |
+| Indeed | jobs on Indeed Philippines, searched by job title | OpenWeb Ninja key |
+| LinkedIn | LinkedIn jobs in the Philippines, searched by job title | OpenWeb Ninja key |
 
 Each source's terms were checked before it was added. Remote OK, Himalayas and
 Jobicy ask for a visible credit and a link back to their page, which every
 message has. Not included: OnlineJobs.ph (terms forbid automated access without
-permission), LinkedIn, Indeed and JobStreet (forbid or block bots), and Remotive
+permission), JobStreet (forbids and blocks bots), and Remotive
 (its free API delays jobs by 24 hours, so nothing would pass the 24-hour rule).
+
+The bot does not visit LinkedIn or Indeed itself. Those two sources come from
+OpenWeb Ninja's Real-Time LinkedIn Data and Real-Time Indeed Data APIs, which
+you subscribe to in the same developer portal as JSearch.
 
 **JSearch quota.** The key comes from the OpenWeb Ninja developer portal
 (<https://app.openwebninja.com>); a RapidAPI key will not work. The free plan
@@ -104,6 +110,16 @@ So a JSearch job can reach you several hours after it was posted, and adding tit
 slows it down further. Each fetch returns at most 10 jobs per title. Results that
 name another country are dropped; results with no location follow `allow_unstated_region`. A local run
 (including `--dry-run`) also uses requests when a fetch is due.
+
+**Indeed and LinkedIn quota.** Both use the same key as JSearch and the same
+rule: one request per job title per fetch (10 jobs each), spaced out to fit the
+`monthly_requests` set under `indeed:` and `linkedin:` in `config.yml`. Each API
+has its own quota, so set each number to what your plan shows in the portal. With
+`monthly_requests: 100` and 2 job titles, each is fetched every 17 hours.
+
+A post that is on Indeed or LinkedIn and also turns up in JSearch is sent once.
+LinkedIn gives a posting date and a label such as "17 hours ago" instead of an
+exact time, so the time shown for LinkedIn jobs is correct to the hour at best.
 
 ## Editing job titles
 
@@ -133,9 +149,17 @@ sources:           # switch each source on or off
   jsearch: true
   himalayas: true
   jobicy: true
+  indeed: true
+  linkedin: true
 jsearch:
   country: ph             # where JSearch looks for jobs
   monthly_requests: 200   # your JSearch plan's monthly quota
+indeed:
+  country: ph             # which Indeed site to search
+  monthly_requests: 100   # your Indeed plan's monthly quota
+linkedin:
+  location: Philippines   # where LinkedIn looks for jobs
+  monthly_requests: 100   # your LinkedIn plan's monthly quota
 allow_unstated_region: true
 ```
 

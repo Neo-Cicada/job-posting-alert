@@ -4,7 +4,9 @@ import json
 from datetime import datetime, timezone
 
 from jobbot.matching import is_recent, region_allowed
-from jobbot.sources import SOURCES, himalayas, jobicy, jsearch, remoteok, weworkremotely
+from jobbot.sources import (
+    SOURCES, himalayas, indeed, jobicy, jsearch, linkedin, remoteok, weworkremotely,
+)
 
 from .conftest import FIXTURES
 
@@ -88,7 +90,8 @@ def test_jsearch_parse():
     jobs = jsearch.parse((FIXTURES / "jsearch.json").read_text())
     assert len(jobs) == 6
     job = jobs[1]
-    assert job.id == "jsearch:5YaT_8f-PbrCI-fGAAAAAA=="
+    assert jobs[0].id == "jsearch:DyI0VJgibDCJY_iYAAAAAA=="
+    assert job.id == "indeed:e5b2045687a4c26e"  # same id as the Indeed source gives it
     assert job.title == "EA TO FOUNDER / MARKETING + CREATIVE OPERATIONS"
     assert job.location == "Philippines"
     assert job.pay is None
@@ -137,8 +140,32 @@ def test_jsearch_needs_api_key(monkeypatch):
     import pytest
 
     monkeypatch.delenv("JSEARCH_API_KEY", raising=False)
-    with pytest.raises(RuntimeError, match="JSEARCH_API_KEY"):
-        jsearch.fetch({"job_titles": ["virtual assistant"]})
+    monkeypatch.delenv("OPENWEBNINJA_API_KEY", raising=False)
+    for source in (jsearch, indeed, linkedin):
+        with pytest.raises(RuntimeError, match="OPENWEBNINJA_API_KEY"):
+            source.fetch({"job_titles": ["virtual assistant"]})
+
+
+def test_either_key_name_works(monkeypatch):
+    monkeypatch.delenv("OPENWEBNINJA_API_KEY", raising=False)
+    monkeypatch.setenv("JSEARCH_API_KEY", "old-name")
+    assert jsearch.api_key() == "old-name"
+    monkeypatch.setenv("OPENWEBNINJA_API_KEY", "new-name")
+    assert jsearch.api_key() == "new-name"
+
+
+def test_jsearch_gives_indeed_and_linkedin_posts_their_own_ids():
+    def job_id(link):
+        return jsearch._job_id({"job_apply_link": link}, "uid")
+
+    assert job_id("https://ph.indeed.com/viewjob?jk=e5b2045687a4c26e") == "indeed:e5b2045687a4c26e"
+    assert job_id("http://ph.indeed.com/job/virtual-assistant-c184acbcda095b92") == "indeed:c184acbcda095b92"
+    assert (
+        job_id("https://ph.linkedin.com/jobs/view/executive-assistant-at-taskus-4464244687?x=1")
+        == "linkedin:4464244687"
+    )
+    assert job_id("https://www.linkedin.com/jobs/view/4464244687") == "linkedin:4464244687"
+    assert job_id("https://jobgether.com/offer/6af6bcd1081ddfee") == "jsearch:uid"
 
 
 def test_jsearch_interval_fits_the_monthly_quota():
@@ -196,3 +223,83 @@ def test_jobicy_region_rule_on_real_data():
     jobs = jobicy.parse((FIXTURES / "jobicy.json").read_text())
     allowed = {j.location for j in jobs if region_allowed(j, allow_unstated=False)}
     assert allowed == {"Philippines"}
+
+
+# --- Indeed -----------------------------------------------------------------
+
+def test_indeed_parse():
+    jobs = indeed.parse((FIXTURES / "indeed.json").read_text())
+    assert len(jobs) == 8
+    job = jobs[3]
+    assert job.id == "indeed:13469a08439c2a82"
+    assert job.title == "Virtual Assistant - Account Representative for Ecommerce"
+    assert job.company == "The Virtual Navigators"
+    assert job.location == "Philippines"
+    assert job.pay == "PHP 20,000 - PHP 30,000 a month"
+    assert job.posted_at == datetime(2026, 11, 14, 3, 25, 37, tzinfo=timezone.utc)
+    assert job.url.startswith("https://ph.indeed.com/job/")  # the API gives http://
+    assert job.source == "Indeed"
+    assert jobs[1].pay is None
+
+
+def test_indeed_adds_the_country_so_city_only_locations_pass(now):
+    jobs = indeed.parse((FIXTURES / "indeed.json").read_text())
+    assert [j.location for j in jobs[:3]] == [
+        "Work from Home, Philippines",
+        "Clark Freeport Zone, Philippines",
+        "Cebu City, Philippines",
+    ]
+    assert all(region_allowed(j, allow_unstated=False) for j in jobs)
+    other = indeed.parse(json.dumps({"data": [
+        {"job_uid": "a" * 16, "job_title": "VA", "job_apply_link": "https://x/a",
+         "job_posted_at_timestamp": 1794601152, "job_location": "Austin, TX", "job_country": "US"},
+    ]}))[0]
+    assert other.location == "Austin, TX, US"
+    assert not region_allowed(other)
+
+
+def test_indeed_error_response_raises():
+    import pytest
+
+    with pytest.raises(ValueError):
+        indeed.parse('{"status": "ERROR", "error": {"message": "quota exceeded"}}')
+
+
+# --- LinkedIn ---------------------------------------------------------------
+
+def test_linkedin_parse():
+    jobs = linkedin.parse((FIXTURES / "linkedin.json").read_text())
+    assert len(jobs) == 10
+    job = jobs[4]
+    assert job.id == "linkedin:4489302047"
+    assert job.title == "Real Estate Virtual Assistant"
+    assert job.company == "ClearDesk"
+    assert job.location == "Philippines"
+    assert job.pay is None
+    assert job.url == (
+        "https://ph.linkedin.com/jobs/view/real-estate-virtual-assistant-at-cleardesk-4489302047"
+    )
+    assert job.source == "LinkedIn"
+    assert jobs[8].pay == "₱1,000,000.00/yr - ₱1,300,000.00/yr"
+    assert all(region_allowed(j, allow_unstated=False) for j in jobs)
+
+
+def test_linkedin_posting_time_comes_from_the_label_when_the_fetch_time_is_known():
+    raw = (FIXTURES / "linkedin.json").read_text()
+    fetched = datetime(2026, 11, 14, 17, 45, tzinfo=timezone.utc)  # when the sample was saved
+    # Without the fetch time only the date is known, so a post from "18 hours
+    # ago" looks 41 hours old and would fail the 24-hour rule.
+    by_date = linkedin.parse(raw)
+    assert by_date[4].posted_at == datetime(2026, 11, 13, tzinfo=timezone.utc)
+    assert not is_recent(by_date[4].posted_at, fetched)
+    by_label = linkedin.parse(raw, fetched)
+    assert by_label[4].posted_at == datetime(2026, 11, 13, 23, 45, tzinfo=timezone.utc)
+    assert by_label[0].posted_at == datetime(2026, 11, 14, 0, 45, tzinfo=timezone.utc)
+    assert by_label[5].posted_at == datetime(2026, 11, 13, 17, 45, tzinfo=timezone.utc)  # "1 day ago"
+    assert all(is_recent(j.posted_at, fetched) for j in by_label)
+
+
+def test_indeed_and_linkedin_intervals_fit_their_own_quota():
+    config = {"job_titles": ["a", "b"], "indeed": {"monthly_requests": 100}}
+    assert indeed.min_interval_hours(config) == 17
+    assert linkedin.min_interval_hours(config) == 9  # no setting: 200, like JSearch

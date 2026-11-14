@@ -31,7 +31,8 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_INVITE_CODE: ${{ secrets.TELEGRAM_INVITE_CODE }}
-          JSEARCH_API_KEY: ${{ secrets.JSEARCH_API_KEY }}
+          OPENWEBNINJA_API_KEY: ${{ secrets.OPENWEBNINJA_API_KEY }}
+          JSEARCH_API_KEY: ${{ secrets.JSEARCH_API_KEY }} # older name, still works
         run: python -m jobbot
 
       - name: Commit seen.json and config.yml if they changed
