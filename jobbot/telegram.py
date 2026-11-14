@@ -62,7 +62,8 @@ class Telegram:
             code=data.get("error_code"),
         )
 
-    def send(self, chat_id: str, text: str) -> None:
+    def send(self, chat_id: str, text: str, quiet: bool = False) -> None:
+        """quiet=True delivers the message without a sound or vibration."""
         self._call(
             "sendMessage",
             {
@@ -70,6 +71,7 @@ class Telegram:
                 "text": text,
                 "parse_mode": "HTML",
                 "disable_web_page_preview": True,
+                "disable_notification": quiet,
             },
         )
         time.sleep(0.05)  # stay under Telegram's overall rate limit

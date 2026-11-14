@@ -8,7 +8,7 @@ import logging
 import os
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from . import remote
@@ -25,6 +25,7 @@ MAX_PER_RUN = 20
 FIRST_RUN_LIMIT = 10
 WELCOME_LIMIT = 10  # jobs a new subscriber gets straight away
 FAILURES_BEFORE_WARNING = 3
+PH_TIME = timezone(timedelta(hours=8))  # the Philippines has no daylight saving time
 
 
 def fetch_all(
@@ -124,13 +125,16 @@ def _one_per_post(queue: list[Job], state: State, now: datetime) -> list[Job]:
     return kept
 
 
-def broadcast(telegram: Telegram, state: State, text: str) -> int:
+def broadcast(telegram: Telegram, state: State, text: str, quiet: bool = False) -> int:
     """Send one message to every subscriber. Returns how many received it.
     Subscribers who blocked the bot are removed."""
     delivered = 0
     for chat_id in list(state.subscribers):
         try:
-            telegram.send(chat_id, text)
+            if quiet:
+                telegram.send(chat_id, text, quiet=True)
+            else:
+                telegram.send(chat_id, text)
             delivered += 1
         except TelegramError as exc:
             if exc.chat_gone:
@@ -302,6 +306,16 @@ def connect_worker(telegram: Telegram, worker: remote.Worker, config, state: Sta
     return 0
 
 
+def report_no_jobs(telegram: Telegram, state: State, now: datetime) -> None:
+    """After an automatic check that found nothing, say so, so it is clear the
+    bot is running. Sent without a sound. Switched on by notify_when_no_jobs."""
+    checked = now.astimezone(PH_TIME).strftime("%I:%M %p").lstrip("0")
+    text = f"Checked at {checked} (Philippine time): no new jobs."
+    if state.skipped_sources:
+        text += "\nNot searched this time (next check not due yet): " + ", ".join(state.skipped_sources)
+    broadcast(telegram, state, html.escape(text), quiet=True)
+
+
 def report_scan(telegram: Telegram, state: State, chat_id: str) -> None:
     """Tell the person who sent /scan how it went. New jobs speak for
     themselves, so this matters most when there were none."""
@@ -432,7 +446,9 @@ def main(argv: list[str] | None = None) -> int:
         state.save(args.state)
     notify_chat = os.environ.get("NOTIFY_CHAT", "").strip()
     if notify_chat:
-        report_scan(telegram, state, notify_chat)
+        report_scan(telegram, state, notify_chat)  # a /scan: only the person who asked is told
+    elif config.get("notify_when_no_jobs") and not state.just_sent and not to_welcome:
+        report_no_jobs(telegram, state, datetime.now(timezone.utc))
     if worker:
         welcomed = [c for c in to_welcome if c not in state.welcome_pending]
         gone = sorted(subscribers - set(state.subscribers))  # people who blocked the bot

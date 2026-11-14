@@ -163,3 +163,64 @@ def test_scan_report_says_how_many_jobs_and_which_sources_were_skipped():
         ("7", "Scan finished: no new jobs.\nNot searched this time (next check not due yet): JSearch, Indeed"),
         ("7", "Scan finished: 2 new job(s) sent."),
     ]
+
+
+def test_no_jobs_notice_is_quiet_and_shows_philippine_time(now):
+    from jobbot.__main__ import report_no_jobs
+
+    sent = []
+
+    class Bot:
+        def send(self, chat_id, text, quiet=False):
+            sent.append((chat_id, text, quiet))
+
+    state = State({"subscribers": {"7": "t", "8": "t"}})
+    state.skipped_sources = ["JSearch"]
+    report_no_jobs(Bot(), state, now)  # 02:00 UTC is 10:00 AM in the Philippines
+    assert sent == [
+        (chat, "Checked at 10:00 AM (Philippine time): no new jobs.\n"
+               "Not searched this time (next check not due yet): JSearch", True)
+        for chat in ("7", "8")
+    ]
+
+
+def _run_main(tmp_path, monkeypatch, now, found, extra_config=""):
+    """One hourly run without the Worker; returns the messages sent."""
+    import jobbot.__main__ as app
+
+    args = Args(tmp_path)
+    args.config.write_text(CONFIG + extra_config)
+    args.state.write_text('{"initialized": true, "subscribers": {"7": "t"}}')
+    sent = []
+
+    class Bot:
+        def __init__(self, token):
+            pass
+
+        def send(self, chat_id, text, quiet=False):
+            sent.append((text, quiet))
+
+        def get_updates(self, wait=0):
+            return []
+
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "x")
+    monkeypatch.delenv("NOTIFY_CHAT", raising=False)
+    monkeypatch.setattr(app, "Telegram", Bot)
+    monkeypatch.setattr(app.remote, "from_env", lambda: None)
+    monkeypatch.setattr(app, "load_env_file", lambda: None)
+    monkeypatch.setattr(app, "fetch_all", lambda config, state, now: (found, [], 1))
+    monkeypatch.setattr(app.time, "sleep", lambda seconds: None)
+    monkeypatch.setattr(app, "datetime", type("Clock", (), {"now": staticmethod(lambda tz=None: now)}))
+    assert main(["--config", str(args.config), "--state", str(args.state)]) == 0
+    return sent
+
+
+def test_run_with_no_new_jobs_says_so_only_when_switched_on(tmp_path, monkeypatch, now):
+    assert _run_main(tmp_path, monkeypatch, now, []) == []
+    sent = _run_main(tmp_path, monkeypatch, now, [], "notify_when_no_jobs: true\n")
+    assert sent == [("Checked at 10:00 AM (Philippine time): no new jobs.", True)]
+
+
+def test_run_that_sends_a_job_does_not_add_a_no_jobs_notice(tmp_path, monkeypatch, now):
+    sent = _run_main(tmp_path, monkeypatch, now, [make_job()], "notify_when_no_jobs: true\n")
+    assert len(sent) == 1 and sent[0][0].startswith("<b>Virtual Assistant</b>") and sent[0][1] is False

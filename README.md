@@ -168,8 +168,14 @@ indeed:
 linkedin:
   location: Philippines   # where LinkedIn looks for jobs
   monthly_requests: 100   # your LinkedIn plan's monthly quota
+notify_when_no_jobs: true   # say so when a check finds nothing
 allow_unstated_region: true
 ```
+
+`notify_when_no_jobs`: with `true`, an automatic check that finds nothing new
+sends "Checked at 10:07 AM (Philippine time): no new jobs." so you can see the
+bot ran. The message arrives without a sound and goes to every subscriber, about
+once an hour. A `/scan` is not affected: it always reports to the person who asked.
 
 `allow_unstated_region`: many Remote OK posts do not say which regions they
 accept. With `true` they are sent and marked "Region: not stated" (some will turn

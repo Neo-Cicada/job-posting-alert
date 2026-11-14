@@ -35,6 +35,11 @@ linkedin:
   location: Philippines
   monthly_requests: 100
 
+# After each automatic check that finds no new jobs, send a short "no new jobs"
+# message so you can see the bot ran. It arrives without a sound.
+# true = send it (about one message an hour), false = stay silent
+notify_when_no_jobs: true
+
 # Many Remote OK posts do not say which regions they accept.
 # true  = send them, marked "Region: not stated"
 # false = drop them
