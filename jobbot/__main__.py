@@ -1,0 +1,255 @@
+"""Entry point: python -m jobbot [--dry-run]"""
+
+from __future__ import annotations
+
+import argparse
+import logging
+import os
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+from .config import load_config, save_config
+from .matching import job_matches, title_matches
+from .models import Job
+from .sources import SOURCES
+from .state import State
+from .telegram import Telegram, TelegramError, format_job, process_commands, time_ago
+
+log = logging.getLogger("jobbot")
+
+MAX_PER_RUN = 20
+FIRST_RUN_LIMIT = 10
+FAILURES_BEFORE_WARNING = 3
+
+
+def fetch_all(
+    config, state: State, now: datetime, sources=SOURCES
+) -> tuple[list[Job], list[str], int]:
+    """Fetch every enabled source. One failing source does not stop the others.
+    Returns (jobs, sources that just hit the warning threshold, sources that worked)."""
+    jobs: list[Job] = []
+    warn: list[str] = []
+    ok = 0
+    for key, module in sources.items():
+        if not config["sources"].get(key, False):
+            log.info("%s: switched off in config.yml", module.NAME)
+            continue
+        # Sources with a request quota are fetched every few hours, not every run.
+        interval = module.min_interval_hours(config) if hasattr(module, "min_interval_hours") else 0
+        since = state.hours_since_fetch(key, now)
+        if interval and since is not None and since < interval - 0.25:  # 15 min of schedule slack
+            log.info(
+                "%s: skipped, fetched %.1fh ago (runs every %dh to stay within its quota)",
+                module.NAME, since, interval,
+            )
+            ok += 1
+            continue
+        try:
+            found = module.fetch(config)
+        except Exception as exc:  # any failure in one source must not stop the run
+            count = state.record_failure(key)
+            log.error("%s failed (%d in a row): %s: %s", module.NAME, count, type(exc).__name__, exc)
+            if count == FAILURES_BEFORE_WARNING:
+                warn.append(module.NAME)
+            continue
+        state.record_success(key)
+        state.last_fetch[key] = now.isoformat()
+        ok += 1
+        log.info("%s: %d jobs fetched", module.NAME, len(found))
+        jobs.extend(found)
+    return jobs, warn, ok
+
+
+def build_queue(
+    jobs: list[Job], config, state: State, now: datetime, any_source_ok: bool = True
+) -> list[Job]:
+    """Jobs to send, in order: held-back jobs from earlier runs, then new matches
+    newest first. On the very first run only the 10 newest are kept and the rest
+    are marked as seen."""
+    fresh: dict[str, Job] = {}
+    for job in jobs:
+        if job.id not in fresh and not state.is_known(job.id) and job_matches(job, config, now):
+            fresh[job.id] = job
+    new = sorted(fresh.values(), key=lambda j: j.posted_at, reverse=True)
+
+    # If every source failed, this is not the real first run yet.
+    if not state.initialized and any_source_ok:
+        for job in new[FIRST_RUN_LIMIT:]:
+            state.mark_seen(job.id, now)
+        if len(new) > FIRST_RUN_LIMIT:
+            log.info(
+                "First run: sending the %d newest of %d matches, the rest are marked as seen",
+                FIRST_RUN_LIMIT,
+                len(new),
+            )
+        new = new[:FIRST_RUN_LIMIT]
+        state.initialized = True
+
+    # Held-back jobs skip the 24-hour check, but not a title that was removed since.
+    held = [
+        j for j in state.pending if title_matches(j.title, config["job_titles"], config["exclude"])
+    ]
+    return held + new
+
+
+def broadcast(telegram: Telegram, state: State, text: str) -> int:
+    """Send one message to every subscriber. Returns how many received it.
+    Subscribers who blocked the bot are removed."""
+    delivered = 0
+    for chat_id in list(state.subscribers):
+        try:
+            telegram.send(chat_id, text)
+            delivered += 1
+        except TelegramError as exc:
+            if exc.chat_gone:
+                log.info("Removed a subscriber who blocked the bot")
+                state.unsubscribe(chat_id)
+            else:
+                log.error("Could not send to a subscriber: %s", exc)
+    return delivered
+
+
+def deliver(queue: list[Job], telegram: Telegram, state: State, now: datetime, pause: float = 1.0) -> None:
+    """Send up to MAX_PER_RUN jobs to every subscriber; keep the rest (and any
+    that reached nobody) for the next run."""
+    held_back = list(queue[MAX_PER_RUN:])
+    sent = 0
+    for job in queue[:MAX_PER_RUN]:
+        if broadcast(telegram, state, format_job(job, now)) == 0:
+            held_back.insert(0, job)
+            continue
+        state.mark_seen(job.id, now)
+        sent += 1
+        time.sleep(pause)  # at most about one message a second per chat
+    state.pending = held_back
+    log.info("Sent %d jobs to %d subscriber(s), %d held back", sent, len(state.subscribers), len(held_back))
+    if len(queue) > MAX_PER_RUN:
+        over = len(queue) - MAX_PER_RUN
+        broadcast(telegram, state, f"{over} more matching jobs held back; they will be sent on the next run.")
+
+
+def print_dry_run(queue: list[Job], now: datetime) -> None:
+    note = f" (first {MAX_PER_RUN} this run)" if len(queue) > MAX_PER_RUN else ""
+    print(f"\n{len(queue)} job(s) would be sent{note}:\n")
+    for job in queue:
+        print(f"- {job.title}")
+        print(f"    company: {job.company or '-'}")
+        print(f"    region:  {job.location or 'not stated'}")
+        print(f"    pay:     {job.pay or '-'}")
+        print(f"    posted:  {time_ago(job.posted_at, now)} ({job.posted_at:%Y-%m-%d %H:%M} UTC)")
+        print(f"    source:  {job.source}")
+        print(f"    link:    {job.url}")
+
+
+def load_env_file(path: Path = Path(".env")) -> None:
+    """For local runs: read NAME=value lines from .env. Real environment
+    variables win, so this changes nothing on GitHub Actions."""
+    if not path.exists():
+        return
+    for line in path.read_text(encoding="utf-8").splitlines():
+        name, sep, value = line.strip().partition("=")
+        if sep and name and not name.startswith("#") and value.strip():
+            os.environ.setdefault(name.strip(), value.strip().strip("'\""))
+
+
+def handle_commands(telegram: Telegram, config, state: State, args, wait: int = 0) -> None:
+    now = datetime.now(timezone.utc)
+    invite_code = os.environ.get("TELEGRAM_INVITE_CODE", "").strip()
+    try:
+        if process_commands(telegram, config, state, now, invite_code, wait):
+            save_config(config, args.config)
+            log.info("config.yml updated from Telegram commands")
+    except TelegramError as exc:
+        log.error("Could not process Telegram commands: %s", exc)
+        if wait:
+            time.sleep(5)
+    # Save right away: Telegram hands each command over only once, so a run
+    # that stops later must not lose a new subscriber.
+    state.save(args.state)
+
+
+def check_jobs(telegram: Telegram | None, config, state: State, args) -> int:
+    """Fetch, filter and send. Returns the exit code."""
+    now = datetime.now(timezone.utc)
+    if telegram and not state.subscribers:
+        # Nobody to send to: skip fetching (saves API quota) and keep the
+        # first run for when someone has subscribed.
+        log.info("No subscribers yet. Send /start to the bot in Telegram.")
+        return 0
+
+    log.info("Job titles: %s", ", ".join(config["job_titles"]) or "(none)")
+    jobs, warn, ok = fetch_all(config, state, now)
+    queue = build_queue(jobs, config, state, now, any_source_ok=ok > 0)
+
+    if args.dry_run:
+        print_dry_run(queue, now)
+        return 0
+
+    for name in warn:
+        broadcast(
+            telegram,
+            state,
+            f"⚠️ {name} has failed {FAILURES_BEFORE_WARNING} runs in a row. Check the bot's log.",
+        )
+    deliver(queue, telegram, state, now)
+    state.prune(now)
+    state.save(args.state)
+
+    enabled = sum(1 for key in SOURCES if config["sources"].get(key, False))
+    if enabled and ok == 0:
+        log.error("Every enabled source failed")
+        return 1
+    return 0
+
+
+def serve(telegram: Telegram, config, state: State, args) -> int:
+    """Keep running: answer commands within seconds, check jobs every hour."""
+    log.info("Bot is running. Commands are answered right away; jobs are checked every "
+             "%d minutes. Press Ctrl+C to stop.", args.interval)
+    next_check = 0.0
+    try:
+        while True:
+            had_subscribers = bool(state.subscribers)
+            handle_commands(telegram, config, state, args, wait=25)
+            first_subscriber = not had_subscribers and bool(state.subscribers)
+            if time.monotonic() >= next_check or first_subscriber:
+                check_jobs(telegram, config, state, args)
+                next_check = time.monotonic() + args.interval * 60
+    except KeyboardInterrupt:
+        state.save(args.state)
+        log.info("Stopped.")
+        return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="jobbot", description="Send new job posts to Telegram.")
+    parser.add_argument("--dry-run", action="store_true", help="print matches; send nothing, save nothing")
+    parser.add_argument("--serve", action="store_true", help="keep running: answer commands at once, check jobs on a timer")
+    parser.add_argument("--interval", type=int, default=60, help="minutes between job checks with --serve (default 60)")
+    parser.add_argument("--config", type=Path, default=Path("config.yml"))
+    parser.add_argument("--state", type=Path, default=Path("seen.json"))
+    args = parser.parse_args(argv)
+
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S")
+    load_env_file()
+    config = load_config(args.config)
+    state = State.load(args.state)
+
+    if args.dry_run:
+        return check_jobs(None, config, state, args)
+
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    if not token:
+        log.error("TELEGRAM_BOT_TOKEN must be set (or use --dry-run)")
+        return 2
+    telegram = Telegram(token)
+    if args.serve:
+        return serve(telegram, config, state, args)
+    handle_commands(telegram, config, state, args)
+    return check_jobs(telegram, config, state, args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

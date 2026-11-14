@@ -1,0 +1,260 @@
+"""Queueing, the 20-message cap, first run, seen.json, failures, commands."""
+
+from datetime import timedelta
+
+from jobbot.__main__ import MAX_PER_RUN, build_queue, deliver, fetch_all
+from jobbot.config import load_config, save_config
+from jobbot.state import State
+from jobbot.telegram import TelegramError, format_job, handle_command, process_commands
+
+from .conftest import NOW, make_job
+
+
+class FakeTelegram:
+    def __init__(self, updates=(), fail_on=(), blocked=()):
+        self.sent, self.updates, self.confirmed = [], list(updates), None
+        self.fail_on, self.blocked = set(fail_on), set(blocked)
+
+    def send(self, chat_id, text):
+        if chat_id in self.blocked:
+            raise TelegramError("Forbidden: bot was blocked by the user", code=403)
+        if any(marker in text for marker in self.fail_on):
+            raise TelegramError("boom")
+        self.sent.append((chat_id, text))
+
+    def texts(self, chat_id="111"):
+        return [text for cid, text in self.sent if cid == chat_id]
+
+    def get_updates(self):
+        return self.updates
+
+    def confirm_updates(self, last_id):
+        self.confirmed = last_id
+
+
+def jobs(n, now):
+    return [make_job(id=f"test:{i}", title=f"Virtual Assistant {i}", posted_at=now - timedelta(minutes=i)) for i in range(n)]
+
+
+def started(*chat_ids):
+    state = State()
+    state.initialized = True
+    for chat_id in chat_ids or ("111",):
+        state.subscribe(chat_id, NOW)
+    return state
+
+
+def test_first_run_sends_10_newest_and_marks_the_rest_seen(now, config):
+    state = State()
+    queue = build_queue(jobs(25, now), config, state, now)
+    assert [j.id for j in queue] == [f"test:{i}" for i in range(10)]
+    assert len(state.seen) == 15 and state.initialized
+
+
+def test_first_run_waits_if_every_source_failed(now, config):
+    state = State()
+    assert build_queue([], config, state, now, any_source_ok=False) == []
+    assert not state.initialized
+
+
+def test_cap_of_20_then_rest_next_run(now, config):
+    state, tg = started(), FakeTelegram()
+    deliver(build_queue(jobs(25, now), config, state, now), tg, state, now, pause=0)
+    assert len(tg.sent) == MAX_PER_RUN + 1
+    assert tg.texts()[-1].startswith("5 more matching jobs held back")
+    assert len(state.seen) == 20 and len(state.pending) == 5
+
+    # Next run: same jobs still in the feeds, and now older than 24 hours.
+    later, tg2 = now + timedelta(hours=25), FakeTelegram()
+    deliver(build_queue(jobs(25, now), config, state, later), tg2, state, later, pause=0)
+    assert len(tg2.sent) == 5 and state.pending == []
+
+
+def test_no_repeats(now, config):
+    state, tg = started(), FakeTelegram()
+    deliver(build_queue(jobs(3, now), config, state, now), tg, state, now, pause=0)
+    assert build_queue(jobs(3, now), config, state, now) == []
+
+
+def test_failed_send_is_retried_next_run(now, config):
+    state, tg = started(), FakeTelegram(fail_on=["Virtual Assistant 1"])
+    deliver(build_queue(jobs(3, now), config, state, now), tg, state, now, pause=0)
+    assert len(tg.sent) == 2 and [j.id for j in state.pending] == ["test:1"]
+
+
+def test_seen_entries_older_than_7_days_are_dropped(now, tmp_path):
+    state = State()
+    state.mark_seen("old", now - timedelta(days=8))
+    state.mark_seen("new", now - timedelta(days=6))
+    state.prune(now)
+    assert list(state.seen) == ["new"]
+    state.pending = [make_job()]
+    state.save(tmp_path / "seen.json")
+    loaded = State.load(tmp_path / "seen.json")
+    assert loaded.seen == state.seen and loaded.pending == state.pending
+
+
+class Good:
+    NAME = "Good"
+
+    @staticmethod
+    def fetch(config):
+        return [make_job()]
+
+
+class Bad:
+    NAME = "Bad"
+
+    @staticmethod
+    def fetch(config):
+        raise RuntimeError("site down")
+
+
+def test_one_source_failing_does_not_stop_the_others_and_warns_on_third(now, config):
+    config["sources"] = {"good": True, "bad": True}
+    state, sources = State(), {"bad": Bad, "good": Good}
+    warnings = []
+    for _ in range(4):
+        found, warn, ok = fetch_all(config, state, now, sources)
+        assert len(found) == 1 and ok == 1
+        warnings.append(warn)
+    assert warnings == [[], [], ["Bad"], []]  # warned once, on the third failure
+    sources["bad"] = Good
+    fetch_all(config, state, now, sources)
+    assert state.failures == {}
+
+
+def test_source_switched_off_is_not_fetched(now, config):
+    config["sources"] = {"good": True, "bad": False}
+    found, warn, ok = fetch_all(config, State(), now, {"bad": Bad, "good": Good})
+    assert ok == 1 and warn == []
+
+
+def test_message_format(now):
+    job = make_job(title="VA <urgent>", pay="$5/hr", posted_at=now - timedelta(hours=3))
+    assert format_job(job, now) == (
+        "<b>VA &lt;urgent&gt;</b>\nAcme\nPay: $5/hr\nRegion: Anywhere in the World\n"
+        "Posted 3h ago · Test\nhttps://example.com/job/1"
+    )
+    assert "Region: not stated" in format_job(make_job(location=None), now)
+    assert "Pay:" not in format_job(make_job(), now)
+
+
+def test_every_subscriber_gets_every_job(now, config):
+    state, tg = started("111", "222"), FakeTelegram()
+    deliver(build_queue(jobs(3, now), config, state, now), tg, state, now, pause=0)
+    assert len(tg.texts("111")) == 3 and tg.texts("111") == tg.texts("222")
+    assert len(state.seen) == 3
+
+
+def test_subscriber_who_blocked_the_bot_is_removed(now, config):
+    state, tg = started("111", "222"), FakeTelegram(blocked=["222"])
+    deliver(build_queue(jobs(2, now), config, state, now), tg, state, now, pause=0)
+    assert list(state.subscribers) == ["111"]
+    assert len(tg.texts("111")) == 2 and state.pending == []
+
+
+def cmd(text, config, state, chat_id="111", invite_code=""):
+    return handle_command(text, chat_id, config, state, NOW, invite_code)
+
+
+def test_start_and_stop(config):
+    state = State()
+    assert cmd("/list", config, state) == ("Send /start to subscribe to job alerts.", False)
+    assert cmd("/add hacker", config, state)[1] is False and "hacker" not in config["job_titles"]
+    reply, _ = cmd("/start", config, state)
+    assert reply.startswith("You are subscribed") and state.is_subscribed("111")
+    assert cmd("/start", config, state)[0].startswith("You are already subscribed")
+    assert cmd("/stop", config, state)[0].startswith("You are unsubscribed")
+    assert not state.is_subscribed("111")
+
+
+def test_invite_code(config):
+    state = State()
+    assert "invite code" in cmd("/start", config, state, invite_code="s3cret")[0]
+    assert "invite code" in cmd("/start wrong", config, state, invite_code="s3cret")[0]
+    assert not state.subscribers
+    assert cmd("/start s3cret", config, state, invite_code="s3cret")[0].startswith("You are subscribed")
+    assert state.is_subscribed("111")
+
+
+def test_commands(config):
+    state = started()
+    assert cmd("/add Data Entry", config, state) == ("Added: Data Entry", True)
+    assert cmd("/add data entry", config, state) == ("Already in the list: data entry", False)
+    assert cmd("/remove DATA ENTRY", config, state) == ("Removed: Data Entry", True)
+    assert cmd("/remove nope", config, state) == ("Not in the list: nope", False)
+    assert cmd("/add", config, state) == ("Usage: /add <title>", False)
+    reply, changed = cmd("/list@my_bot", config, state)
+    assert "virtual assistant" in reply and not changed
+    assert cmd("hello", config, state) == (None, False)
+
+
+def test_process_commands_from_two_people(now, config):
+    updates = [
+        {"update_id": 5, "message": {"chat": {"id": 999}, "text": "/add hacker"}},
+        {"update_id": 6, "message": {"chat": {"id": 111}, "text": "/start"}},
+        {"update_id": 7, "message": {"chat": {"id": 111}, "text": "/add bookkeeper"}},
+    ]
+    state, tg = State(), FakeTelegram(updates)
+    assert process_commands(tg, config, state, now) is True
+    assert config["job_titles"] == ["virtual assistant", "customer support", "bookkeeper"]
+    assert tg.texts("999") == ["Send /start to subscribe to job alerts."]
+    assert tg.texts("111")[-1] == "Added: bookkeeper" and tg.confirmed == 7
+    assert list(state.subscribers) == ["111"]
+
+
+def test_subscribers_are_saved(now, tmp_path):
+    state = started("111", "222")
+    state.save(tmp_path / "seen.json")
+    assert list(State.load(tmp_path / "seen.json").subscribers) == ["111", "222"]
+
+
+def test_config_save_keeps_comments(tmp_path):
+    path = tmp_path / "config.yml"
+    path.write_text("# my note\njob_titles:\n  - virtual assistant\nexclude: []\nsources:\n  remoteok: true\n")
+    config = load_config(path)
+    cmd("/add bookkeeper", config, started())
+    save_config(config, path)
+    text = path.read_text()
+    assert "# my note" in text and "- bookkeeper" in text
+    assert load_config(path)["job_titles"] == ["virtual assistant", "bookkeeper"]
+
+
+class Metered(Good):
+    NAME = "Metered"
+    calls = 0
+
+    @staticmethod
+    def min_interval_hours(config):
+        return 9
+
+    @staticmethod
+    def fetch(config):
+        Metered.calls += 1
+        return [make_job()]
+
+
+def test_source_with_a_quota_is_fetched_only_every_few_hours(now, config):
+    config["sources"] = {"metered": True}
+    state, sources = State(), {"metered": Metered}
+    Metered.calls = 0
+    for hour in range(19):  # hourly runs for 18 hours
+        found, warn, ok = fetch_all(config, state, now + timedelta(hours=hour), sources)
+        assert ok == 1
+    assert Metered.calls == 3  # at hours 0, 9 and 18
+
+
+def test_env_file_is_loaded_without_overriding_real_variables(tmp_path, monkeypatch):
+    import os
+
+    from jobbot.__main__ import load_env_file
+
+    env = tmp_path / ".env"
+    env.write_text("# note\nJOBBOT_TEST_A=from-file\nJOBBOT_TEST_B=from-file\nJOBBOT_TEST_C=\n")
+    monkeypatch.setenv("JOBBOT_TEST_A", "real")
+    monkeypatch.delenv("JOBBOT_TEST_B", raising=False)
+    load_env_file(env)
+    assert os.environ["JOBBOT_TEST_A"] == "real"
+    assert os.environ.pop("JOBBOT_TEST_B") == "from-file"
+    assert "JOBBOT_TEST_C" not in os.environ

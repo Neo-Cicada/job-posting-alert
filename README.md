@@ -1,1 +1,214 @@
 # job-posting-alert
+
+A Telegram bot that checks job boards every hour on GitHub Actions and sends new
+posts to everyone who has subscribed to it. It only sends jobs that were posted
+in the last 24 hours, match the job titles, and can be done from the Philippines.
+
+The bot is not tied to one Telegram account. Anyone who sends it `/start`
+becomes a subscriber. All subscribers get the same alerts and share one list of
+job titles.
+
+## How it works
+
+Each run:
+
+1. Reads the commands people sent the bot (`/start`, `/stop`, `/add`, `/remove`, `/list`),
+   updates subscribers and `config.yml`, and replies.
+2. Fetches each enabled source (Remote OK, We Work Remotely, JSearch).
+3. Keeps a job only if **all** of these are true:
+   - it was posted within the last 24 hours;
+   - its title contains one of the `job_titles` and none of the `exclude` words;
+   - it is located in the Philippines, **or** it is remote and its region mentions
+     Philippines, Asia, APAC, worldwide or anywhere. Jobs restricted to other
+     regions (for example "USA Only") are dropped.
+4. Sends one Telegram message per job to every subscriber, at most 20 jobs per run.
+   Extra matches are held back, announced in a one-line summary, and sent on the next run.
+5. Saves sent job IDs to `seen.json` so nothing is sent twice. Entries older than
+   7 days are dropped. The workflow commits `seen.json` and `config.yml` back to the repo.
+
+While nobody is subscribed, the bot does nothing. On the first run with a
+subscriber only the 10 newest matches are sent; the rest are marked as seen.
+Someone who subscribes later gets jobs from that point on.
+
+If a source fails, the error is logged and the other sources still run. If a
+source fails 3 runs in a row, subscribers get a Telegram warning.
+
+## Setup
+
+1. **Create a bot.** In Telegram, talk to [@BotFather](https://t.me/BotFather), send `/newbot`, and copy the token.
+2. **Add the secrets.** In the GitHub repo: Settings → Secrets and variables → Actions → New repository secret.
+
+   | Secret | Value |
+   | --- | --- |
+   | `TELEGRAM_BOT_TOKEN` | the token from BotFather |
+   | `JSEARCH_API_KEY` | your OpenWeb Ninja API key for JSearch (only if the `jsearch` source is on) |
+   | `TELEGRAM_INVITE_CODE` | optional; see "Who can use the bot" |
+
+3. **Check workflow permissions.** The workflow asks for `contents: write` so it can commit
+   `seen.json` and `config.yml`. If the push is rejected, set Settings → Actions → General →
+   Workflow permissions to "Read and write permissions".
+4. **Run it.** The workflow runs every hour by itself. To run it now: Actions → Job alert → Run workflow.
+5. **Subscribe.** Open the bot in Telegram and send `/start`. The reply comes on the next run.
+
+Never put the token or API key in a file that is committed. The code reads them
+only from environment variables and never prints them.
+
+## Who can use the bot
+
+Anyone who can find the bot's username can send `/start`, get the alerts and
+change the shared job titles. To limit it to people you choose, add a
+`TELEGRAM_INVITE_CODE` secret. Then only `/start <code>` subscribes, and people
+without the code cannot use the other commands.
+
+Subscribers are stored in `seen.json` as Telegram chat IDs (numbers only, no
+names). If the repository is public, those numbers are visible to anyone; make
+the repository private if that matters to you.
+
+The bot answers only when the workflow runs, so every command is answered up to
+an hour later.
+
+## Sources
+
+| Source | What it covers | Key needed |
+| --- | --- | --- |
+| Remote OK | remote jobs worldwide | no |
+| We Work Remotely | remote jobs worldwide | no |
+| JSearch | jobs located in the Philippines, from Google for Jobs (includes LinkedIn, Indeed, JobStreet posts) | `JSEARCH_API_KEY` |
+
+**JSearch quota.** The key comes from the OpenWeb Ninja developer portal
+(<https://app.openwebninja.com>); a RapidAPI key will not work. The free plan
+allows 200 requests a month and the bot uses one request per job title per fetch, so it
+does not call JSearch every hour. It spaces fetches out to fit `monthly_requests` in
+`config.yml`:
+
+| Job titles | JSearch is fetched every |
+| --- | --- |
+| 1 | 5 hours |
+| 2 | 9 hours |
+| 3 | 13 hours |
+| 5 | 21 hours |
+
+So a JSearch job can reach you several hours after it was posted, and adding titles
+slows it down further. Each fetch returns at most 10 jobs per title. Results that
+name another country are dropped; results with no location follow `allow_unstated_region`. A local run
+(including `--dry-run`) also uses requests when a fetch is due.
+
+## Editing job titles
+
+**From Telegram** (answered on the next hourly run, not instantly):
+
+| Command | What it does |
+| --- | --- |
+| `/start` | subscribe to alerts (`/start <code>` if an invite code is set) |
+| `/stop` | unsubscribe |
+| `/add <title>` | add a job title, e.g. `/add data entry` |
+| `/remove <title>` | remove a job title |
+| `/list` | show current titles and excluded words |
+
+The title list is shared: a change by one subscriber applies to everyone.
+
+**By editing `config.yml`** (on GitHub or locally):
+
+```yaml
+job_titles:        # title must contain one of these (case does not matter)
+  - virtual assistant
+  - customer support
+exclude:           # title must contain none of these whole words
+  - senior
+sources:           # switch each source on or off
+  remoteok: true
+  weworkremotely: true
+  jsearch: true
+jsearch:
+  country: ph             # where JSearch looks for jobs
+  monthly_requests: 200   # your JSearch plan's monthly quota
+allow_unstated_region: true
+```
+
+`allow_unstated_region`: many Remote OK posts do not say which regions they
+accept. With `true` they are sent and marked "Region: not stated" (some will turn
+out to be US-only). With `false` they are dropped.
+
+## Running locally
+
+Needs Python 3.12 or newer.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+python -m jobbot --dry-run     # print matches; sends nothing, saves nothing
+python -m pytest               # tests use saved sample responses, no network
+```
+
+To keep the bot running on your own computer, so commands are answered within
+seconds instead of on the next hourly run:
+
+```bash
+python -m jobbot --serve        # Ctrl+C to stop
+```
+
+Use either this or the GitHub Actions schedule, not both at once: two copies
+would take each other's Telegram messages and send jobs twice.
+
+A real local run needs the secrets. Copy `.env.example` to `.env` and fill it in;
+`.env` is gitignored and is read automatically (real environment variables win):
+
+```bash
+cp .env.example .env    # then edit .env
+python -m jobbot
+```
+
+## Adding a source
+
+Every source is one module in `jobbot/sources/` that returns a list of `Job`
+objects (`jobbot/models.py`): `id`, `title`, `company`, `location`, `pay`,
+`posted_at` (UTC), `url`, `source`.
+
+1. Create `jobbot/sources/mysource.py`:
+
+   ```python
+   from ..models import Job
+
+   NAME = "My Source"                      # shown in messages
+
+   def parse(raw: str) -> list[Job]:       # pure: text in, jobs out
+       ...
+
+   def fetch(config) -> list[Job]:         # does the request, calls parse
+       from . import http_get
+       return parse(http_get("https://example.com/jobs.json"))
+   ```
+
+   - Make `id` unique across sources, e.g. `f"mysource:{native_id}"`.
+   - `posted_at` must be timezone-aware UTC.
+   - Set `remote=False` for on-site jobs; they are kept only if `location` is in the Philippines.
+   - Set `always_allowed=True` if the source only lists jobs for people in the Philippines.
+   - `fetch` receives the config, so a keyword-search source can read `config["job_titles"]`
+     (see `jsearch.py`).
+   - For an API with a request quota, add `min_interval_hours(config)` so it is not fetched every run.
+2. Register it in `SOURCES` in `jobbot/sources/__init__.py`.
+3. Add `mysource: true` under `sources:` in `config.yml`.
+4. Save a small sample response in `tests/fixtures/` and add a parse test in `tests/test_sources.py`.
+
+Check the site's robots.txt and terms of use before adding it. OnlineJobs.ph is
+not included because its terms of use (clause 7.4) forbid automated access
+without their permission.
+
+## Files
+
+```
+jobbot/
+  __main__.py          entry point and run order
+  models.py            Job dataclass
+  config.py            load/save config.yml
+  matching.py          24-hour filter, title match, region rule
+  state.py             seen.json
+  telegram.py          messages and commands
+  sources/             one module per source
+tests/                 unit tests and saved sample responses
+config.yml             job titles, exclude words, source switches
+seen.json              subscribers, sent job IDs, held-back jobs, failure counts
+.github/workflows/job-alert.yml
+```

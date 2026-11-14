@@ -1,0 +1,16 @@
+{
+  "initialized": true,
+  "subscribers": {
+    "5107473186": "2026-11-14T02:12:48.553520+00:00"
+  },
+  "failures": {},
+  "last_fetch": {
+    "jsearch": "2026-11-14T02:14:23.956533+00:00",
+    "remoteok": "2026-11-14T02:19:18.144996+00:00",
+    "weworkremotely": "2026-11-14T02:19:18.144996+00:00"
+  },
+  "pending": [],
+  "seen": {
+    "jsearch:RSLAXutMo57RqsWYAAAAAA==": "2026-11-14T02:14:23.956533+00:00"
+  }
+}

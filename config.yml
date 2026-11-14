@@ -1,0 +1,32 @@
+# Job alert settings. Edit here, or use /add, /remove and /list in Telegram.
+
+# A job is sent if its title contains one of these (case does not matter).
+job_titles:
+  - virtual assistant
+  - customer support
+
+# A job is skipped if its title contains one of these whole words.
+# Example:
+# exclude:
+#   - senior
+#   - intern
+exclude: []
+
+# Switch each source on (true) or off (false).
+sources:
+  remoteok: true
+  weworkremotely: true
+  jsearch: true # needs the JSEARCH_API_KEY secret
+
+# JSearch finds jobs located in this country (posts from LinkedIn, Indeed,
+# JobStreet and others). It uses one request per job title per fetch, so the
+# bot spaces its fetches out to fit monthly_requests (200 on the free plan).
+# With 2 job titles that is one fetch every 9 hours; more titles = less often.
+jsearch:
+  country: ph
+  monthly_requests: 200
+
+# Many Remote OK posts do not say which regions they accept.
+# true  = send them, marked "Region: not stated"
+# false = drop them
+allow_unstated_region: true
