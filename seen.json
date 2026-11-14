@@ -6,12 +6,28 @@
   "welcome_pending": [],
   "failures": {},
   "last_fetch": {
+    "himalayas": "2026-11-14T19:01:31.450382+00:00",
+    "indeed": "2026-11-14T19:01:31.450382+00:00",
+    "jobicy": "2026-11-14T19:01:31.450382+00:00",
     "jsearch": "2026-11-14T18:09:19.748814+00:00",
-    "remoteok": "2026-11-14T18:57:40.458359+00:00",
-    "weworkremotely": "2026-11-14T18:57:40.458359+00:00"
+    "linkedin": "2026-11-14T19:01:31.450382+00:00",
+    "remoteok": "2026-11-14T19:01:31.450382+00:00",
+    "weworkremotely": "2026-11-14T19:01:31.450382+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "linkedin:4428437704",
+      "title": "GDS Consulting_DE_Azure Cloud Engineering & DevOps - Senior",
+      "company": "EY",
+      "location": "Taguig, National Capital Region, Philippines",
+      "pay": null,
+      "posted_at": "2026-11-14T16:01:52.885067+00:00",
+      "url": "https://ph.linkedin.com/jobs/view/gds-consulting-de-azure-cloud-engineering-devops-senior-at-ey-4428437704",
+      "source": "LinkedIn",
+      "remote": false,
+      "always_allowed": false
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/remote-va/jobs/virtual-assistant",
       "title": "Virtual Assistant",
@@ -22,6 +38,30 @@
       "url": "https://himalayas.app/companies/remote-va/jobs/virtual-assistant?utm_source=api",
       "source": "Himalayas",
       "remote": true,
+      "always_allowed": false
+    },
+    {
+      "id": "linkedin:4473123324",
+      "title": "Software Engineer (Frontend)",
+      "company": "DTN",
+      "location": "Manila, National Capital Region, Philippines",
+      "pay": null,
+      "posted_at": "2026-11-14T13:01:46.724982+00:00",
+      "url": "https://ph.linkedin.com/jobs/view/software-engineer-frontend-at-dtn-4473123324",
+      "source": "LinkedIn",
+      "remote": false,
+      "always_allowed": false
+    },
+    {
+      "id": "linkedin:4489339555",
+      "title": "Lead Software Engineer",
+      "company": "FactSet",
+      "location": "Taguig, National Capital Region, Philippines",
+      "pay": null,
+      "posted_at": "2026-11-14T13:01:46.724982+00:00",
+      "url": "https://ph.linkedin.com/jobs/view/lead-software-engineer-at-factset-4489339555",
+      "source": "LinkedIn",
+      "remote": false,
       "always_allowed": false
     },
     {
@@ -37,6 +77,30 @@
       "always_allowed": false
     },
     {
+      "id": "linkedin:4473419526",
+      "title": "Software Engineer (iOS Development)",
+      "company": "Infor",
+      "location": "Manila, National Capital Region, Philippines",
+      "pay": null,
+      "posted_at": "2026-11-14T10:01:46.724982+00:00",
+      "url": "https://ph.linkedin.com/jobs/view/software-engineer-ios-development-at-infor-4473419526",
+      "source": "LinkedIn",
+      "remote": false,
+      "always_allowed": false
+    },
+    {
+      "id": "linkedin:4482898477",
+      "title": "Conversational AI Engineer - Google/GECX & Code Agents",
+      "company": "TTEC Digital",
+      "location": "Metro Manila",
+      "pay": null,
+      "posted_at": "2026-11-14T10:01:46.724982+00:00",
+      "url": "https://ph.linkedin.com/jobs/view/conversational-ai-engineer-google-gecx-code-agents-at-ttec-digital-4482898477",
+      "source": "LinkedIn",
+      "remote": false,
+      "always_allowed": false
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/remote-va/jobs/medical-virtual-assistant",
       "title": "Medical Virtual Assistant",
       "company": "Remote VA",
@@ -44,6 +108,30 @@
       "pay": null,
       "posted_at": "2026-11-14T07:10:58+00:00",
       "url": "https://himalayas.app/companies/remote-va/jobs/medical-virtual-assistant?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/bjak/jobs/android-software-engineer-5095428072",
+      "title": "Android Software Engineer",
+      "company": "Bjak",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-11-14T03:37:20+00:00",
+      "url": "https://himalayas.app/companies/bjak/jobs/android-software-engineer-5095428072?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-6677362412",
+      "title": "Sr. Full-Stack Software Engineer, Remote",
+      "company": "Xperteez Technology",
+      "location": "Worldwide",
+      "pay": "USD 50–100/hr",
+      "posted_at": "2026-11-14T03:29:25+00:00",
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-6677362412?utm_source=api",
       "source": "Himalayas",
       "remote": true,
       "always_allowed": false
@@ -169,6 +257,18 @@
       "always_allowed": false
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/evb/jobs/sr-full-stack-software-engineer",
+      "title": "Sr. Full-Stack Software Engineer",
+      "company": "EVB",
+      "location": "Worldwide",
+      "pay": null,
+      "posted_at": "2026-11-13T20:02:40+00:00",
+      "url": "https://himalayas.app/companies/evb/jobs/sr-full-stack-software-engineer?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false
+    },
+    {
       "id": "indeed:f1f1a1bfde0cdffd",
       "title": "Virtual Assistant – Client Placement",
       "company": "Cool blue VA",
@@ -178,6 +278,18 @@
       "url": "https://ph.indeed.com/job/virtual-assistant-client-placement-f1f1a1bfde0cdffd",
       "source": "Indeed",
       "remote": false,
+      "always_allowed": false
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/wrs-health/jobs/ai-engineer",
+      "title": "AI Engineer",
+      "company": "WRS Health",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-11-13T15:24:25+00:00",
+      "url": "https://himalayas.app/companies/wrs-health/jobs/ai-engineer?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
       "always_allowed": false
     },
     {
@@ -229,6 +341,66 @@
       "always_allowed": false
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/m365consult/jobs/senior-microsoft-ai-engineer-copilot-foundry-power-automate-5732715370",
+      "title": "Senior Microsoft AI Engineer - Copilot, Foundry & Power Automate",
+      "company": "M365Consult",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-11-12T19:13:22+00:00",
+      "url": "https://himalayas.app/companies/m365consult/jobs/senior-microsoft-ai-engineer-copilot-foundry-power-automate-5732715370?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/alpaca/jobs/staff-software-engineer-new-markets-singapore-sea",
+      "title": "Staff Software Engineer - New Markets Singapore/SEA",
+      "company": "Alpaca",
+      "location": "Philippines, American Samoa, Australia (+51 others)",
+      "pay": null,
+      "posted_at": "2026-11-12T07:37:36+00:00",
+      "url": "https://himalayas.app/companies/alpaca/jobs/staff-software-engineer-new-markets-singapore-sea?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineer-open-source-contributions-6337154371",
+      "title": "Software Engineer - Open Source Contributions",
+      "company": "micro1",
+      "location": "Worldwide",
+      "pay": "USD 50–100/hr",
+      "posted_at": "2026-11-11T15:32:37+00:00",
+      "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-open-source-contributions-6337154371?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineer-backend-5809282305",
+      "title": "Software Engineer - Backend",
+      "company": "micro1",
+      "location": "Worldwide",
+      "pay": "USD 50–100/hr",
+      "posted_at": "2026-11-11T13:46:26+00:00",
+      "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-backend-5809282305?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/knack-cloud-engineer-1",
+      "title": "Cloud Engineer",
+      "company": "Knack",
+      "location": "Anywhere in the World",
+      "pay": null,
+      "posted_at": "2026-11-10T22:32:18+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/knack-cloud-engineer-1",
+      "source": "We Work Remotely",
+      "remote": true,
+      "always_allowed": false
+    },
+    {
       "id": "remoteok:1137713",
       "title": "Senior Software Engineer â Kubernetes Control Plane",
       "company": "Buoyant",
@@ -237,6 +409,54 @@
       "posted_at": "2026-11-09T22:00:02+00:00",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-kubernetes-control-plane-buoyant-1137713",
       "source": "Remote OK",
+      "remote": true,
+      "always_allowed": false
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/performativ/jobs/cloud-engineer",
+      "title": "Cloud Engineer",
+      "company": "Performativ",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-11-07T07:53:21+00:00",
+      "url": "https://himalayas.app/companies/performativ/jobs/cloud-engineer?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/performativ/jobs/software-engineer-platform-scale-reliability",
+      "title": "Software Engineer, Platform Scale & Reliability",
+      "company": "Performativ",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-11-07T07:04:39+00:00",
+      "url": "https://himalayas.app/companies/performativ/jobs/software-engineer-platform-scale-reliability?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/talent-map-global-bpo/jobs/senior-software-engineer-back-end",
+      "title": "Senior Software Engineer (Back-End)",
+      "company": "Talent Map Global BPO",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-11-06T10:33:37+00:00",
+      "url": "https://himalayas.app/companies/talent-map-global-bpo/jobs/senior-software-engineer-back-end?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/talent-map-global-bpo/jobs/full-stack-software-engineer",
+      "title": "Full Stack Software Engineer",
+      "company": "Talent Map Global BPO",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-11-05T23:46:29+00:00",
+      "url": "https://himalayas.app/companies/talent-map-global-bpo/jobs/full-stack-software-engineer?utm_source=api",
+      "source": "Himalayas",
       "remote": true,
       "always_allowed": false
     },
@@ -290,10 +510,13 @@
     }
   ],
   "seen": {
+    "himalayas:https://himalayas.app/companies/bjak/jobs/android-software-engineer-5095428072": "2026-11-14T19:01:31.450382+00:00",
+    "himalayas:https://himalayas.app/companies/evb/jobs/sr-full-stack-software-engineer": "2026-11-14T19:01:31.450382+00:00",
     "himalayas:https://himalayas.app/companies/remote-va/jobs/medical-virtual-assistant": "2026-11-14T18:09:19.748814+00:00",
     "himalayas:https://himalayas.app/companies/remote-va/jobs/virtual-assistant": "2026-11-14T18:09:19.748814+00:00",
     "himalayas:https://himalayas.app/companies/remote-va/jobs/virtual-assistant-property-management": "2026-11-14T18:09:19.748814+00:00",
     "himalayas:https://himalayas.app/companies/truck-driver-nation/jobs/logistics-administrative-virtual-assistant-u-s-transportation": "2026-11-14T18:09:19.748814+00:00",
+    "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-6677362412": "2026-11-14T19:01:31.450382+00:00",
     "indeed:13469a08439c2a82": "2026-11-14T18:09:19.748814+00:00",
     "indeed:c184acbcda095b92": "2026-11-14T18:09:19.748814+00:00",
     "indeed:d3970e701cbf37c2": "2026-11-14T18:09:19.748814+00:00",
@@ -302,8 +525,13 @@
     "jsearch:RSLAXutMo57RqsWYAAAAAA==": "2026-11-14T02:14:23.956533+00:00",
     "jsearch:Z7Pn2HJyAyI-mBwBAAAAAA==": "2026-11-14T18:09:19.748814+00:00",
     "jsearch:wtPedHuADAfEg0QUAAAAAA==": "2026-11-14T18:09:19.748814+00:00",
+    "linkedin:4428437704": "2026-11-14T19:01:31.450382+00:00",
     "linkedin:4439060612": "2026-11-14T18:09:19.748814+00:00",
+    "linkedin:4473123324": "2026-11-14T19:01:31.450382+00:00",
+    "linkedin:4473419526": "2026-11-14T19:01:31.450382+00:00",
+    "linkedin:4482898477": "2026-11-14T19:01:31.450382+00:00",
     "linkedin:4489302047": "2026-11-14T18:09:19.748814+00:00",
+    "linkedin:4489339555": "2026-11-14T19:01:31.450382+00:00",
     "linkedin:4489856226": "2026-11-14T18:09:19.748814+00:00"
   }
 }
