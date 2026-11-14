@@ -1,8 +1,6 @@
 {
   "initialized": true,
-  "subscribers": {
-    "5107473186": "2026-11-14T02:12:48.553520+00:00"
-  },
+  "subscribers": {},
   "failures": {},
   "last_fetch": {
     "jsearch": "2026-11-14T02:14:23.956533+00:00",
