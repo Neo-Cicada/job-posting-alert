@@ -2,14 +2,8 @@
 
 # A job is sent if its title contains one of these (case does not matter).
 job_titles:
-  - virtual assistant
-  - customer support
-
-# A job is skipped if its title contains one of these whole words.
-# Example:
-# exclude:
-#   - senior
-#   - intern
+  - Software Engineer
+  - AI Engineer
 exclude: []
 
 # Switch each source on (true) or off (false).
