@@ -316,3 +316,38 @@ def test_recent_cache_drops_jobs_older_than_14_days_and_is_saved(now, tmp_path):
     assert sorted(state.recent) == ["k:0", "k:1"]
     state.save(tmp_path / "seen.json")
     assert sorted(State.load(tmp_path / "seen.json").recent) == ["k:0", "k:1"]
+
+
+# --- reposts and one post on two boards ---------------------------------------
+
+def test_repost_with_a_new_id_is_not_sent_again(now, config):
+    state = State({"initialized": True, "subscribers": {"1": "t"}})
+    first = make_job(id="indeed:1", title="Virtual Assistant", company="Acme Inc.")
+    deliver(build_queue([first], config, state, now), FakeTelegram(), state, now, pause=0)
+
+    later = now + timedelta(hours=5)
+    repost = make_job(id="indeed:2", title="virtual  assistant", company="ACME, Inc", posted_at=later)
+    other = make_job(id="indeed:3", title="Virtual Assistant", company="Other Co", posted_at=later)
+    queue = build_queue([repost, other], config, state, later)
+    assert [j.id for j in queue] == ["indeed:3"]  # same title at another company is a different job
+    assert state.is_known("indeed:2")
+
+
+def test_one_post_on_two_boards_is_sent_once(now, config):
+    state = State({"initialized": True})
+    a = make_job(id="indeed:1", title="Virtual Assistant", company="Acme")
+    b = make_job(id="linkedin:9", title="Virtual Assistant", company="Acme", posted_at=now - timedelta(hours=1))
+    no_company = [make_job(id=f"x:{i}", company=None) for i in range(2)]
+    queue = build_queue([a, b] + no_company, config, state, now)
+    assert sorted(j.id for j in queue) == ["indeed:1", "x:0", "x:1"]  # no company: never merged
+    assert state.is_known("linkedin:9")
+
+
+def test_a_reposted_job_can_come_back_after_7_days(now, config, tmp_path):
+    state = State({"initialized": True, "subscribers": {"1": "t"}})
+    deliver(build_queue([make_job(id="a:1")], config, state, now), FakeTelegram(), state, now, pause=0)
+    state.save(tmp_path / "seen.json")
+    state = State.load(tmp_path / "seen.json")
+    assert state.is_repost(make_job(id="a:2"))
+    state.prune(now + timedelta(days=8))
+    assert not state.is_repost(make_job(id="a:2"))

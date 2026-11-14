@@ -16,7 +16,7 @@ from .config import load_config, save_config
 from .matching import job_matches, region_allowed, title_matches
 from .models import Job
 from .sources import SOURCES
-from .state import State
+from .state import State, post_key
 from .telegram import Telegram, TelegramError, format_job, process_commands, time_ago
 
 log = logging.getLogger("jobbot")
@@ -73,9 +73,17 @@ def build_queue(
     newest first. On the very first run only the 10 newest are kept and the rest
     are marked as seen."""
     fresh: dict[str, Job] = {}
+    reposts = 0
     for job in jobs:
-        if job.id not in fresh and not state.is_known(job.id) and job_matches(job, config, now):
-            fresh[job.id] = job
+        if job.id in fresh or state.is_known(job.id) or not job_matches(job, config, now):
+            continue
+        if state.is_repost(job):  # same title and company as a job sent this week
+            state.mark_seen(job.id, now)
+            reposts += 1
+            continue
+        fresh[job.id] = job
+    if reposts:
+        log.info("Skipped %d reposted job(s)", reposts)
     new = sorted(fresh.values(), key=lambda j: j.posted_at, reverse=True)
 
     # If every source failed, this is not the real first run yet.
@@ -95,7 +103,25 @@ def build_queue(
     held = [
         j for j in state.pending if title_matches(j.title, config["job_titles"], config["exclude"])
     ]
-    return held + new
+    return _one_per_post(held + new, state, now)
+
+
+def _one_per_post(queue: list[Job], state: State, now: datetime) -> list[Job]:
+    """Keep the first of jobs with the same title and company (one post on two
+    job boards); the others are marked as seen."""
+    kept: list[Job] = []
+    keys: set[str] = set()
+    for job in queue:
+        key = post_key(job)
+        if key and key in keys:
+            state.mark_seen(job.id, now)
+            continue
+        if key:
+            keys.add(key)
+        kept.append(job)
+    if len(kept) < len(queue):
+        log.info("Skipped %d job(s) listed on more than one board", len(queue) - len(kept))
+    return kept
 
 
 def broadcast(telegram: Telegram, state: State, text: str) -> int:
@@ -124,7 +150,7 @@ def deliver(queue: list[Job], telegram: Telegram, state: State, now: datetime, p
         if broadcast(telegram, state, format_job(job, now)) == 0:
             held_back.insert(0, job)
             continue
-        state.mark_seen(job.id, now)
+        state.mark_sent(job, now)
         state.just_sent.append(job.id)
         sent += 1
         time.sleep(pause)  # at most about one message a second per chat
@@ -150,7 +176,13 @@ def send_welcomes(telegram: Telegram, config, state: State, now: datetime, pause
         if not state.is_subscribed(chat_id):
             continue
         already = len(state.just_sent)  # jobs this person just got as regular alerts
-        jobs = [j for j in state.recent_jobs() if j.id not in state.just_sent and _matches_now(j, config)]
+        jobs, posts = [], set()
+        for job in state.recent_jobs():
+            key = post_key(job) or job.id
+            if job.id in state.just_sent or key in posts or not _matches_now(job, config):
+                continue
+            posts.add(key)  # the first batch must not repeat a post either
+            jobs.append(job)
         jobs = jobs[: max(0, WELCOME_LIMIT - already)]
         try:
             if jobs:

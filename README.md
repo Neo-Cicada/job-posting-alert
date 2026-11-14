@@ -23,8 +23,11 @@ Each run:
      regions (for example "USA Only") are dropped.
 4. Sends one Telegram message per job to every subscriber, at most 20 jobs per run.
    Extra matches are held back, announced in a one-line summary, and sent on the next run.
-5. Saves sent job IDs to `seen.json` so nothing is sent twice. Entries older than
-   7 days are dropped. The workflow commits `seen.json` and `config.yml` back to the repo.
+5. Saves sent job IDs to `seen.json` so nothing is sent twice. It also saves each
+   sent job's title and company: a job with the same title from the same company is
+   skipped, which filters reposts and one post listed on two job boards. Entries
+   older than 7 days are dropped, so a job that keeps being reposted comes back at
+   most once a week. The workflow commits `seen.json` and `config.yml` back to the repo.
 
 While nobody is subscribed, the bot does nothing. On the first run with a
 subscriber only the 10 newest matches are sent; the rest are marked as seen.

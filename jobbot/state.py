@@ -4,6 +4,7 @@ failure counts."""
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -12,6 +13,16 @@ from .models import Job
 SEEN_TTL = timedelta(days=7)
 RECENT_TTL = timedelta(days=14)
 RECENT_MAX = 100
+
+
+def post_key(job: Job) -> str | None:
+    """The same job from the same company, whatever its id: a repost, or one
+    post on two job boards. None when there is no company to compare."""
+    def clean(text: str) -> str:
+        return " ".join(re.sub(r"[^\w]+", " ", text.casefold()).split())
+
+    title, company = clean(job.title), clean(job.company or "")
+    return f"{company}|{title}" if title and company else None
 
 
 class State:
@@ -31,6 +42,8 @@ class State:
         self.recent: dict[str, Job] = {
             j["id"]: Job.from_dict(j) for j in data.get("recent", [])
         }
+        # Title and company of every job sent in the last 7 days -> ISO time sent.
+        self.sent_posts: dict[str, str] = dict(data.get("sent_posts", {}))
         self.just_sent: list[str] = []  # job ids sent in this run; not saved
         self.skipped_sources: list[str] = []  # not due yet in this run; not saved
         self.scan_requested = False  # someone sent /scan; not saved
@@ -51,6 +64,7 @@ class State:
             "pending": [j.to_dict() for j in self.pending],
             "recent": [j.to_dict() for j in self.recent_jobs()],
             "seen": dict(sorted(self.seen.items())),
+            "sent_posts": dict(sorted(self.sent_posts.items())),
         }
         path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
@@ -84,12 +98,26 @@ class State:
     def mark_seen(self, job_id: str, now: datetime) -> None:
         self.seen[job_id] = now.isoformat()
 
+    def is_repost(self, job: Job) -> bool:
+        """A job with this title from this company was already sent."""
+        return post_key(job) in self.sent_posts
+
+    def mark_sent(self, job: Job, now: datetime) -> None:
+        self.mark_seen(job.id, now)
+        key = post_key(job)
+        if key:
+            # Keep the first time: a job that is reposted every day comes back
+            # once a week instead of never.
+            self.sent_posts.setdefault(key, now.isoformat())
+
     def prune(self, now: datetime) -> None:
         """Drop seen entries older than 7 days."""
         cutoff = now - SEEN_TTL
-        self.seen = {
-            job_id: ts for job_id, ts in self.seen.items() if datetime.fromisoformat(ts) >= cutoff
-        }
+
+        def fresh(entries: dict[str, str]) -> dict[str, str]:
+            return {k: ts for k, ts in entries.items() if datetime.fromisoformat(ts) >= cutoff}
+
+        self.seen, self.sent_posts = fresh(self.seen), fresh(self.sent_posts)
 
     def hours_since_fetch(self, source: str, now: datetime) -> float | None:
         if source not in self.last_fetch:
