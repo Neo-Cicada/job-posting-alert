@@ -303,3 +303,73 @@ def test_indeed_and_linkedin_intervals_fit_their_own_quota():
     config = {"job_titles": ["a", "b"], "indeed": {"monthly_requests": 100}}
     assert indeed.min_interval_hours(config) == 17
     assert linkedin.min_interval_hours(config) == 9  # no setting: 200, like JSearch
+
+
+# --- extra details shown in the message ----------------------------------------
+
+def test_indeed_details():
+    jobs = indeed.parse((FIXTURES / "indeed.json").read_text())
+    job = jobs[3]
+    assert (job.job_type, job.work_setup, job.level) == ("Full-time", "Remote", None)
+    assert job.tags == ["Promotion to permanent employee", "Paid training"]  # "Full-time", "Remote" left out
+    assert job.summary.startswith("Job Title: Ecommerce Account Analyst - Virtual Assistant")
+    assert job.summary.endswith("…") and len(job.summary) <= 201 and "*" not in job.summary
+    # "Work from Home" counts as remote even though Indeed's flag says no,
+    # and a job that is not flagged remote is not called on-site.
+    assert (jobs[0].job_type, jobs[0].work_setup) == ("Part-time", "Remote")
+    assert jobs[1].work_setup is None
+    assert jobs[2].job_type is None
+
+
+def test_linkedin_details():
+    jobs = linkedin.parse((FIXTURES / "linkedin.json").read_text())
+    assert (jobs[0].job_type, jobs[0].work_setup, jobs[0].level) == ("Full-time", None, "Mid-Senior level")
+    assert jobs[1].level is None  # "Not Applicable" or missing
+    assert jobs[5].work_setup == "Remote"
+    assert jobs[0].tags == []
+    assert jobs[0].summary.startswith("Administrative Assistant Compensation: $1400-$2500 USD Per Month!")
+
+
+def test_jsearch_details():
+    raw = json.dumps({"data": [{
+        "job_uid": "a", "job_title": "VA", "job_apply_link": "https://x/a",
+        "job_posted_at_timestamp": 1794601152, "job_location": "Philippines",
+        "job_employment_types": ["CONTRACTOR"], "job_is_remote": True,
+        "job_description": "Line one.\n\nLine two.",
+    }]})
+    job = jsearch.parse(raw)[0]
+    assert (job.job_type, job.work_setup, job.summary) == ("Contract", "Remote", "Line one. Line two.")
+    old = jsearch.parse((FIXTURES / "jsearch.json").read_text())[0]  # sample without a description
+    assert old.summary is None and old.work_setup is None
+
+
+def test_remoteok_details():
+    jobs = remoteok.parse((FIXTURES / "remoteok_details.json").read_text())
+    assert (jobs[0].job_type, jobs[0].work_setup, jobs[0].level) == (None, "Remote", None)
+    assert jobs[0].tags == ["web3", "sys admin", "finance", "exec", "content writing"]
+    assert jobs[0].summary.startswith("About the Role We are looking for a Global Partnerships BD Lead")
+    assert "DoiT’s" in jobs[1].summary  # the feed sends this as "DoiTâ\x80\x99s"
+
+
+def test_weworkremotely_details():
+    jobs = weworkremotely.parse((FIXTURES / "weworkremotely_details.rss").read_text())
+    assert (jobs[0].job_type, jobs[0].work_setup) == ("Full-time", "Remote")
+    assert jobs[0].tags == ["Communication Skills"]
+    assert jobs[0].summary.startswith("This is a remote position.")  # "Headquarters: ... URL: ..." is dropped
+    assert jobs[1].job_type == "Contract"
+    assert len(jobs[1].tags) == 5
+
+
+def test_himalayas_details():
+    jobs = himalayas.parse((FIXTURES / "himalayas_details.json").read_text())
+    assert (jobs[0].job_type, jobs[0].work_setup, jobs[0].level) == ("Full-time", "Remote", "Senior")
+    assert (jobs[1].job_type, jobs[1].level) == ("Contract", "Mid-level")
+    assert jobs[0].tags == []
+    assert jobs[0].summary.startswith("helps companies in the US and Europe hire experienced engineers")
+
+
+def test_jobicy_details():
+    jobs = jobicy.parse((FIXTURES / "jobicy_details.json").read_text())
+    assert (jobs[0].job_type, jobs[0].work_setup, jobs[0].level) == ("Full-time", "Remote", "Director")
+    assert jobs[1].level is None  # Jobicy says "Any"
+    assert jobs[0].summary.startswith("Unstructured is defining the standard")

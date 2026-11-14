@@ -1,0 +1,68 @@
+{
+ "jobs": [
+  {
+   "title": "Senior React Full-stack Developer",
+   "excerpt": "helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest.",
+   "companyName": "lemon.io",
+   "companySlug": "lemon-io",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Senior"
+   ],
+   "currency": "USD",
+   "locationRestrictions": [
+    "Albania",
+    "Andorra",
+    "Argentina",
+    "Australia"
+   ],
+   "categories": [
+    "Senior-Full-Stack-Developer-(React-Node.Js)",
+    "Senior-React-Developer",
+    "Senior-Full-Stack-Engineer-(React-Node.Js)",
+    "Senior-ReactJS-Developer",
+    "Senior-Full-Stack-Development",
+    "Senior-Fullstack-Developer"
+   ],
+   "parentCategories": [],
+   "pubDate": 1794317072,
+   "expiryDate": 1796908875,
+   "applicationLink": "https://himalayas.app/companies/lemon-io/jobs/senior-react-full-stack-developer?utm_source=api",
+   "guid": "https://himalayas.app/companies/lemon-io/jobs/senior-react-full-stack-developer"
+  },
+  {
+   "title": "Software Engineer, AI Coding Tasks (Contract)",
+   "excerpt": "We're looking for experienced software engineers to build AI coding tasks from a codebase they know well.",
+   "companyName": "Askable",
+   "companySlug": "askable",
+   "employmentType": "Contractor",
+   "minSalary": 100,
+   "maxSalary": 100,
+   "salaryPeriod": "hourly",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": "USD",
+   "locationRestrictions": [],
+   "categories": [
+    "Freelance-AI-Software-Engineer",
+    "Contract-Software-Engineer",
+    "AI-ML-Software-Engineer",
+    "Contract-Software-Engineering-Jobs",
+    "AI-Coding-Specialist",
+    "Software-Engineer",
+    "Developer"
+   ],
+   "parentCategories": [
+    "Developer"
+   ],
+   "pubDate": 1792198336,
+   "expiryDate": 1794790336,
+   "applicationLink": "https://himalayas.app/companies/askable/jobs/software-engineer-ai-coding-tasks-contract?utm_source=api",
+   "guid": "https://himalayas.app/companies/askable/jobs/software-engineer-ai-coding-tasks-contract"
+  }
+ ]
+}

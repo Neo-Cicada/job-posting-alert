@@ -11,6 +11,7 @@ import json
 from datetime import datetime, timezone
 
 from ..models import Job
+from ..text import job_type_label, plain, summarize
 
 NAME = "Jobicy"
 URL = "https://jobicy.com/api/jobs"
@@ -39,6 +40,11 @@ def _pay(item: dict) -> str | None:
     return f"{item.get('salaryCurrency') or ''} {amount}".strip() + (f"/{period}" if period else "")
 
 
+def _level(item: dict) -> str | None:
+    level = plain(item.get("jobLevel"))
+    return None if level.casefold() in ("", "any") else level
+
+
 def parse(raw: str) -> list[Job]:
     jobs = []
     for item in json.loads(raw).get("jobs") or []:
@@ -58,6 +64,10 @@ def parse(raw: str) -> list[Job]:
                 url=item["url"],
                 source=NAME,
                 remote=True,
+                job_type=job_type_label(item.get("jobType")),
+                work_setup="Remote",
+                level=_level(item),
+                summary=summarize(item.get("jobExcerpt") or item.get("jobDescription")),
             )
         )
     return jobs

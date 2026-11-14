@@ -22,6 +22,10 @@ Each run:
      Philippines, Asia, APAC, worldwide or anywhere. Jobs restricted to other
      regions (for example "USA Only") are dropped.
 4. Sends one Telegram message per job to every subscriber, at most 20 jobs per run.
+   A message shows the title, company, pay, region, when it was posted, the source
+   and the link, plus these when the job board gives them: job type (full-time,
+   contract, ...), work setup (remote or hybrid), experience level, up to 5 tags,
+   and the first two lines or so of the description.
    Extra matches are held back, announced in a one-line summary, and sent on the next run.
 5. Saves sent job IDs to `seen.json` so nothing is sent twice. It also saves each
    sent job's title and company: a job with the same title from the same company is
@@ -276,7 +280,9 @@ python -m jobbot
 
 Every source is one module in `jobbot/sources/` that returns a list of `Job`
 objects (`jobbot/models.py`): `id`, `title`, `company`, `location`, `pay`,
-`posted_at` (UTC), `url`, `source`.
+`posted_at` (UTC), `url`, `source`. Optional extras for the message: `job_type`,
+`work_setup`, `level`, `tags`, `summary`; `jobbot/text.py` has helpers that clean
+them up (`job_type_label`, `top_tags`, `summarize`).
 
 1. Create `jobbot/sources/mysource.py`:
 

@@ -11,12 +11,18 @@ import json
 import re
 
 from ..models import Job
-from .jsearch import _pay, _posted_at, api_key, quota_interval_hours, search
+from ..text import top_tags
+from .jsearch import _pay, _posted_at, api_key, details, quota_interval_hours, search
 
 NAME = "Indeed"
 URL = "https://api.openwebninja.com/realtime-indeed-data/search"
 
 _COUNTRIES = {"PH": "Philippines"}
+# Indeed's attribute labels mix skills with things the message already says.
+_NOT_TAGS = (
+    "Full-time", "Part-time", "Contract", "Temporary", "Internship", "Permanent",
+    "Remote", "Work from home", "Hybrid work", "Hybrid",
+)
 
 
 def _settings(config) -> dict:
@@ -38,6 +44,24 @@ def _location(item: dict) -> str | None:
     if not country or re.search(rf"\b{re.escape(country)}\b", text, re.I):
         return text
     return f"{text}, {country}"
+
+
+def _work_setup(item: dict) -> str | None:
+    """Indeed's remote flag misses some remote jobs, so "not remote" is not
+    reported as on-site."""
+    if item.get("job_is_remote") or re.search(r"work from home|remote", str(item.get("job_location")), re.I):
+        return "Remote"
+    return "Hybrid" if item.get("job_indeed_is_hybrid") else None
+
+
+def _level(item: dict) -> str | None:
+    levels = [str(x.get("label") if isinstance(x, dict) else x) for x in item.get("job_indeed_experience_levels") or []]
+    return ", ".join(x for x in levels if x and x != "None") or None
+
+
+def _tags(item: dict) -> list[str]:
+    labels = [a.get("label") for a in item.get("job_indeed_attributes") or [] if isinstance(a, dict)]
+    return top_tags(labels, skip=_NOT_TAGS)
 
 
 def parse(raw: str) -> list[Job]:
@@ -63,6 +87,10 @@ def parse(raw: str) -> list[Job]:
                 url=url,
                 source=NAME,
                 remote=bool(item.get("job_is_remote")),
+                work_setup=_work_setup(item),
+                level=_level(item),
+                tags=_tags(item),
+                **details(item),
             )
         )
     return jobs

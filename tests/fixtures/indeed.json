@@ -17,6 +17,9 @@
    "employer_name": "CEO Concierge",
    "job_publisher": "Indeed",
    "job_employment_type": "PARTTIME",
+   "job_employment_types": [
+    "PARTTIME"
+   ],
    "job_apply_link": "http://ph.indeed.com/job/capital-projects-coordinator-7b71f4a87fa1b97a",
    "job_apply_is_direct": false,
    "job_is_remote": false,
@@ -32,7 +35,23 @@
    "job_max_salary": 350,
    "job_salary_period": "HOUR",
    "job_uid": "7b71f4a87fa1b97a",
-   "job_indeed_is_hybrid": false
+   "job_indeed_is_hybrid": false,
+   "job_indeed_attributes": [
+    {
+     "key": "6XKJS",
+     "label": "Accounts payable"
+    },
+    {
+     "key": "75GKK",
+     "label": "Part-time"
+    },
+    {
+     "key": "NTT75",
+     "label": "Organisational skills"
+    }
+   ],
+   "job_indeed_experience_levels": [],
+   "job_description": "*Capital Projects Coordinator*\n\n*Part-time | Remote | Virtual Assistant*\n*Salary: 4$-6$ per hour*\n*Functions:* Project Coordination, Construction Administration, Purchasing, Vendor Management & Financial Tracking\n\nWe are looking for a proactive and detail-oriented *Capital Projects Coordinator* to support US-based store relocations, remodels, and capital improvement projects. The ideal candidate has experience in project coordination, purchasing, vendor management, and financial tracking, with strong organizational skills and the ability to manage deadlines, resolve issues, and ensure projects"
   },
   {
    "job_id": "aW5kZWVkOjNmNGZlOTBlZGM2ZjFlNDM",
@@ -40,6 +59,9 @@
    "employer_name": "Office Beacon (Philippines) Inc",
    "job_publisher": "Indeed",
    "job_employment_type": "FULLTIME",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "http://ph.indeed.com/job/medical-administrative-assistant-psychiatry-3f4fe90edc6f1e43",
    "job_apply_is_direct": false,
    "job_is_remote": false,
@@ -55,7 +77,43 @@
    "job_max_salary": null,
    "job_salary_period": null,
    "job_uid": "3f4fe90edc6f1e43",
-   "job_indeed_is_hybrid": false
+   "job_indeed_is_hybrid": false,
+   "job_indeed_attributes": [
+    {
+     "key": "3K96F",
+     "label": "Free parking"
+    },
+    {
+     "key": "4E8M2",
+     "label": "Promotion to permanent employee"
+    },
+    {
+     "key": "4EH26",
+     "label": "Paid training"
+    },
+    {
+     "key": "7CRYT",
+     "label": "Company Christmas gift"
+    },
+    {
+     "key": "CF3CP",
+     "label": "Full-time"
+    },
+    {
+     "key": "QWSRZ",
+     "label": "Company events"
+    },
+    {
+     "key": "Z83JF",
+     "label": "Opportunities for promotion"
+    },
+    {
+     "key": "ZMB6W",
+     "label": "On-site parking"
+    }
+   ],
+   "job_indeed_experience_levels": [],
+   "job_description": "We are looking for a dedicated and detail-oriented *Medical Administrative Assistant* to support a growing U.S.-based psychiatry practice.\n\nIn this role, you will serve as the practice's front-office support, managing patient appointments, insurance-related tasks, phone and email inquiries, and electronic health records (EHR).\n\nYou will work closely with the provider to ensure smooth daily operations while delivering professional, empathetic, and reliable support to patients.\n\n*Key Responsibilities*\n\n* *Patient Scheduling:* Book, confirm, reschedule, and cancel telehealth and in-office appoint"
   },
   {
    "job_id": "aW5kZWVkOjJkZDBmNTNiYzJmNzIyZTE",
@@ -63,6 +121,7 @@
    "employer_name": "Aereach Strategic Partners",
    "job_publisher": "careers-page.com",
    "job_employment_type": null,
+   "job_employment_types": [],
    "job_apply_link": "https://aereach-strategic-partners.careers-page.com/jobs/e15905ae-0415-49a6-92e7-b16bca915cb8?utm_medium=free_job_board&utm_source=indeed",
    "job_apply_is_direct": true,
    "job_is_remote": false,
@@ -78,7 +137,23 @@
    "job_max_salary": null,
    "job_salary_period": null,
    "job_uid": "2dd0f53bc2f722e1",
-   "job_indeed_is_hybrid": false
+   "job_indeed_is_hybrid": false,
+   "job_indeed_attributes": [
+    {
+     "key": "HFDVW",
+     "label": "Bachelor's"
+    },
+    {
+     "key": "KYZ6U",
+     "label": "Accounting"
+    },
+    {
+     "key": "N52TH",
+     "label": "Data entry"
+    }
+   ],
+   "job_indeed_experience_levels": [],
+   "job_description": "Role Summary\n\nThe AI Manager is a remote professional who specializes in running AI platforms and programs for entrepreneurs. The role is a three-way partnership:\n\nThe Entrepreneur sets direction, makes the judgment calls, and approves anything that matters.\nThe AI handles routine work at speed: drafting, sorting, summarizing, researching, and processing.\nThe AI Manager runs the AI every day, checks its work, handles what AI cannot, and owns the results.\n\nThe AI Manager does not just use AI tools. They are accountable for the output of the work the AI does. They learn how the entrepreneur thin"
   },
   {
    "job_id": "aW5kZWVkOjEzNDY5YTA4NDM5YzJhODI",
@@ -86,6 +161,9 @@
    "employer_name": "The Virtual Navigators",
    "job_publisher": "Indeed",
    "job_employment_type": "FULLTIME",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "http://ph.indeed.com/job/virtual-assistant-account-representative-ecommerce-13469a08439c2a82",
    "job_apply_is_direct": false,
    "job_is_remote": true,
@@ -101,7 +179,31 @@
    "job_max_salary": 30000,
    "job_salary_period": "MONTH",
    "job_uid": "13469a08439c2a82",
-   "job_indeed_is_hybrid": false
+   "job_indeed_is_hybrid": false,
+   "job_indeed_attributes": [
+    {
+     "key": "4E8M2",
+     "label": "Promotion to permanent employee"
+    },
+    {
+     "key": "4EH26",
+     "label": "Paid training"
+    },
+    {
+     "key": "CF3CP",
+     "label": "Full-time"
+    },
+    {
+     "key": "DSQF7",
+     "label": "Remote"
+    },
+    {
+     "key": "N83EH",
+     "label": "Work from home"
+    }
+   ],
+   "job_indeed_experience_levels": [],
+   "job_description": "*Job Title: *Ecommerce Account Analyst - Virtual Assistant [Work From Home]\n*Schedule: *Monday-Friday 9 AM-5 PM Pacific Time\n*Salary: *P20,000-P30,000 per month\n\nWe're looking for sharp, committed, and hard-working individuals to join our team. As a virtual assistant, you will play a significant role in assisting customers and managing front-end ecommerce operations.\n\n_*Responsibilities*_\n1. Orders: Take, ship, and track customer orders or process refunds\n2. Customer inquiries: Answer inquiries sent via email or through phone calls\n3. Reporting: Prepare reports or report new relevant informati"
   },
   {
    "job_id": "aW5kZWVkOmMxODRhY2JjZGEwOTViOTI",
@@ -109,6 +211,9 @@
    "employer_name": "Pavago",
    "job_publisher": "Workable",
    "job_employment_type": "FULLTIME",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "https://apply.workable.com/j/8A41A3BD62",
    "job_apply_is_direct": true,
    "job_is_remote": true,
@@ -124,7 +229,23 @@
    "job_max_salary": null,
    "job_salary_period": null,
    "job_uid": "c184acbcda095b92",
-   "job_indeed_is_hybrid": false
+   "job_indeed_is_hybrid": false,
+   "job_indeed_attributes": [
+    {
+     "key": "CF3CP",
+     "label": "Full-time"
+    },
+    {
+     "key": "DSQF7",
+     "label": "Remote"
+    },
+    {
+     "key": "Z834T",
+     "label": "Time management"
+    }
+   ],
+   "job_indeed_experience_levels": [],
+   "job_description": "Virtual Assistant (Executive Support, CRM & Operations) – Remote | U.S. Hours\n\nPosition Type: Full-Time, Remote\nWorking Hours: U.S. Business Hours (flexible based on client needs)\n\nAbout the Role\n\nAt Pavago, one of our clients is hiring a highly organized and proactive Virtual Assistant (VA) to provide reliable executive, administrative, CRM, and operational support.\n\nThis is not a passive administrative role. You’ll serve as an execution partner, helping keep calendars, communication, records, projects, and day-to-day priorities organized and moving forward.\n\nYou’ll work across multiple busin"
   },
   {
    "job_id": "aW5kZWVkOmYxZjFhMWJmZGUwY2RmZmQ",
@@ -132,6 +253,9 @@
    "employer_name": "Cool blue VA",
    "job_publisher": "Indeed",
    "job_employment_type": "FULLTIME",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "http://ph.indeed.com/job/virtual-assistant-client-placement-f1f1a1bfde0cdffd",
    "job_apply_is_direct": false,
    "job_is_remote": false,
@@ -147,7 +271,27 @@
    "job_max_salary": 4.5,
    "job_salary_period": "HOUR",
    "job_uid": "f1f1a1bfde0cdffd",
-   "job_indeed_is_hybrid": false
+   "job_indeed_is_hybrid": false,
+   "job_indeed_attributes": [
+    {
+     "key": "4EH26",
+     "label": "Paid training"
+    },
+    {
+     "key": "8QFQV",
+     "label": "Sales"
+    },
+    {
+     "key": "99B7P",
+     "label": "Customer service"
+    },
+    {
+     "key": "CF3CP",
+     "label": "Full-time"
+    }
+   ],
+   "job_indeed_experience_levels": [],
+   "job_description": "*Work Setup:* Remote | Work from Home\n*Location:* Philippines\n*Compensation:* $4.50 USD per hour OR 40,000 PHP/month (conversion may vary)\n\nAre you a confident communicator with a strong background in sales and outbound calling? We are looking for a motivated and professional *Virtual Assistant* to support our client's operations by handling client interactions and delivering an excellent customer experience.\n\nKey Responsibilities\n\n* Handle outbound calls and communicate professionally with prospective and existing clients.\n* Build rapport with clients through clear, confident, and engaging co"
   },
   {
    "job_id": "aW5kZWVkOmQzOTcwZTcwMWNiZjM3YzI",
@@ -155,6 +299,9 @@
    "employer_name": "The Virtual Navigators",
    "job_publisher": "Indeed",
    "job_employment_type": "FULLTIME",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "http://ph.indeed.com/job/business-analyst-supply-chain-and-inventory-management-virtual-assistant-d3970e701cbf37c2",
    "job_apply_is_direct": false,
    "job_is_remote": false,
@@ -170,7 +317,27 @@
    "job_max_salary": 40000,
    "job_salary_period": "MONTH",
    "job_uid": "d3970e701cbf37c2",
-   "job_indeed_is_hybrid": false
+   "job_indeed_is_hybrid": false,
+   "job_indeed_attributes": [
+    {
+     "key": "4E8M2",
+     "label": "Promotion to permanent employee"
+    },
+    {
+     "key": "4EH26",
+     "label": "Paid training"
+    },
+    {
+     "key": "CF3CP",
+     "label": "Full-time"
+    },
+    {
+     "key": "N83EH",
+     "label": "Work from home"
+    }
+   ],
+   "job_indeed_experience_levels": [],
+   "job_description": "*Job Title: *Business Analyst (Ecommerce Virtual Assistant)\n*Schedule: *6AM-2PM, Tuesday to Saturday\n*Salary: *P25,000-P40,000\n\nWe're looking for sharp, committed, and hard-working individuals to join our team. As a virtual assistant, you will be managing inventory, performing bookkeeping, and maintaining product listing for ecommerce operations.\n\n_*Responsibilities*_\n1. Full sets of accounts (bookkeeping, bank reconciliation, reporting, etc)\n2. Tax computation and filing\n3. Inventory management and control\n4. Product research and development\n\n_*Requirements*_\n- English proficiency\n- High-spee"
   },
   {
    "job_id": "aW5kZWVkOjhkODM5YmJmNmMzMjg5ZmQ",
@@ -178,6 +345,7 @@
    "employer_name": "Cleardesk",
    "job_publisher": "cleardeskconnect.com",
    "job_employment_type": null,
+   "job_employment_types": [],
    "job_apply_link": "https://cleardeskconnect.com/careers/healthcare-scheduler-463a29",
    "job_apply_is_direct": true,
    "job_is_remote": true,
@@ -193,7 +361,15 @@
    "job_max_salary": null,
    "job_salary_period": null,
    "job_uid": "8d839bbf6c3289fd",
-   "job_indeed_is_hybrid": false
+   "job_indeed_is_hybrid": false,
+   "job_indeed_attributes": [
+    {
+     "key": "DSQF7",
+     "label": "Remote"
+    }
+   ],
+   "job_indeed_experience_levels": [],
+   "job_description": "Want a remote role where your skills bring structure to busy teams, and your work truly helps people? At ClearDesk, you’ll get the flexibility to work from home, the stability of long-term placement, and the chance to be part of something that actually matters.\n\nOur Story Starts with People Like You\n\nThe two founders, best friends, were running businesses that needed great talent fast. So, they started building remote teams across countries like the Philippines, Colombia, and India. Not only did it work, it thrived. They realized that talent isn’t limited by geography. With today’s technology "
   }
  ]
 }

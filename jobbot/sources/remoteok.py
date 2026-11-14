@@ -8,6 +8,7 @@ import json
 from datetime import datetime, timezone
 
 from ..models import Job
+from ..text import summarize, top_tags
 
 NAME = "Remote OK"
 URL = "https://remoteok.com/api"
@@ -49,6 +50,9 @@ def parse(raw: str) -> list[Job]:
                 url=item.get("url") or f"https://remoteok.com/remote-jobs/{item['id']}",
                 source=NAME,
                 remote=True,
+                work_setup="Remote",
+                tags=top_tags(item.get("tags")),
+                summary=summarize(item.get("description")),
             )
         )
     return jobs

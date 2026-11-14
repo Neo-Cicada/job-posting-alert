@@ -116,9 +116,16 @@ def format_job(job: Job, now: datetime) -> str:
         lines.append(esc(job.company))
     if job.pay:
         lines.append(f"Pay: {esc(job.pay)}")
+    facts = [fact for fact in (job.job_type, job.work_setup, job.level) if fact]
+    if facts:
+        lines.append(esc(" · ".join(facts)))
     if not job.always_allowed:
         region = "not stated" if region_unstated(job) else job.location
         lines.append(f"Region: {esc(region)}")
+    if job.tags:
+        lines.append(f"Tags: {esc(', '.join(job.tags))}")
+    if job.summary:
+        lines.append(f"<i>{esc(job.summary, quote=False)}</i>")
     lines.append(f"Posted {time_ago(job.posted_at, now)} · {esc(job.source)}")
     lines.append(esc(job.url))
     return "\n".join(lines)

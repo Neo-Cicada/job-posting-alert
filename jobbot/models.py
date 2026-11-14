@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, field
 from datetime import datetime, timezone
 
 
@@ -18,6 +18,12 @@ class Job:
     source: str  # human-readable source name, e.g. "Remote OK"
     remote: bool = True
     always_allowed: bool = False  # True for sources that only list PH-friendly jobs
+    # Extra details for the message. Each is shown only if the source has it.
+    job_type: str | None = None  # "Full-time", "Contract", ...
+    work_setup: str | None = None  # "Remote", "Hybrid" or "On-site"
+    level: str | None = None  # "Entry level", "Senior", ...
+    tags: list[str] = field(default_factory=list)  # skills or tags, at most 5
+    summary: str | None = None  # the start of the description, about 2 lines
 
     def to_dict(self) -> dict:
         data = asdict(self)

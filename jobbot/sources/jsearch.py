@@ -19,6 +19,7 @@ import re
 from datetime import datetime, timezone
 
 from ..models import Job
+from ..text import job_type_label, summarize
 
 NAME = "JSearch"
 URL = "https://api.openwebninja.com/jsearch/search"
@@ -106,6 +107,14 @@ def _pay(item: dict) -> str | None:
     return f"{currency} {amount}".strip() + (f"/{period}" if period else "")
 
 
+def details(item: dict) -> dict:
+    """Job type and summary, which JSearch, Indeed and LinkedIn name the same."""
+    return {
+        "job_type": job_type_label(item.get("job_employment_types") or item.get("job_employment_type")),
+        "summary": summarize(item.get("job_description")),
+    }
+
+
 def _location(item: dict) -> str | None:
     # job_location is the text Google shows, e.g. "Philippines" or "Makati, Philippines".
     if item.get("job_location"):
@@ -149,6 +158,8 @@ def parse(raw: str) -> list[Job]:
                 # Some posts have no location at all. Those are treated as "region
                 # not stated" (allow_unstated_region decides), not as on-site.
                 remote=bool(item.get("job_is_remote")) or location is None,
+                work_setup="Remote" if item.get("job_is_remote") else None,
+                **details(item),
             )
         )
     return jobs

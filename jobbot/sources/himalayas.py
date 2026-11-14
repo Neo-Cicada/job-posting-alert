@@ -13,6 +13,7 @@ import json
 from datetime import datetime, timezone
 
 from ..models import Job
+from ..text import job_type_label, summarize
 
 NAME = "Himalayas"
 URL = "https://himalayas.app/jobs/api/search"
@@ -64,6 +65,11 @@ def parse(raw: str) -> list[Job]:
                 url=url,
                 source=NAME,
                 remote=True,
+                job_type=job_type_label(item.get("employmentType")),
+                work_setup="Remote",
+                level=", ".join(str(s) for s in item.get("seniority") or []) or None,
+                # "categories" are job-title slugs, not skills, so no tags here.
+                summary=summarize(item.get("excerpt") or item.get("description")),
             )
         )
     return jobs

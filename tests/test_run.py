@@ -351,3 +351,40 @@ def test_a_reposted_job_can_come_back_after_7_days(now, config, tmp_path):
     assert state.is_repost(make_job(id="a:2"))
     state.prune(now + timedelta(days=8))
     assert not state.is_repost(make_job(id="a:2"))
+
+
+# --- extra details in the message ----------------------------------------------
+
+def test_message_with_all_details(now):
+    job = make_job(
+        title="Cloud Engineer", pay="PHP 80,000 a month", location="Makati, Philippines",
+        posted_at=now - timedelta(hours=5), source="LinkedIn",
+        job_type="Full-time", work_setup="Hybrid", level="Mid-Senior level",
+        tags=["AWS", "C++ & <Go>"], summary="We're hiring an engineer for R&D <platform>…",
+    )
+    assert format_job(job, now) == (
+        "<b>Cloud Engineer</b>\nAcme\nPay: PHP 80,000 a month\n"
+        "Full-time · Hybrid · Mid-Senior level\n"
+        "Region: Makati, Philippines\n"
+        "Tags: AWS, C++ &amp; &lt;Go&gt;\n"
+        "<i>We're hiring an engineer for R&amp;D &lt;platform&gt;…</i>\n"
+        "Posted 5h ago · LinkedIn\nhttps://example.com/job/1"
+    )
+    only_type = format_job(make_job(job_type="Contract"), now)
+    assert "\nContract\n" in only_type and "Tags:" not in only_type and "<i>" not in only_type
+
+
+def test_jobs_saved_before_the_details_existed_still_load(now, tmp_path):
+    from jobbot.models import Job
+
+    old = make_job().to_dict()
+    for key in ("job_type", "work_setup", "level", "tags", "summary"):
+        del old[key]
+    job = Job.from_dict(old)
+    assert (job.job_type, job.tags, job.summary) == (None, [], None)
+
+    state = State()
+    state.pending = [make_job(tags=["a"], summary="s", job_type="Full-time")]
+    state.save(tmp_path / "seen.json")
+    loaded = State.load(tmp_path / "seen.json").pending[0]
+    assert (loaded.tags, loaded.summary, loaded.job_type) == (["a"], "s", "Full-time")

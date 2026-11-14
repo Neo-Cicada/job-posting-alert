@@ -16,6 +16,9 @@
    "employer_name": "Remote Leverage",
    "job_publisher": "LinkedIn",
    "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "https://ph.linkedin.com/jobs/view/administrative-assistant-at-remote-leverage-4489157551",
    "job_apply_is_direct": false,
    "job_is_remote": null,
@@ -33,7 +36,9 @@
    "job_salary_period": null,
    "job_uid": "4489157551",
    "job_posted_at_date": "2026-11-14",
-   "job_posted_at_linkedin_label": "17 hours ago"
+   "job_posted_at_linkedin_label": "17 hours ago",
+   "job_seniority_level": "Mid-Senior level",
+   "job_description": "Administrative Assistant\nCompensation: $1400-$2500 USD Per Month!\nHiring REMOTE Administrative Assistant - Multiple positions immediately available. We help US businesses hire applicants from various countries for REMOTE job opportunities, and we have multiple open Administrative Assistant positions we need to immediately hire. You would be working directly with the business. This role involves supporting managers and teams with various administrative tasks to ensure smooth operations.\nResponsibilities:\nManage calendars, meetings, and appointments efficiently.\nHandle emails, calls, and interna"
   },
   {
    "job_id": "bGlua2VkaW46NDQ3NDc2NjI1NQ",
@@ -41,6 +46,9 @@
    "employer_name": "MicroSourcing",
    "job_publisher": "LinkedIn",
    "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "https://ph.linkedin.com/jobs/view/sales-executive-assistant-at-microsourcing-4474766255",
    "job_apply_is_direct": false,
    "job_is_remote": null,
@@ -58,7 +66,9 @@
    "job_salary_period": null,
    "job_uid": "4474766255",
    "job_posted_at_date": "2026-11-14",
-   "job_posted_at_linkedin_label": "5 hours ago"
+   "job_posted_at_linkedin_label": "5 hours ago",
+   "job_seniority_level": "Not Applicable",
+   "job_description": "Discover your 100% YOU with MicroSourcing!\nPosition: Sales Executive Assistant\nWork setup: Hybrid | Night shift\nLocation: Eastwood, Quezon City\nWhy join MicroSourcing?\nYou'll Have\nCompetitive Rewards: Enjoy above-market compensation, healthcare coverage on day one, plus one or more dependents, paid time-off with cash conversion, group life insurance, and performance bonuses\nA Collaborative Spirit: Contribute to a positive and engaging work environment by participating in company-sponsored events and activities.\nWork-Life Harmony: Enjoy the balance between work and life that suits you with flex"
   },
   {
    "job_id": "bGlua2VkaW46NDQ2NDI0NDY4Nw",
@@ -66,6 +76,9 @@
    "employer_name": "TaskUs",
    "job_publisher": "LinkedIn",
    "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "https://ph.linkedin.com/jobs/view/executive-assistant-at-taskus-4464244687",
    "job_apply_is_direct": false,
    "job_is_remote": null,
@@ -83,7 +96,9 @@
    "job_salary_period": null,
    "job_uid": "4464244687",
    "job_posted_at_date": "2026-11-14",
-   "job_posted_at_linkedin_label": "3 hours ago"
+   "job_posted_at_linkedin_label": "3 hours ago",
+   "job_seniority_level": "Not Applicable",
+   "job_description": "Job Description\nAbout TaskUs: TaskUs is a provider of outsourced digital services and next-generation customer experience to fast-growing technology companies, helping its clients represent, protect and grow their brands. Leveraging a cloud-based infrastructure, TaskUs serves clients in the fastest-growing sectors, including social media, e-commerce, gaming, streaming media, food delivery, ride-sharing, HiTech, FinTech, and HealthTech.\nThe People First culture at TaskUs has enabled the company to expand its workforce to approximately 60,000 employees globally. Presently, we have a presence in "
   },
   {
    "job_id": "bGlua2VkaW46NDQ4OTg3ODQ4NA",
@@ -91,6 +106,9 @@
    "employer_name": "Virtual Champs Global, Inc",
    "job_publisher": "LinkedIn",
    "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "https://ph.linkedin.com/jobs/view/executive-assistant-at-virtual-champs-global-inc-4489878484",
    "job_apply_is_direct": false,
    "job_is_remote": null,
@@ -108,7 +126,9 @@
    "job_salary_period": null,
    "job_uid": "4489878484",
    "job_posted_at_date": "2026-11-14",
-   "job_posted_at_linkedin_label": "7 hours ago"
+   "job_posted_at_linkedin_label": "7 hours ago",
+   "job_seniority_level": "Not Applicable",
+   "job_description": "Position: Executive Assistant to the COO\nWork Setup: Office-based – General Santos City or willing to relocate\nShift: 9:00 PM – 6:00 AM (Philippine Time)\nDaily Hours: 9 hours, including a 1-hour unpaid lunch break\nRole Overview:\nWe are looking for a highly reliable, proactive, and trustworthy Executive Assistant to support one of our busiest executives. The role requires strong integrity, energy, and intelligence, as well as the ability to handle confidential information and manage both professional and occasional personal tasks.\nThe ideal candidate should be comfortable working primarily on a"
   },
   {
    "job_id": "bGlua2VkaW46NDQ4OTMwMjA0Nw",
@@ -116,6 +136,9 @@
    "employer_name": "ClearDesk",
    "job_publisher": "LinkedIn",
    "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "https://ph.linkedin.com/jobs/view/real-estate-virtual-assistant-at-cleardesk-4489302047",
    "job_apply_is_direct": false,
    "job_is_remote": null,
@@ -133,7 +156,9 @@
    "job_salary_period": null,
    "job_uid": "4489302047",
    "job_posted_at_date": "2026-11-13",
-   "job_posted_at_linkedin_label": "18 hours ago"
+   "job_posted_at_linkedin_label": "18 hours ago",
+   "job_seniority_level": "Not Applicable",
+   "job_description": "Are you highly organized, detail-oriented, and creative? Do you enjoy combining admin precision with marketing flair? Want a remote role where you can play a key part in real estate operations and branding? At ClearDesk, you’ll get the stability of long-term placement, the flexibility of working from home, and the opportunity to support U.S.-based real estate teams in delivering exceptional service and engaging marketing to their clients.\nOur Story Starts with People Like You\nThe two founders, best friends, were running businesses that needed great talent fast. So, they started building remote"
   },
   {
    "job_id": "bGlua2VkaW46NDQ4OTU5MTc2NQ",
@@ -141,6 +166,9 @@
    "employer_name": "Outsource Direct",
    "job_publisher": "LinkedIn",
    "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "https://ph.linkedin.com/jobs/view/remote-operations-client-support-at-outsource-direct-4489591765",
    "job_apply_is_direct": false,
    "job_is_remote": true,
@@ -158,7 +186,9 @@
    "job_salary_period": null,
    "job_uid": "4489591765",
    "job_posted_at_date": "2026-11-13",
-   "job_posted_at_linkedin_label": "1 day ago"
+   "job_posted_at_linkedin_label": "1 day ago",
+   "job_seniority_level": "Mid-Senior level",
+   "job_description": "The platform is moving. Clients are hiring. Pioneer profiles are getting noticed. 👀\nOutsource Direct has been seeing more job postings, hires, and client activity, and clients are already reaching out to talent who joined early and completed their profiles.\nIf you’re a skilled Virtual Assistant, this is a good time to make sure you’re visible before the next client starts searching.\nClients May Be Looking For Support With\nInbox and calendar management\nScheduling and follow-ups\nCRM updates\nAdministrative support\nResearch\nData entry\nCustomer communication\nProject coordination\nDay-to-day business"
   },
   {
    "job_id": "bGlua2VkaW46NDQ4ODk4ODIxOQ",
@@ -166,6 +196,9 @@
    "employer_name": "ClearDesk",
    "job_publisher": "LinkedIn",
    "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "https://ph.linkedin.com/jobs/view/scheduler-c-level-executive-assistant-experience-at-cleardesk-4488988219",
    "job_apply_is_direct": false,
    "job_is_remote": null,
@@ -183,7 +216,9 @@
    "job_salary_period": null,
    "job_uid": "4488988219",
    "job_posted_at_date": "2026-11-13",
-   "job_posted_at_linkedin_label": "21 hours ago"
+   "job_posted_at_linkedin_label": "21 hours ago",
+   "job_seniority_level": "Not Applicable",
+   "job_description": "Want a remote role where your skills bring structure to busy teams, and your work truly helps people? At ClearDesk, you’ll get the flexibility to work from home, the stability of long-term placement, and the chance to be part of something that actually matters.\nOur Story Starts with People Like You\nThe two founders, best friends, were running businesses that needed great talent fast. So, they started building remote teams across countries like the Philippines, Colombia, and India. Not only did it work, it thrived. They realized that talent isn’t limited by geography. With today’s technology an"
   },
   {
    "job_id": "bGlua2VkaW46NDQ5MTAxMzM0NQ",
@@ -191,6 +226,9 @@
    "employer_name": "Outsourcey",
    "job_publisher": "LinkedIn",
    "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "https://ph.linkedin.com/jobs/view/real-estate-administration-support-at-outsourcey-4491013345",
    "job_apply_is_direct": false,
    "job_is_remote": null,
@@ -208,7 +246,9 @@
    "job_salary_period": null,
    "job_uid": "4491013345",
    "job_posted_at_date": "2026-11-13",
-   "job_posted_at_linkedin_label": "17 hours ago"
+   "job_posted_at_linkedin_label": "17 hours ago",
+   "job_seniority_level": "Associate",
+   "job_description": "Looking to take your career to the next level? Then this role is for you!\nJoin Outsourcey and be part of our mission to revolutionize global talent expansion! We connect businesses with dedicated full-time teams in the Philippines, offering cost-efficient solutions without compromising quality. Join us and help elevate businesses with complete control and comprehensive support, let's shape the future of work together!\nProfile Requirements:\n Previous experience in real estate administration, transaction coordination, office administration, or a similar support role; real estate industry experie"
   },
   {
    "job_id": "bGlua2VkaW46NDQ4OTgyNzEwMg",
@@ -216,6 +256,9 @@
    "employer_name": "MYCPE ONE",
    "job_publisher": "LinkedIn",
    "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "https://ph.linkedin.com/jobs/view/senior-executive-assistant-at-mycpe-one-4489827102",
    "job_apply_is_direct": false,
    "job_is_remote": null,
@@ -233,7 +276,9 @@
    "job_salary_period": "YEAR",
    "job_uid": "4489827102",
    "job_posted_at_date": "2026-11-13",
-   "job_posted_at_linkedin_label": "23 hours ago"
+   "job_posted_at_linkedin_label": "23 hours ago",
+   "job_seniority_level": "Associate",
+   "job_description": "Job Summary\nWe are looking for a highly organized and proactive Executive Assistant / Client Operations Coordinator to support day-to-day operations, client administration, project management, and executive scheduling. The ideal candidate should be comfortable managing multiple priorities independently, interacting with high-net-worth clients, handling confidential financial information, and leveraging technology to improve operational efficiency.\nKey Responsibilities\nManage complex, shifting schedules and calendars with minimal oversight, anticipating needs before they arise.\nOwn project work"
   },
   {
    "job_id": "bGlua2VkaW46NDQ3NTcxODk4Nw",
@@ -241,6 +286,9 @@
    "employer_name": "RemodelBoom",
    "job_publisher": "LinkedIn",
    "job_employment_type": "Full-time",
+   "job_employment_types": [
+    "FULLTIME"
+   ],
    "job_apply_link": "https://ph.linkedin.com/jobs/view/texting-agent-at-remodelboom-4475718987",
    "job_apply_is_direct": false,
    "job_is_remote": null,
@@ -258,7 +306,9 @@
    "job_salary_period": null,
    "job_uid": "4475718987",
    "job_posted_at_date": "2026-11-13",
-   "job_posted_at_linkedin_label": "19 hours ago"
+   "job_posted_at_linkedin_label": "19 hours ago",
+   "job_seniority_level": "Not Applicable",
+   "job_description": "About The Role\nWe’re looking for a confident, reliable, and tech-savvy Texting Agent to join our team. In this role, you’ll use a variety of communication platforms to engage with leads via SMS with the goal of scheduling in-person appointments. You’ll manage multiple conversations at once, assist in tracking lead responses, update call records, and ensure that all client-facing communication is timely and effective.\nThis role is ideal for someone who excels at written communication, enjoys a fast-paced and structured environment, and is comfortable navigating multiple tools and systems throug"
   }
  ]
 }

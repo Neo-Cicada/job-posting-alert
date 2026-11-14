@@ -16,7 +16,7 @@ import re
 from datetime import datetime, timedelta, timezone
 
 from ..models import Job
-from .jsearch import _pay, _posted_at, api_key, quota_interval_hours, search
+from .jsearch import _pay, _posted_at, api_key, details, quota_interval_hours, search
 
 NAME = "LinkedIn"
 URL = "https://api.openwebninja.com/realtime-linkedin-data/search"
@@ -37,6 +37,11 @@ def _posted_from_label(item: dict, now: datetime | None) -> datetime | None:
     if not found or now is None:
         return None
     return now - timedelta(**{found.group(2).lower() + "s": int(found.group(1))})
+
+
+def _level(item: dict) -> str | None:
+    level = str(item.get("job_seniority_level") or "").strip()
+    return None if level.casefold() in ("", "not applicable") else level
 
 
 def parse(raw: str, now: datetime | None = None) -> list[Job]:
@@ -64,6 +69,10 @@ def parse(raw: str, now: datetime | None = None) -> list[Job]:
                 # LinkedIn rarely says whether a job is remote. A post with no
                 # location follows allow_unstated_region instead of being dropped.
                 remote=bool(item.get("job_is_remote")) or location is None,
+                # Shown only when LinkedIn marks the job remote; otherwise unknown.
+                work_setup="Remote" if item.get("job_is_remote") else None,
+                level=_level(item),
+                **details(item),
             )
         )
     return jobs

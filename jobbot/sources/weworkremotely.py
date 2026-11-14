@@ -9,6 +9,7 @@ from datetime import timezone
 from email.utils import parsedate_to_datetime
 
 from ..models import Job
+from ..text import job_type_label, summarize, top_tags
 
 NAME = "We Work Remotely"
 URL = "https://weworkremotely.com/remote-jobs.rss"
@@ -16,6 +17,10 @@ URL = "https://weworkremotely.com/remote-jobs.rss"
 
 def _text(item: ET.Element, tag: str) -> str:
     return (item.findtext(tag) or "").strip()
+
+
+# Every description opens with a "Headquarters: ... URL: ..." paragraph.
+_HEADER = re.compile(r"^\s*<p>\s*<strong>Headquarters:.*?</p>", re.S)
 
 
 def parse(raw: str) -> list[Job]:
@@ -43,6 +48,10 @@ def parse(raw: str) -> list[Job]:
                 url=link,
                 source=NAME,
                 remote=True,
+                job_type=job_type_label(_text(item, "type")),
+                work_setup="Remote",
+                tags=top_tags(_text(item, "skills")),
+                summary=summarize(_HEADER.sub("", _text(item, "description"))),
             )
         )
     return jobs
