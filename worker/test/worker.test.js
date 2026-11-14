@@ -138,3 +138,27 @@ test("a new subscriber starts a job check when GitHub is connected", async () =>
     globalThis.fetch = realFetch;
   }
 });
+
+test("the hourly timer starts a job check on GitHub", async () => {
+  const calls = [];
+  const realFetch = globalThis.fetch;
+  let status = 204;
+  globalThis.fetch = async (url) => {
+    calls.push(url);
+    return new Response(null, { status });
+  };
+  const realError = console.error;
+  console.error = () => {};
+  try {
+    const github = { GITHUB_TOKEN: "t", GITHUB_REPO: "someone/some-repo" };
+    await worker.scheduled({}, { ...env, ...github }, ctx);
+    assert.deepEqual(calls, ["https://api.github.com/repos/someone/some-repo/actions/workflows/job-alert.yml/dispatches"]);
+    status = 401; // an expired token must show up as a failed run
+    await assert.rejects(worker.scheduled({}, { ...env, ...github }, ctx));
+    await worker.scheduled({}, env, ctx); // no token: nothing is called
+    assert.equal(calls.length, 2);
+  } finally {
+    globalThis.fetch = realFetch;
+    console.error = realError;
+  }
+});

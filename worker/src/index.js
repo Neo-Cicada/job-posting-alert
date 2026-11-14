@@ -7,6 +7,9 @@
 // The hourly job on GitHub Actions (python -m jobbot) reads them with
 // GET /state and reports back with POST /state. Both need WORKER_SECRET.
 //
+// The Worker also starts that job every hour (see [triggers] in wrangler.toml),
+// because GitHub's own schedule often skips runs.
+//
 // Keep the command replies the same as jobbot/telegram.py (handle_command),
 // which is still used when the bot runs without this Worker.
 
@@ -139,14 +142,15 @@ export async function handleCommand(text, chatId, env) {
   return { reply: esc(USAGE) };
 }
 
-// --- GitHub: start a job check for a new subscriber ---------------------------
+// --- GitHub: start a job check ------------------------------------------------
 
 function canStartRun(env) {
   return Boolean(env.GITHUB_TOKEN && env.GITHUB_REPO);
 }
 
-/** Start the "Job alert" workflow now, so a new subscriber gets their first jobs
- *  without waiting for the next hourly run. Optional: needs GITHUB_TOKEN and GITHUB_REPO. */
+/** Start the "Job alert" workflow now. Used every hour, and when someone
+ *  subscribes so they get their first jobs without waiting for the next hourly
+ *  run. Needs GITHUB_TOKEN and GITHUB_REPO. Returns true if GitHub accepted it. */
 async function startRun(env) {
   const workflow = env.GITHUB_WORKFLOW || "job-alert.yml";
   const response = await fetch(
@@ -162,6 +166,7 @@ async function startRun(env) {
     },
   );
   if (!response.ok) console.error(`Could not start the workflow: HTTP ${response.status}`);
+  return response.ok;
 }
 
 // --- HTTP -------------------------------------------------------------------
@@ -252,6 +257,16 @@ async function writeState(request, env) {
 }
 
 export default {
+  // Runs on the timer set in wrangler.toml.
+  async scheduled(controller, env, ctx) {
+    if (!canStartRun(env)) {
+      console.error("Hourly job check not started: GITHUB_TOKEN or GITHUB_REPO is not set");
+      return;
+    }
+    // Throwing marks this run as failed in Cloudflare's log.
+    if (!(await startRun(env))) throw new Error("GitHub did not start the job check");
+  },
+
   async fetch(request, env, ctx) {
     const { pathname } = new URL(request.url);
     if (!env.WORKER_SECRET) return json({ error: "WORKER_SECRET is not set" }, 500);

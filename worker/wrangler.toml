@@ -13,5 +13,12 @@ binding = "DB"
 database_name = "jobbot"
 database_id = "2498a2d4-40df-42eb-abee-7ca719ae22c6"
 
+# Start the job check on GitHub every hour, at minute 7.
+[triggers]
+crons = ["7 * * * *"]
+
+[vars]
+GITHUB_REPO = "Neo-Cicada/job-posting-alert" # the token is a secret: GITHUB_TOKEN
+
 [observability]
 enabled = true

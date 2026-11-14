@@ -1,9 +1,12 @@
 name: Job alert
 
 on:
-  schedule:
-    - cron: "7 * * * *" # every hour, at minute 7 (the top of the hour is the busiest)
+  # The Cloudflare Worker in worker/ starts this every hour (GitHub's own
+  # schedule often skips runs). The schedule below is only a backup in case
+  # the Worker stops. Without the Worker, change it back to "7 * * * *".
   workflow_dispatch:
+  schedule:
+    - cron: "37 */6 * * *" # every 6 hours
 
 permissions:
   contents: write # needed to commit seen.json and config.yml back

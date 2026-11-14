@@ -214,12 +214,22 @@ Telegram to send messages there. Commands that were waiting are answered
 straight away. Do the GitHub secrets first: once Telegram is connected to the
 Worker, a run without them cannot see the subscribers.
 
-Optional Worker settings (`npx wrangler secret put NAME`):
+**Hourly timer.** GitHub's own schedule often skips runs on a quiet repository,
+so the Worker starts the job check itself, every hour at minute 7 (`[triggers]`
+in `worker/wrangler.toml`). The same connection lets `/start` begin a job check
+right away, so a new subscriber gets their first jobs in a minute or two. The
+schedule in `.github/workflows/job-alert.yml` is kept only as a backup, every 6 hours.
 
-| Name | What it does |
-| --- | --- |
-| `TELEGRAM_INVITE_CODE` | same code as the GitHub secret, if you use one |
-| `GITHUB_TOKEN` and `GITHUB_REPO` | lets `/start` begin a job check right away, so a new subscriber gets their first jobs in a minute or two instead of at the next hourly run. `GITHUB_REPO` is `owner/name`; the token is a fine-grained token for this repository with "Actions: read and write". |
+This needs a GitHub token in the Worker: a fine-grained personal access token
+for this repository only, with the repository permission "Actions: Read and
+write" (<https://github.com/settings/personal-access-tokens>). Store it with
+`npx wrangler secret put GITHUB_TOKEN`. The repository name is `GITHUB_REPO`
+under `[vars]` in `worker/wrangler.toml`. If the token expires, the hourly runs
+stop and only the 6-hour backup is left; the failed attempts show in the
+Worker's log in the Cloudflare dashboard.
+
+If you use an invite code, give the Worker the same one:
+`npx wrangler secret put TELEGRAM_INVITE_CODE`.
 
 To go back to hourly commands: `python -m jobbot --disconnect-worker`, then
 remove `WORKER_URL` and `WORKER_SECRET` from the GitHub secrets and `.env`.
