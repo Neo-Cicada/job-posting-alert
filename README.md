@@ -69,7 +69,7 @@ names). If the repository is public, those numbers are visible to anyone; make
 the repository private if that matters to you.
 
 The bot answers only when the workflow runs, so every command is answered up to
-an hour later.
+an hour later. To have commands answered at once, see "Instant command replies".
 
 ## Sources
 
@@ -123,7 +123,7 @@ exact time, so the time shown for LinkedIn jobs is correct to the hour at best.
 
 ## Editing job titles
 
-**From Telegram** (answered on the next hourly run, not instantly):
+**From Telegram** (answered on the next hourly run, or at once with the Worker below):
 
 | Command | What it does |
 | --- | --- |
@@ -166,6 +166,66 @@ allow_unstated_region: true
 `allow_unstated_region`: many Remote OK posts do not say which regions they
 accept. With `true` they are sent and marked "Region: not stated" (some will turn
 out to be US-only). With `false` they are dropped.
+
+## Instant command replies
+
+Optional. By default commands wait for the next hourly run. With the small
+Cloudflare Worker in `worker/`, Telegram hands each command to the Worker the
+moment it is sent and the reply comes back in about a second. Job alerts stay
+on the hourly GitHub schedule.
+
+How it fits together:
+
+- The Worker keeps the subscribers and the job titles (in a Cloudflare D1 database)
+  and answers `/start`, `/stop`, `/add`, `/remove` and `/list`.
+- The hourly run asks the Worker for the subscribers and titles, sends the jobs,
+  and tells the Worker who has had their first batch and who blocked the bot.
+  It copies the titles into `config.yml` so the repo shows the current list.
+- With the Worker on, change job titles from Telegram. A title edited by hand in
+  `config.yml` is overwritten on the next run. `exclude` and everything else in
+  `config.yml` is still edited there.
+
+Cloudflare's free plan is enough and needs no card. Setup, once:
+
+```bash
+cd worker
+npm install
+npx wrangler login                      # opens the browser; create a free account if needed
+npx wrangler deploy                     # creates the database, prints the Worker's URL
+openssl rand -hex 24                    # make up a secret; copy it
+npx wrangler secret put WORKER_SECRET   # paste the secret
+```
+
+Then give the URL and the secret to the bot, under the names `WORKER_URL`
+(for example `https://jobbot-commands.yourname.workers.dev`) and `WORKER_SECRET`:
+
+1. as two more GitHub repository secrets, and
+2. in your local `.env`.
+
+Push the code, then connect Telegram to the Worker:
+
+```bash
+cd ..
+python -m jobbot --connect-worker
+```
+
+This copies the current job titles and subscribers to the Worker and tells
+Telegram to send messages there. Commands that were waiting are answered
+straight away. Do the GitHub secrets first: once Telegram is connected to the
+Worker, a run without them cannot see the subscribers.
+
+Optional Worker settings (`npx wrangler secret put NAME`):
+
+| Name | What it does |
+| --- | --- |
+| `TELEGRAM_INVITE_CODE` | same code as the GitHub secret, if you use one |
+| `GITHUB_TOKEN` and `GITHUB_REPO` | lets `/start` begin a job check right away, so a new subscriber gets their first jobs in a minute or two instead of at the next hourly run. `GITHUB_REPO` is `owner/name`; the token is a fine-grained token for this repository with "Actions: read and write". |
+
+To go back to hourly commands: `python -m jobbot --disconnect-worker`, then
+remove `WORKER_URL` and `WORKER_SECRET` from the GitHub secrets and `.env`.
+`--serve` cannot be used together with the Worker.
+
+Worker tests (local database, no account needed): `cd worker && npm test`.
 
 ## Running locally
 

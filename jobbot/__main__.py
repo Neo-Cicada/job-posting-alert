@@ -10,6 +10,7 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+from . import remote
 from .config import load_config, save_config
 from .matching import job_matches, region_allowed, title_matches
 from .models import Job
@@ -206,6 +207,64 @@ def handle_commands(telegram: Telegram, config, state: State, args, wait: int = 
     state.save(args.state)
 
 
+def pull_from_worker(worker: remote.Worker, config, state: State, args) -> None:
+    """With the commands Worker, subscribers and job titles come from it.
+    If it cannot be reached, the copies from the last run are used."""
+    try:
+        data = worker.pull()
+    except remote.WorkerError as exc:
+        log.error("%s. Using the subscribers and titles from the last run.", exc)
+        return
+    state.subscribers = {str(k): str(v) for k, v in data.get("subscribers", {}).items()}
+    state.welcome_pending = [str(c) for c in data.get("welcome_pending", [])]
+    state.save(args.state)
+    if not data.get("seeded"):
+        log.warning("The Worker has no job titles yet. Run: python -m jobbot --connect-worker")
+        return
+    titles = [str(t) for t in data.get("job_titles", [])]
+    if titles != list(config["job_titles"]):
+        # Change the list in place, item by item, so the file keeps its comments.
+        current = config["job_titles"]
+        for index in reversed(range(len(current))):
+            if current[index] not in titles:
+                del current[index]
+        current.extend(t for t in titles if t not in current)
+        if list(current) != titles:  # same titles in another order
+            current[:] = titles
+        save_config(config, args.config)
+        log.info("config.yml updated with the job titles from Telegram commands")
+
+
+def report_to_worker(worker: remote.Worker, config, welcomed: list[str], gone: list[str]) -> None:
+    try:
+        worker.push(welcomed=welcomed, gone=gone, exclude=list(config["exclude"]))
+    except remote.WorkerError as exc:
+        # Nothing is lost: the next run reports again, and a first batch that is
+        # sent twice only repeats a few jobs.
+        log.error("%s", exc)
+
+
+def connect_worker(telegram: Telegram, worker: remote.Worker, config, state: State) -> int:
+    """One-time setup: copy the titles and subscribers to the Worker, then tell
+    Telegram to send messages to it."""
+    try:
+        worker.push(
+            seed={"job_titles": list(config["job_titles"]), "subscribers": dict(state.subscribers)},
+            exclude=list(config["exclude"]),
+        )
+        data = worker.pull()
+        telegram.set_webhook(worker.webhook_url, worker.secret)
+    except (remote.WorkerError, TelegramError) as exc:
+        log.error("%s", exc)
+        return 1
+    log.info(
+        "Connected. The Worker has %d job title(s) and %d subscriber(s). "
+        "Commands are now answered right away.",
+        len(data.get("job_titles", [])), len(data.get("subscribers", {})),
+    )
+    return 0
+
+
 def check_jobs(telegram: Telegram | None, config, state: State, args) -> int:
     """Fetch, filter and send. Returns the exit code."""
     now = datetime.now(timezone.utc)
@@ -269,6 +328,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--dry-run", action="store_true", help="print matches; send nothing, save nothing")
     parser.add_argument("--serve", action="store_true", help="keep running: answer commands at once, check jobs on a timer")
     parser.add_argument("--interval", type=int, default=60, help="minutes between job checks with --serve (default 60)")
+    parser.add_argument("--connect-worker", action="store_true", help="one-time setup: send Telegram commands to the Worker at WORKER_URL")
+    parser.add_argument("--disconnect-worker", action="store_true", help="stop sending Telegram commands to the Worker")
     parser.add_argument("--config", type=Path, default=Path("config.yml"))
     parser.add_argument("--state", type=Path, default=Path("seen.json"))
     args = parser.parse_args(argv)
@@ -286,13 +347,40 @@ def main(argv: list[str] | None = None) -> int:
         log.error("TELEGRAM_BOT_TOKEN must be set (or use --dry-run)")
         return 2
     telegram = Telegram(token)
+    try:
+        worker = remote.from_env()
+    except remote.WorkerError as exc:
+        log.error("%s", exc)
+        return 2
+
+    if args.disconnect_worker:
+        telegram.delete_webhook()
+        log.info("Disconnected. Remove WORKER_URL and WORKER_SECRET to go back to hourly commands.")
+        return 0
+    if args.connect_worker:
+        if not worker:
+            log.error("WORKER_URL and WORKER_SECRET must be set")
+            return 2
+        return connect_worker(telegram, worker, config, state)
     if args.serve:
+        if worker:
+            log.error("--serve cannot be used with the Worker: the Worker already answers commands")
+            return 2
         return serve(telegram, config, state, args)
-    handle_commands(telegram, config, state, args)
+
+    if worker:
+        pull_from_worker(worker, config, state, args)
+    else:
+        handle_commands(telegram, config, state, args)
+    subscribers, to_welcome = set(state.subscribers), list(state.welcome_pending)
     code = check_jobs(telegram, config, state, args)
     if state.welcome_pending:
         send_welcomes(telegram, config, state, datetime.now(timezone.utc))
         state.save(args.state)
+    if worker:
+        welcomed = [c for c in to_welcome if c not in state.welcome_pending]
+        gone = sorted(subscribers - set(state.subscribers))  # people who blocked the bot
+        report_to_worker(worker, config, welcomed, gone)
     return code
 
 

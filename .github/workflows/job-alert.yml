@@ -33,6 +33,9 @@ jobs:
           TELEGRAM_INVITE_CODE: ${{ secrets.TELEGRAM_INVITE_CODE }}
           OPENWEBNINJA_API_KEY: ${{ secrets.OPENWEBNINJA_API_KEY }}
           JSEARCH_API_KEY: ${{ secrets.JSEARCH_API_KEY }} # older name, still works
+          # Optional: the Cloudflare Worker that answers commands at once (see README)
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          WORKER_SECRET: ${{ secrets.WORKER_SECRET }}
         run: python -m jobbot
 
       - name: Commit seen.json and config.yml if they changed

@@ -1,0 +1,17 @@
+# Cloudflare Worker that answers the bot's Telegram commands. See README.md.
+name = "jobbot-commands"
+main = "src/index.js"
+compatibility_date = "2025-10-01"
+
+workers_dev = true   # served at https://jobbot-commands.<your-subdomain>.workers.dev
+preview_urls = false
+
+# Subscribers and job titles. On another Cloudflare account, delete the
+# database_id line: `npx wrangler deploy` then creates a new database.
+[[d1_databases]]
+binding = "DB"
+database_name = "jobbot"
+database_id = "2498a2d4-40df-42eb-abee-7ca719ae22c6"
+
+[observability]
+enabled = true

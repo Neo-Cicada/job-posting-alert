@@ -81,6 +81,16 @@ class Telegram:
             http_timeout=wait + 30,
         )
 
+    def set_webhook(self, url: str, secret: str) -> None:
+        """Have Telegram send every message to `url` the moment it arrives.
+        Messages that were waiting are sent there too."""
+        self._call(
+            "setWebhook", {"url": url, "secret_token": secret, "allowed_updates": ["message"]}
+        )
+
+    def delete_webhook(self) -> None:
+        self._call("deleteWebhook", {})
+
     def confirm_updates(self, last_update_id: int) -> None:
         """Tell Telegram everything up to last_update_id is handled."""
         self._call("getUpdates", {"offset": last_update_id + 1, "timeout": 0, "limit": 1})

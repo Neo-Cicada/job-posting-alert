@@ -11,6 +11,10 @@ pnpm-debug.log*
 dist/
 build/
 
+# Cloudflare Worker
+.wrangler/
+.dev.vars
+
 # Python
 __pycache__/
 *.py[cod]
