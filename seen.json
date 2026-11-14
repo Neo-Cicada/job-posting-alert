@@ -6,13 +6,13 @@
   "welcome_pending": [],
   "failures": {},
   "last_fetch": {
-    "himalayas": "2026-11-14T19:01:31.450382+00:00",
+    "himalayas": "2026-11-14T22:07:30.256993+00:00",
     "indeed": "2026-11-14T19:01:31.450382+00:00",
     "jobicy": "2026-11-14T21:07:28.137180+00:00",
     "jsearch": "2026-11-14T18:09:19.748814+00:00",
     "linkedin": "2026-11-14T19:01:31.450382+00:00",
-    "remoteok": "2026-11-14T21:07:28.137180+00:00",
-    "weworkremotely": "2026-11-14T21:07:28.137180+00:00"
+    "remoteok": "2026-11-14T22:07:30.256993+00:00",
+    "weworkremotely": "2026-11-14T22:07:30.256993+00:00"
   },
   "pending": [],
   "recent": [
@@ -129,7 +129,7 @@
       "title": "Sr. Full-Stack Software Engineer, Remote",
       "company": "Xperteez Technology",
       "location": "Worldwide",
-      "pay": "USD 50–100/hr",
+      "pay": null,
       "posted_at": "2026-11-14T03:29:25+00:00",
       "url": "https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-6677362412?utm_source=api",
       "source": "Himalayas",
@@ -369,7 +369,7 @@
       "title": "Software Engineer - Open Source Contributions",
       "company": "micro1",
       "location": "Worldwide",
-      "pay": "USD 50–100/hr",
+      "pay": null,
       "posted_at": "2026-11-11T15:32:37+00:00",
       "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-open-source-contributions-6337154371?utm_source=api",
       "source": "Himalayas",
@@ -381,7 +381,7 @@
       "title": "Software Engineer - Backend",
       "company": "micro1",
       "location": "Worldwide",
-      "pay": "USD 50–100/hr",
+      "pay": null,
       "posted_at": "2026-11-11T13:46:26+00:00",
       "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-backend-5809282305?utm_source=api",
       "source": "Himalayas",
