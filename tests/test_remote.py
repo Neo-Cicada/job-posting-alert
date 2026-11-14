@@ -142,3 +142,24 @@ def test_a_run_with_the_worker_sends_the_first_batch_and_reports_back(tmp_path, 
     assert [chat for chat, _ in sent] == ["7"]  # the one job, as a regular alert
     assert worker.pushed == [{"welcomed": ["7"], "gone": ["8"], "exclude": ["senior"]}]
     assert State.load(args.state).subscribers == {"7": "t"}
+
+
+def test_scan_report_says_how_many_jobs_and_which_sources_were_skipped():
+    from jobbot.__main__ import report_scan
+
+    sent = []
+
+    class Bot:
+        def send(self, chat_id, text):
+            sent.append((chat_id, text))
+
+    state = State({"subscribers": {"7": "t"}})
+    state.skipped_sources = ["JSearch", "Indeed"]
+    report_scan(Bot(), state, "7")
+    state.just_sent, state.skipped_sources = ["a", "b"], []
+    report_scan(Bot(), state, "7")
+    report_scan(Bot(), state, "999")  # not a subscriber: nothing is sent
+    assert sent == [
+        ("7", "Scan finished: no new jobs.\nNot searched this time (next check not due yet): JSearch, Indeed"),
+        ("7", "Scan finished: 2 new job(s) sent."),
+    ]

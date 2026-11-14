@@ -19,6 +19,7 @@ USAGE = (
     "/add <title> - add a job title\n"
     "/remove <title> - remove a job title\n"
     "/list - show job titles\n"
+    "/scan - check for new jobs now\n"
     "/stop - stop getting alerts"
 )
 
@@ -182,6 +183,12 @@ def handle_command(
 
     if command == "/list":
         return _titles_text(config), False
+
+    if command == "/scan":
+        # Without the Worker, commands are read at the start of a job check, so
+        # the check that follows is the scan. `--serve` checks for the flag.
+        state.scan_requested = True
+        return "Scanning now. New jobs will arrive shortly if there are any.", False
 
     if command == "/add":
         if not arg:

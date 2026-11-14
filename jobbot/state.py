@@ -32,6 +32,8 @@ class State:
             j["id"]: Job.from_dict(j) for j in data.get("recent", [])
         }
         self.just_sent: list[str] = []  # job ids sent in this run; not saved
+        self.skipped_sources: list[str] = []  # not due yet in this run; not saved
+        self.scan_requested = False  # someone sent /scan; not saved
 
     @classmethod
     def load(cls, path: Path) -> "State":

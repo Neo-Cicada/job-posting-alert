@@ -5,6 +5,11 @@ on:
   # schedule often skips runs). The schedule below is only a backup in case
   # the Worker stops. Without the Worker, change it back to "7 * * * *".
   workflow_dispatch:
+    inputs:
+      notify_chat:
+        description: "Telegram chat to tell how the scan went (set by the /scan command)"
+        required: false
+        type: string
   schedule:
     - cron: "37 */6 * * *" # every 6 hours
 
@@ -39,6 +44,7 @@ jobs:
           # Optional: the Cloudflare Worker that answers commands at once (see README)
           WORKER_URL: ${{ secrets.WORKER_URL }}
           WORKER_SECRET: ${{ secrets.WORKER_SECRET }}
+          NOTIFY_CHAT: ${{ inputs.notify_chat }}
         run: python -m jobbot
 
       - name: Commit seen.json and config.yml if they changed

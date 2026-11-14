@@ -18,6 +18,7 @@ const USAGE =
   "/add <title> - add a job title\n" +
   "/remove <title> - remove a job title\n" +
   "/list - show job titles\n" +
+  "/scan - check for new jobs now\n" +
   "/stop - stop getting alerts";
 
 const SCHEMA = [
@@ -32,6 +33,8 @@ const SCHEMA = [
      key TEXT PRIMARY KEY,
      value TEXT NOT NULL)`,
 ];
+
+const SCAN_COOLDOWN_SECONDS = 120; // one manual scan at a time, for everyone together
 
 const preparedDatabases = new WeakSet();
 
@@ -123,6 +126,20 @@ export async function handleCommand(text, chatId, env) {
 
   if (command === "/list") return { reply: await titlesText(db) };
 
+  if (command === "/scan") {
+    if (!canStartRun(env)) return { reply: "Manual scans are not set up for this bot." };
+    const last = await getSetting(db, "last_scan", 0);
+    const wait = Math.ceil(SCAN_COOLDOWN_SECONDS - (Date.now() - last) / 1000);
+    if (wait > 0) return { reply: `A scan was started a moment ago. Try again in ${wait} seconds.` };
+    if (!(await startRun(env, chatId))) return { reply: "Could not start a scan. Please try again later." };
+    await setSetting(db, "last_scan", Date.now()).run();
+    return {
+      reply:
+        "Scanning now. New jobs arrive in a minute or two, and I will tell you if there are none.\n\n" +
+        "Sources with a monthly quota (JSearch, Indeed, LinkedIn) are only searched when their next check is due.",
+    };
+  }
+
   if (command === "/add") {
     if (!arg) return { reply: "Usage: /add <title>" };
     const titles = await getTitles(db);
@@ -148,10 +165,11 @@ function canStartRun(env) {
   return Boolean(env.GITHUB_TOKEN && env.GITHUB_REPO);
 }
 
-/** Start the "Job alert" workflow now. Used every hour, and when someone
- *  subscribes so they get their first jobs without waiting for the next hourly
- *  run. Needs GITHUB_TOKEN and GITHUB_REPO. Returns true if GitHub accepted it. */
-async function startRun(env) {
+/** Start the "Job alert" workflow now. Used every hour, for /scan, and when
+ *  someone subscribes so they get their first jobs without waiting for the next
+ *  hourly run. Needs GITHUB_TOKEN and GITHUB_REPO. Returns true if GitHub
+ *  accepted it. With notifyChat, the run tells that chat how the scan went. */
+async function startRun(env, notifyChat = "") {
   const workflow = env.GITHUB_WORKFLOW || "job-alert.yml";
   const response = await fetch(
     `https://api.github.com/repos/${env.GITHUB_REPO}/actions/workflows/${workflow}/dispatches`,
@@ -162,7 +180,10 @@ async function startRun(env) {
         Accept: "application/vnd.github+json",
         "User-Agent": "jobbot-commands-worker",
       },
-      body: JSON.stringify({ ref: env.GITHUB_BRANCH || "main" }),
+      body: JSON.stringify({
+        ref: env.GITHUB_BRANCH || "main",
+        ...(notifyChat ? { inputs: { notify_chat: notifyChat } } : {}),
+      }),
     },
   );
   if (!response.ok) console.error(`Could not start the workflow: HTTP ${response.status}`);

@@ -162,3 +162,33 @@ test("the hourly timer starts a job check on GitHub", async () => {
     console.error = realError;
   }
 });
+
+test("/scan starts a job check, tells the run who asked, and has a cooldown", async () => {
+  const bodies = [];
+  const realFetch = globalThis.fetch;
+  let status = 204;
+  globalThis.fetch = async (url, options) => {
+    bodies.push(JSON.parse(options.body));
+    return new Response(null, { status });
+  };
+  const realError = console.error;
+  console.error = () => {};
+  try {
+    const github = { GITHUB_TOKEN: "t", GITHUB_REPO: "someone/some-repo" };
+    assert.equal((await say(7, "/scan")).body.text, "Manual scans are not set up for this bot.");
+    assert.equal((await say(123, "/scan", SECRET, github)).body.text, "Send /start to subscribe to job alerts.");
+
+    status = 401;
+    assert.equal((await say(7, "/scan", SECRET, github)).body.text, "Could not start a scan. Please try again later.");
+    status = 204;
+    assert.match((await say(7, "/scan", SECRET, github)).body.text, /^Scanning now\./);
+    assert.deepEqual(bodies.at(-1), { ref: "main", inputs: { notify_chat: "7" } });
+
+    const count = bodies.length;
+    assert.match((await say(7, "/scan", SECRET, github)).body.text, /^A scan was started a moment ago\. Try again in \d+ seconds\.$/);
+    assert.equal(bodies.length, count); // nothing started during the cooldown
+  } finally {
+    globalThis.fetch = realFetch;
+    console.error = realError;
+  }
+});

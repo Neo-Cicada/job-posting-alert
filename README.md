@@ -132,6 +132,7 @@ exact time, so the time shown for LinkedIn jobs is correct to the hour at best.
 | `/add <title>` | add a job title, e.g. `/add data entry` |
 | `/remove <title>` | remove a job title |
 | `/list` | show current titles and excluded words |
+| `/scan` | check for new jobs now instead of waiting for the next hourly check (needs the Worker with a GitHub token; one scan every 2 minutes). Sources with a monthly quota are still only searched when due. |
 
 The title list is shared: a change by one subscriber applies to everyone.
 

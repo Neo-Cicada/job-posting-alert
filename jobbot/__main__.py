@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import html
 import logging
 import os
 import sys
@@ -46,6 +47,7 @@ def fetch_all(
                 "%s: skipped, fetched %.1fh ago (runs every %dh to stay within its quota)",
                 module.NAME, since, interval,
             )
+            state.skipped_sources.append(module.NAME)
             ok += 1
             continue
         try:
@@ -265,6 +267,21 @@ def connect_worker(telegram: Telegram, worker: remote.Worker, config, state: Sta
     return 0
 
 
+def report_scan(telegram: Telegram, state: State, chat_id: str) -> None:
+    """Tell the person who sent /scan how it went. New jobs speak for
+    themselves, so this matters most when there were none."""
+    if not state.is_subscribed(chat_id):
+        return
+    sent = len(state.just_sent)
+    text = f"Scan finished: {sent} new job(s) sent." if sent else "Scan finished: no new jobs."
+    if state.skipped_sources:
+        text += "\nNot searched this time (next check not due yet): " + ", ".join(state.skipped_sources)
+    try:
+        telegram.send(chat_id, html.escape(text))
+    except TelegramError as exc:
+        log.error("Could not report the scan: %s", exc)
+
+
 def check_jobs(telegram: Telegram | None, config, state: State, args) -> int:
     """Fetch, filter and send. Returns the exit code."""
     now = datetime.now(timezone.utc)
@@ -310,8 +327,9 @@ def serve(telegram: Telegram, config, state: State, args) -> int:
             had_subscribers = bool(state.subscribers)
             handle_commands(telegram, config, state, args, wait=25)
             first_subscriber = not had_subscribers and bool(state.subscribers)
-            state.just_sent = []
-            if time.monotonic() >= next_check or first_subscriber:
+            state.just_sent, state.skipped_sources = [], []
+            if time.monotonic() >= next_check or first_subscriber or state.scan_requested:
+                state.scan_requested = False
                 check_jobs(telegram, config, state, args)
                 next_check = time.monotonic() + args.interval * 60
             if state.welcome_pending:
@@ -377,6 +395,9 @@ def main(argv: list[str] | None = None) -> int:
     if state.welcome_pending:
         send_welcomes(telegram, config, state, datetime.now(timezone.utc))
         state.save(args.state)
+    notify_chat = os.environ.get("NOTIFY_CHAT", "").strip()
+    if notify_chat:
+        report_scan(telegram, state, notify_chat)
     if worker:
         welcomed = [c for c in to_welcome if c not in state.welcome_pending]
         gone = sorted(subscribers - set(state.subscribers))  # people who blocked the bot
