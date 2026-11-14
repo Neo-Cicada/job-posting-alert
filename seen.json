@@ -11,8 +11,8 @@
     "jobicy": "2026-11-14T23:07:37.684170+00:00",
     "jsearch": "2026-11-14T18:09:19.748814+00:00",
     "linkedin": "2026-11-14T19:01:31.450382+00:00",
-    "remoteok": "2026-11-14T23:07:37.684170+00:00",
-    "weworkremotely": "2026-11-14T23:07:37.684170+00:00"
+    "remoteok": "2026-11-14T23:43:24.012189+00:00",
+    "weworkremotely": "2026-11-14T23:43:24.012189+00:00"
   },
   "pending": [],
   "recent": [
@@ -26,7 +26,12 @@
       "url": "https://ph.linkedin.com/jobs/view/gds-consulting-de-azure-cloud-engineering-devops-senior-at-ey-4428437704",
       "source": "LinkedIn",
       "remote": false,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/remote-va/jobs/virtual-assistant",
@@ -38,7 +43,12 @@
       "url": "https://himalayas.app/companies/remote-va/jobs/virtual-assistant?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "linkedin:4473123324",
@@ -50,7 +60,12 @@
       "url": "https://ph.linkedin.com/jobs/view/software-engineer-frontend-at-dtn-4473123324",
       "source": "LinkedIn",
       "remote": false,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "linkedin:4489339555",
@@ -62,7 +77,12 @@
       "url": "https://ph.linkedin.com/jobs/view/lead-software-engineer-at-factset-4489339555",
       "source": "LinkedIn",
       "remote": false,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "linkedin:4439060612",
@@ -74,7 +94,12 @@
       "url": "https://ph.linkedin.com/jobs/view/customer-support-associate-at-2go-group-4439060612",
       "source": "LinkedIn",
       "remote": false,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "linkedin:4473419526",
@@ -86,7 +111,12 @@
       "url": "https://ph.linkedin.com/jobs/view/software-engineer-ios-development-at-infor-4473419526",
       "source": "LinkedIn",
       "remote": false,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "linkedin:4482898477",
@@ -98,7 +128,12 @@
       "url": "https://ph.linkedin.com/jobs/view/conversational-ai-engineer-google-gecx-code-agents-at-ttec-digital-4482898477",
       "source": "LinkedIn",
       "remote": false,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/remote-va/jobs/medical-virtual-assistant",
@@ -110,7 +145,12 @@
       "url": "https://himalayas.app/companies/remote-va/jobs/medical-virtual-assistant?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/bjak/jobs/android-software-engineer-5095428072",
@@ -122,7 +162,12 @@
       "url": "https://himalayas.app/companies/bjak/jobs/android-software-engineer-5095428072?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-6677362412",
@@ -134,7 +179,12 @@
       "url": "https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-6677362412?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "indeed:d3970e701cbf37c2",
@@ -146,7 +196,12 @@
       "url": "https://ph.indeed.com/job/business-analyst-supply-chain-and-inventory-management-virtual-assistant-d3970e701cbf37c2",
       "source": "Indeed",
       "remote": false,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "indeed:13469a08439c2a82",
@@ -158,7 +213,12 @@
       "url": "https://ph.indeed.com/job/virtual-assistant-account-representative-ecommerce-13469a08439c2a82",
       "source": "Indeed",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "linkedin:4489856226",
@@ -170,7 +230,12 @@
       "url": "https://ph.linkedin.com/jobs/view/customer-support-specialist-e-commerce-dtc-philippines-remote-full-time-urgent-hire-at-nebula-studio-4489856226",
       "source": "LinkedIn",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "jsearch:wtPedHuADAfEg0QUAAAAAA==",
@@ -182,7 +247,12 @@
       "url": "https://www.theelitejob.com/job/18857/entry-level-virtual-assistant-ae%E2%80%9C-no-experience-needed",
       "source": "The Elite Job via JSearch",
       "remote": false,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "jsearch:O6YCHl90wAgpKR46AAAAAA==",
@@ -194,7 +264,12 @@
       "url": "https://bebee.com/ph/jobs/customer-support-representative-residential-energycopy-tesla-motors-philippines-inc-taguig-metro-man--t7xk-935897237",
       "source": "BeBee via JSearch",
       "remote": false,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "jsearch:Z7Pn2HJyAyI-mBwBAAAAAA==",
@@ -206,7 +281,12 @@
       "url": "https://www.jobleads.com/ph/job/seasonal-customer-support-specialist-night-differential-ot-pay-allowance--taguig--e099f6f879b85356538430383040bf756",
       "source": "JobLeads via JSearch",
       "remote": false,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "linkedin:4489302047",
@@ -218,7 +298,12 @@
       "url": "https://ph.linkedin.com/jobs/view/real-estate-virtual-assistant-at-cleardesk-4489302047",
       "source": "LinkedIn",
       "remote": false,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "indeed:c184acbcda095b92",
@@ -230,7 +315,12 @@
       "url": "https://apply.workable.com/j/8A41A3BD62",
       "source": "Indeed",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/truck-driver-nation/jobs/logistics-administrative-virtual-assistant-u-s-transportation",
@@ -242,7 +332,12 @@
       "url": "https://himalayas.app/companies/truck-driver-nation/jobs/logistics-administrative-virtual-assistant-u-s-transportation?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/remote-va/jobs/virtual-assistant-property-management",
@@ -254,7 +349,12 @@
       "url": "https://himalayas.app/companies/remote-va/jobs/virtual-assistant-property-management?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/evb/jobs/sr-full-stack-software-engineer",
@@ -266,7 +366,12 @@
       "url": "https://himalayas.app/companies/evb/jobs/sr-full-stack-software-engineer?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "indeed:f1f1a1bfde0cdffd",
@@ -278,7 +383,12 @@
       "url": "https://ph.indeed.com/job/virtual-assistant-client-placement-f1f1a1bfde0cdffd",
       "source": "Indeed",
       "remote": false,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/wrs-health/jobs/ai-engineer",
@@ -290,7 +400,12 @@
       "url": "https://himalayas.app/companies/wrs-health/jobs/ai-engineer?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/peoplegig/jobs/virtual-assistant-part-time",
@@ -302,7 +417,12 @@
       "url": "https://himalayas.app/companies/peoplegig/jobs/virtual-assistant-part-time?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/recruityard/jobs/japanese-english-customer-support-agent-remote",
@@ -314,7 +434,12 @@
       "url": "https://himalayas.app/companies/recruityard/jobs/japanese-english-customer-support-agent-remote?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "remoteok:1137793",
@@ -326,7 +451,18 @@
       "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-ai-tooling-supabase-1137793",
       "source": "Remote OK",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "dev",
+        "design",
+        "front end",
+        "customer support",
+        "testing"
+      ],
+      "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/recruityard/jobs/cantonese-english-gaming-customer-support-agent-remote",
@@ -338,7 +474,12 @@
       "url": "https://himalayas.app/companies/recruityard/jobs/cantonese-english-gaming-customer-support-agent-remote?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/m365consult/jobs/senior-microsoft-ai-engineer-copilot-foundry-power-automate-5732715370",
@@ -350,7 +491,12 @@
       "url": "https://himalayas.app/companies/m365consult/jobs/senior-microsoft-ai-engineer-copilot-foundry-power-automate-5732715370?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/alpaca/jobs/staff-software-engineer-new-markets-singapore-sea",
@@ -362,7 +508,12 @@
       "url": "https://himalayas.app/companies/alpaca/jobs/staff-software-engineer-new-markets-singapore-sea?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineer-open-source-contributions-6337154371",
@@ -374,7 +525,12 @@
       "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-open-source-contributions-6337154371?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineer-backend-5809282305",
@@ -386,7 +542,12 @@
       "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-backend-5809282305?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/knack-cloud-engineer-1",
@@ -398,7 +559,12 @@
       "url": "https://weworkremotely.com/remote-jobs/knack-cloud-engineer-1",
       "source": "We Work Remotely",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Headquarters: US URL: https://knack.com Location: US Based (Full-Time, Remote) or International Contractor (Full-Time, Remote) If US-Based: This will be a remote position based in the United States.…"
     },
     {
       "id": "remoteok:1137713",
@@ -410,7 +576,18 @@
       "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-kubernetes-control-plane-buoyant-1137713",
       "source": "Remote OK",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "golang",
+        "dev",
+        "senior",
+        "engineer",
+        "digital nomad"
+      ],
+      "summary": "San Francisco, United States - Senior Software Engineer — Kubernetes Control Plane (Go / Golang)REMOTE: United States, Canada, or South America ONLYExperience: 7+ yearsIMPORTANT — PLEASE READ BEFORE…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/performativ/jobs/cloud-engineer",
@@ -422,7 +599,12 @@
       "url": "https://himalayas.app/companies/performativ/jobs/cloud-engineer?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/performativ/jobs/software-engineer-platform-scale-reliability",
@@ -434,7 +616,12 @@
       "url": "https://himalayas.app/companies/performativ/jobs/software-engineer-platform-scale-reliability?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/talent-map-global-bpo/jobs/senior-software-engineer-back-end",
@@ -446,7 +633,12 @@
       "url": "https://himalayas.app/companies/talent-map-global-bpo/jobs/senior-software-engineer-back-end?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "himalayas:https://himalayas.app/companies/talent-map-global-bpo/jobs/full-stack-software-engineer",
@@ -458,7 +650,12 @@
       "url": "https://himalayas.app/companies/talent-map-global-bpo/jobs/full-stack-software-engineer?utm_source=api",
       "source": "Himalayas",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": null
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-document-intelligence",
@@ -470,7 +667,16 @@
       "url": "https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-document-intelligence",
       "source": "We Work Remotely",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "Python",
+        "Large Language Models (LLMs)",
+        "Agentic AI"
+      ],
+      "summary": "Headquarters: New Jersey, USA URL: https://vertican.com About the role For 40 years Vertican has buildt software that runs law firms. One year ago we created a new modern AI platform for document…"
     },
     {
       "id": "remoteok:1137691",
@@ -482,7 +688,18 @@
       "url": "https://remoteOK.com/remote-jobs/remote-feltsense-ai-engineer-silver-dev-1137691",
       "source": "Remote OK",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "design",
+        "sys admin",
+        "exec",
+        "technical",
+        "customer support"
+      ],
+      "summary": "About the company We raised $5.1M to build agents that operate as fully autonomous founders. Our backers include Matt Schlicht (founder of Moltbook), the founders of Crunchbase and Republic, and VCs…"
     },
     {
       "id": "remoteok:1137685",
@@ -494,7 +711,16 @@
       "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-claims-1137685",
       "source": "Remote OK",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "dev",
+        "ai",
+        "blockchain"
+      ],
+      "summary": "🚀 Build the data layer AI needs to do science Application deadline: 16 Nov 2026 23:59 CET About Claims AI ate the Internet, but it can't digest science yet. A paper is thousands of words of prose…"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/smartsheet-principal-software-engineer-remote-eligible-in-bulgaria",
@@ -506,7 +732,12 @@
       "url": "https://weworkremotely.com/remote-jobs/smartsheet-principal-software-engineer-remote-eligible-in-bulgaria",
       "source": "We Work Remotely",
       "remote": true,
-      "always_allowed": false
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By…"
     }
   ],
   "seen": {
