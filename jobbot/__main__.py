@@ -67,12 +67,26 @@ def fetch_all(
     return jobs, warn, ok
 
 
+def by_priority(jobs: list[Job], config) -> list[Job]:
+    """Jobs from the priority_sources in config.yml first, in the order listed
+    there, then the rest; newest first within each group. A LinkedIn or Indeed
+    post that came through JSearch counts as LinkedIn or Indeed."""
+    order = [str(name).lower() for name in config.get("priority_sources") or []]
+
+    def key(job: Job):
+        board = job.id.split(":", 1)[0]
+        rank = order.index(board) if board in order else len(order)
+        return (rank, -job.posted_at.timestamp())
+
+    return sorted(jobs, key=key)
+
+
 def build_queue(
     jobs: list[Job], config, state: State, now: datetime, any_source_ok: bool = True
 ) -> list[Job]:
-    """Jobs to send, in order: held-back jobs from earlier runs, then new matches
-    newest first. On the very first run only the 10 newest are kept and the rest
-    are marked as seen."""
+    """Jobs to send: held-back jobs from earlier runs and new matches, priority
+    sources first and newest first (see by_priority). On the very first run
+    only the first 10 new ones are kept and the rest are marked as seen."""
     fresh: dict[str, Job] = {}
     reposts = 0
     for job in jobs:
@@ -85,7 +99,7 @@ def build_queue(
         fresh[job.id] = job
     if reposts:
         log.info("Skipped %d reposted job(s)", reposts)
-    new = sorted(fresh.values(), key=lambda j: j.posted_at, reverse=True)
+    new = by_priority(list(fresh.values()), config)
 
     # If every source failed, this is not the real first run yet.
     if not state.initialized and any_source_ok:
@@ -104,7 +118,9 @@ def build_queue(
     held = [
         j for j in state.pending if title_matches(j.title, config["job_titles"], config["exclude"])
     ]
-    return _one_per_post(held + new, state, now)
+    # Sorting before the one-per-post step means that when a job is on two
+    # boards, the copy from the priority source is the one that is kept.
+    return _one_per_post(by_priority(held, config) + new, state, now)
 
 
 def _one_per_post(queue: list[Job], state: State, now: datetime) -> list[Job]:
@@ -181,7 +197,7 @@ def send_welcomes(telegram: Telegram, config, state: State, now: datetime, pause
             continue
         already = len(state.just_sent)  # jobs this person just got as regular alerts
         jobs, posts = [], set()
-        for job in state.recent_jobs():
+        for job in by_priority(state.recent_jobs(), config):
             key = post_key(job) or job.id
             if job.id in state.just_sent or key in posts or not _matches_now(job, config):
                 continue

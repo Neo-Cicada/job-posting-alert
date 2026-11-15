@@ -388,3 +388,36 @@ def test_jobs_saved_before_the_details_existed_still_load(now, tmp_path):
     state.save(tmp_path / "seen.json")
     loaded = State.load(tmp_path / "seen.json").pending[0]
     assert (loaded.tags, loaded.summary, loaded.job_type) == (["a"], "s", "Full-time")
+
+
+# --- priority sources -----------------------------------------------------------
+
+def test_priority_sources_are_sent_first_and_win_when_a_job_is_on_two_boards(now, config):
+    config["priority_sources"] = ["linkedin", "indeed"]
+    state = State({"initialized": True})
+    hour = timedelta(hours=1)
+    jobs = [
+        make_job(id="remoteok:1", company="A", posted_at=now),  # newest, but not a priority source
+        make_job(id="indeed:1", company="B", posted_at=now - 3 * hour),
+        make_job(id="linkedin:1", company="C", posted_at=now - 5 * hour),
+        make_job(id="linkedin:2", company="D", posted_at=now - 2 * hour),
+        make_job(id="indeed:9", company="E", posted_at=now - hour, source="Indeed via JSearch"),
+        make_job(id="jsearch:7", company="C", posted_at=now - hour),  # same post as linkedin:1
+    ]
+    queue = build_queue(jobs, config, state, now)
+    assert [j.id for j in queue] == ["linkedin:2", "linkedin:1", "indeed:9", "indeed:1", "remoteok:1"]
+    assert state.is_known("jsearch:7")  # the LinkedIn copy was kept
+
+
+def test_without_priority_sources_jobs_are_newest_first(now, config):
+    state = State({"initialized": True})
+    jobs = [make_job(id=f"{board}:1", company=board, posted_at=now - timedelta(hours=h))
+            for board, h in (("linkedin", 3), ("remoteok", 1), ("indeed", 2))]
+    assert [j.id for j in build_queue(jobs, config, state, now)] == ["remoteok:1", "indeed:1", "linkedin:1"]
+
+
+def test_the_direct_source_is_fetched_before_jsearch():
+    from jobbot.sources import SOURCES
+
+    names = list(SOURCES)
+    assert names.index("linkedin") < names.index("jsearch") and names.index("indeed") < names.index("jsearch")

@@ -17,6 +17,13 @@ sources:
   indeed: true # jobs on Indeed Philippines; same API key as jsearch
   linkedin: true # LinkedIn jobs in the Philippines; same API key as jsearch
 
+# Jobs from these sources are sent first, in this order; the rest follow. When
+# the same job is on two boards, the copy from the earlier one here is kept.
+# Names are the ones under "sources:" above.
+priority_sources:
+  - linkedin
+  - indeed
+
 # JSearch, Indeed and LinkedIn all come from OpenWeb Ninja and use one request
 # per job title per check. monthly_requests spaces the checks out to fit a plan's
 # monthly quota (for example 200 with 2 titles = one check every 9 hours).

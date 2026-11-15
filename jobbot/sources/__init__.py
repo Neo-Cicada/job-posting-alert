@@ -17,14 +17,17 @@ import requests
 
 from . import himalayas, indeed, jobicy, jsearch, linkedin, remoteok, weworkremotely
 
+# Fetched in this order. When two sources return the very same post, the one
+# fetched first is kept, so LinkedIn and Indeed come before JSearch (which
+# also returns LinkedIn and Indeed posts, with less detail).
 SOURCES = {
+    "linkedin": linkedin,
+    "indeed": indeed,
+    "jsearch": jsearch,
     "remoteok": remoteok,
     "weworkremotely": weworkremotely,
-    "jsearch": jsearch,
     "himalayas": himalayas,
     "jobicy": jobicy,
-    "indeed": indeed,
-    "linkedin": linkedin,
 }
 
 USER_AGENT = "job-alert-bot/1.0 (personal hourly job alert script)"

@@ -175,9 +175,18 @@ indeed:
 linkedin:
   location: Philippines   # where LinkedIn looks for jobs
   monthly_requests: 100   # your LinkedIn plan's monthly quota
+priority_sources:           # send jobs from these first
+  - linkedin
+  - indeed
 notify_when_no_jobs: true   # say so when a check finds nothing
 allow_unstated_region: true
 ```
+
+`priority_sources`: jobs from these sources are sent first, in the order
+listed, and the rest follow, newest first within each group. It also decides
+which copy is kept when one job is on two boards, and which jobs make it into a
+run when there are more than 20. A LinkedIn or Indeed post that arrived through
+JSearch counts as LinkedIn or Indeed.
 
 `notify_when_no_jobs`: with `true`, an automatic check that finds nothing new
 sends "Checked at 10:07 AM (Philippine time): no new jobs." so you can see the
