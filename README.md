@@ -118,6 +118,13 @@ slows it down further. Each fetch returns at most 10 jobs per title. Results tha
 name another country are dropped; results with no location follow `allow_unstated_region`. A local run
 (including `--dry-run`) also uses requests when a fetch is due.
 
+**No limit.** `monthly_requests: 0` switches the spacing off: the source is
+searched on every hourly check and every `/scan`. This is the current setting for
+JSearch, Indeed and LinkedIn. With 3 job titles it uses about 2,200 requests a
+month per API, so it needs plans that cover that. If a quota runs out, that
+source fails until it resets and subscribers get a warning after 3 failed runs;
+set a number again to bring the spacing back.
+
 **Indeed and LinkedIn quota.** Both use the same key as JSearch and the same
 rule: one request per job title per fetch (10 jobs each), spaced out to fit the
 `monthly_requests` set under `indeed:` and `linkedin:` in `config.yml`. Each API
@@ -139,7 +146,7 @@ exact time, so the time shown for LinkedIn jobs is correct to the hour at best.
 | `/add <title>` | add a job title, e.g. `/add data entry` |
 | `/remove <title>` | remove a job title |
 | `/list` | show current titles and excluded words |
-| `/scan` | check for new jobs now instead of waiting for the next hourly check (needs the Worker with a GitHub token; one scan every 2 minutes). Sources with a monthly quota are still only searched when due. |
+| `/scan` | check for new jobs now instead of waiting for the next hourly check (needs the Worker with a GitHub token; one scan every 2 minutes). Sources that have a `monthly_requests` limit are still only searched when due. |
 
 The title list is shared: a change by one subscriber applies to everyone.
 

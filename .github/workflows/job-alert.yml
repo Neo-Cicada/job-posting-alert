@@ -23,7 +23,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20 # the three OpenWeb Ninja searches can each take a while
     steps:
       - uses: actions/checkout@v5
 

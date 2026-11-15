@@ -134,9 +134,7 @@ export async function handleCommand(text, chatId, env) {
     if (!(await startRun(env, chatId))) return { reply: "Could not start a scan. Please try again later." };
     await setSetting(db, "last_scan", Date.now()).run();
     return {
-      reply:
-        "Scanning now. New jobs arrive in a minute or two, and I will tell you if there are none.\n\n" +
-        "Sources with a monthly quota (JSearch, Indeed, LinkedIn) are only searched when their next check is due.",
+      reply: "Scanning now. New jobs arrive in a minute or two, and I will tell you if there are none.",
     };
   }
 

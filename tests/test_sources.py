@@ -373,3 +373,10 @@ def test_jobicy_details():
     assert (jobs[0].job_type, jobs[0].work_setup, jobs[0].level) == ("Full-time", "Remote", "Director")
     assert jobs[1].level is None  # Jobicy says "Any"
     assert jobs[0].summary.startswith("Unstructured is defining the standard")
+
+
+def test_monthly_requests_0_means_no_limit():
+    config = {"job_titles": ["a", "b", "c"]}
+    for source, section in ((jsearch, "jsearch"), (indeed, "indeed"), (linkedin, "linkedin")):
+        config[section] = {"monthly_requests": 0}
+        assert source.min_interval_hours(config) == 0  # fetch_all treats 0 as "every run"

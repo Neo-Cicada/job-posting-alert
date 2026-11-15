@@ -49,10 +49,13 @@ def api_key() -> str:
 
 def quota_interval_hours(config, section: str) -> int:
     """Hours to wait between fetches so a month of runs fits in the quota.
-    `section` is the source's block in config.yml, which holds monthly_requests."""
+    `section` is the source's block in config.yml, which holds monthly_requests.
+    monthly_requests: 0 means no limit: 0 is returned and every run fetches."""
     titles = max(1, len(config["job_titles"]))
     settings = config.get(section) or {}
-    budget = max(1, int(settings.get("monthly_requests", DEFAULT_MONTHLY_REQUESTS)))
+    budget = int(settings.get("monthly_requests", DEFAULT_MONTHLY_REQUESTS))
+    if budget <= 0:
+        return 0
     return max(1, math.ceil(titles * HOURS_PER_MONTH / (budget * RESERVE)))
 
 

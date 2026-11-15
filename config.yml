@@ -17,23 +17,20 @@ sources:
   indeed: true # jobs on Indeed Philippines; same API key as jsearch
   linkedin: true # LinkedIn jobs in the Philippines; same API key as jsearch
 
-# JSearch finds jobs located in this country (posts from LinkedIn, Indeed,
-# JobStreet and others). It uses one request per job title per fetch, so the
-# bot spaces its fetches out to fit monthly_requests (200 on the free plan).
-# With 2 job titles that is one fetch every 9 hours; more titles = less often.
+# JSearch, Indeed and LinkedIn all come from OpenWeb Ninja and use one request
+# per job title per check. monthly_requests spaces the checks out to fit a plan's
+# monthly quota (for example 200 with 2 titles = one check every 9 hours).
+# 0 = no limit: search on every hourly check and every /scan. With 3 job titles
+# that is about 2,200 requests a month for each of the three.
 jsearch:
-  country: ph
-  monthly_requests: 200
-
-# Indeed and LinkedIn (OpenWeb Ninja) work the same way: one request per job
-# title per fetch, spaced out to fit monthly_requests. Set monthly_requests to
-# the quota of your plan for each API (shown at app.openwebninja.com).
+  country: ph # JSearch finds jobs located in this country
+  monthly_requests: 0
 indeed:
   country: ph
-  monthly_requests: 100
+  monthly_requests: 0
 linkedin:
   location: Philippines
-  monthly_requests: 100
+  monthly_requests: 0
 
 # After each automatic check that finds no new jobs, send a short "no new jobs"
 # message so you can see the bot ran. It arrives without a sound.
