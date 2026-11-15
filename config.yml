@@ -5,6 +5,9 @@ job_titles:
   - Software Engineer
   - AI Engineer
   - cloud engineer
+  - data analyst
+  - data science
+  - AWS engineer
 exclude: []
 
 # Switch each source on (true) or off (false).
