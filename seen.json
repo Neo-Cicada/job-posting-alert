@@ -6,13 +6,13 @@
   "welcome_pending": [],
   "failures": {},
   "last_fetch": {
-    "himalayas": "2026-11-14T22:07:30.256993+00:00",
-    "indeed": "2026-11-15T00:24:26.646081+00:00",
-    "jobicy": "2026-11-14T23:07:37.684170+00:00",
-    "jsearch": "2026-11-15T00:24:26.646081+00:00",
-    "linkedin": "2026-11-15T00:24:26.646081+00:00",
-    "remoteok": "2026-11-15T00:24:26.646081+00:00",
-    "weworkremotely": "2026-11-15T00:24:26.646081+00:00"
+    "himalayas": "2026-11-15T01:07:27.053467+00:00",
+    "indeed": "2026-11-15T01:07:27.053467+00:00",
+    "jobicy": "2026-11-15T01:07:27.053467+00:00",
+    "jsearch": "2026-11-15T01:07:27.053467+00:00",
+    "linkedin": "2026-11-15T01:07:27.053467+00:00",
+    "remoteok": "2026-11-15T01:07:27.053467+00:00",
+    "weworkremotely": "2026-11-15T01:07:27.053467+00:00"
   },
   "pending": [],
   "recent": [
@@ -22,7 +22,7 @@
       "company": "EY",
       "location": "Taguig, National Capital Region, Philippines",
       "pay": null,
-      "posted_at": "2026-11-14T16:24:38.338900+00:00",
+      "posted_at": "2026-11-14T16:07:35.707865+00:00",
       "url": "https://ph.linkedin.com/jobs/view/gds-consulting-de-azure-cloud-engineering-devops-senior-at-ey-4428437704",
       "source": "LinkedIn",
       "remote": false,
@@ -56,7 +56,7 @@
       "company": "DTN",
       "location": "Manila, National Capital Region, Philippines",
       "pay": null,
-      "posted_at": "2026-11-14T13:24:31.808355+00:00",
+      "posted_at": "2026-11-14T13:07:29.183048+00:00",
       "url": "https://ph.linkedin.com/jobs/view/software-engineer-frontend-at-dtn-4473123324",
       "source": "LinkedIn",
       "remote": false,
@@ -73,7 +73,7 @@
       "company": "FactSet",
       "location": "Taguig, National Capital Region, Philippines",
       "pay": null,
-      "posted_at": "2026-11-14T13:24:31.808355+00:00",
+      "posted_at": "2026-11-14T13:07:29.183048+00:00",
       "url": "https://ph.linkedin.com/jobs/view/lead-software-engineer-at-factset-4489339555",
       "source": "LinkedIn",
       "remote": false,
@@ -107,7 +107,7 @@
       "company": "TTEC Digital",
       "location": "Metro Manila",
       "pay": null,
-      "posted_at": "2026-11-14T09:24:33.773655+00:00",
+      "posted_at": "2026-11-14T10:07:33.878465+00:00",
       "url": "https://ph.linkedin.com/jobs/view/conversational-ai-engineer-google-gecx-code-agents-at-ttec-digital-4482898477",
       "source": "LinkedIn",
       "remote": false,
@@ -124,7 +124,7 @@
       "company": "Infor",
       "location": "Manila, National Capital Region, Philippines",
       "pay": null,
-      "posted_at": "2026-11-14T09:24:31.808355+00:00",
+      "posted_at": "2026-11-14T10:07:29.183048+00:00",
       "url": "https://ph.linkedin.com/jobs/view/software-engineer-ios-development-at-infor-4473419526",
       "source": "LinkedIn",
       "remote": false,
@@ -408,6 +408,57 @@
       "summary": "Emapta Philippines is seeking an AI Engineer to design scalable AI solutions using Microsoft Foundry, Azure AI, Microsoft Fabric, and Copilot Studio. You will connect enterprise data with practical…"
     },
     {
+      "id": "jsearch:UteFGUQnb3oZfoXoAAAAAA==",
+      "title": "Remote AI Engineer: Build",
+      "company": "Yeah! Global",
+      "location": "Quezon City, Metro Manila",
+      "pay": null,
+      "posted_at": "2026-11-14T06:00:00+00:00",
+      "url": "https://ph.trabajo.org/job-1943-ff8648060aaa3946745e8b4315704a9e",
+      "source": "Trabajo.org via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "A global tech company is seeking highly skilled AI Engineers to join their dynamic team remotely from the Philippines. In this role, you will design and deploy state-of-the-art AI solutions, analyze…"
+    },
+    {
+      "id": "jsearch:SrZe4Ak15VhTwFIBAAAAAA==",
+      "title": "Onsite Cloud Engineer — OpenShift",
+      "company": "weSource Management Consultancy Firm",
+      "location": "Quezon City, Metro Manila",
+      "pay": null,
+      "posted_at": "2026-11-14T06:00:00+00:00",
+      "url": "https://ph.trabajo.org/job-1943-b374b1378e03e77727d489a232a5b24f",
+      "source": "Trabajo.org via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "A reputable consultancy firm is seeking a skilled Cloud Engineer for on-site work in Cubao. The ideal candidate will manage OpenShift clusters, ensuring the health and performance of cloud services.…"
+    },
+    {
+      "id": "jsearch:_InPbcJ2CYIk3T0nAAAAAA==",
+      "title": "Agentic AI Engineer: Build Production-Ready AI Solutions",
+      "company": "Manila Recruitment Limited",
+      "location": "Taguig, Metro Manila",
+      "pay": null,
+      "posted_at": "2026-11-14T06:00:00+00:00",
+      "url": "https://ph.trabajo.org/job-1943-a118e9453322c351f69576bd18a09f43",
+      "source": "Trabajo.org via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "Absco is seeking an Agentic AI Engineer to design, build and deploy production‑grade AI solutions. You will work on LLM applications, RAG systems and intelligent agent workflows to automate processes…"
+    },
+    {
       "id": "jsearch:sVVF9bv5e788NMNMAAAAAA==",
       "title": "Remote AI-Driven Software Engineer II",
       "company": "Concentrix Philippines",
@@ -425,40 +476,6 @@
       "summary": "Concentrix Philippines in Laguna Work-at-Home is seeking a Software Engineer II to design, develop, and maintain scalable software solutions. You will apply AI-enabled engineering practices and…"
     },
     {
-      "id": "jsearch:UteFGUQnb3oZfoXoAAAAAA==",
-      "title": "Remote AI Engineer: Build",
-      "company": "Yeah! Global",
-      "location": "Quezon City, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-11-14T05:00:00+00:00",
-      "url": "https://ph.trabajo.org/job-1943-ff8648060aaa3946745e8b4315704a9e",
-      "source": "Trabajo.org via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "A global tech company is seeking highly skilled AI Engineers to join their dynamic team remotely from the Philippines. In this role, you will design and deploy state-of-the-art AI solutions, analyze…"
-    },
-    {
-      "id": "jsearch:SrZe4Ak15VhTwFIBAAAAAA==",
-      "title": "Onsite Cloud Engineer — OpenShift",
-      "company": "weSource Management Consultancy Firm",
-      "location": "Quezon City, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-11-14T05:00:00+00:00",
-      "url": "https://ph.trabajo.org/job-1943-b374b1378e03e77727d489a232a5b24f",
-      "source": "Trabajo.org via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "A reputable consultancy firm is seeking a skilled Cloud Engineer for on-site work in Cubao. The ideal candidate will manage OpenShift clusters, ensuring the health and performance of cloud services.…"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/bjak/jobs/android-software-engineer-5095428072",
       "title": "Android Software Engineer",
       "company": "Bjak",
@@ -469,11 +486,11 @@
       "source": "Himalayas",
       "remote": true,
       "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
       "tags": [],
-      "summary": null
+      "summary": "About BJAKThe original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money."
     },
     {
       "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-6677362412",
@@ -486,11 +503,11 @@
       "source": "Himalayas",
       "remote": true,
       "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
+      "job_type": "Contract",
+      "work_setup": "Remote",
+      "level": "Senior",
       "tags": [],
-      "summary": null
+      "summary": "Location: Global, fully remote Job Type: Contract (~15 hours per week) Schedule: Flexible, including weekends if desired as long as there is activity."
     },
     {
       "id": "indeed:d3970e701cbf37c2",
@@ -673,11 +690,11 @@
       "source": "Himalayas",
       "remote": true,
       "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
+      "job_type": "Contract",
+      "work_setup": "Remote",
+      "level": "Senior",
       "tags": [],
-      "summary": null
+      "summary": "Full-Stack Software Engineer• Location: Global, fully remote • Job Type: Contractor (~15 hours per week) • Schedule: Flexible—you choose the hours and days you work, including weekends if desired as…"
     },
     {
       "id": "indeed:f1f1a1bfde0cdffd",
@@ -707,11 +724,11 @@
       "source": "Himalayas",
       "remote": true,
       "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
+      "job_type": "Contract",
+      "work_setup": "Remote",
+      "level": "Mid-level",
       "tags": [],
-      "summary": null
+      "summary": "Company OverviewVoted #1 EHR by PC Mag, WRS Health delivers a fully integrated cloud based EMR and practice management solutions to its clients."
     },
     {
       "id": "himalayas:https://himalayas.app/companies/peoplegig/jobs/virtual-assistant-part-time",
@@ -798,11 +815,11 @@
       "source": "Himalayas",
       "remote": true,
       "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
       "tags": [],
-      "summary": null
+      "summary": "Location: 100% Remote Employment: Full-time, long-term position Start date: As soon as possible after selection and agreement Salary: Startup-aligned starting compensation, based on experience and…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/alpaca/jobs/staff-software-engineer-new-markets-singapore-sea",
@@ -815,11 +832,11 @@
       "source": "Himalayas",
       "remote": true,
       "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
       "tags": [],
-      "summary": null
+      "summary": "Who We Are:Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more."
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineer-open-source-contributions-6337154371",
@@ -832,11 +849,11 @@
       "source": "Himalayas",
       "remote": true,
       "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
+      "job_type": "Contract",
+      "work_setup": "Remote",
+      "level": "Mid-level",
       "tags": [],
-      "summary": null
+      "summary": "Role Title: Software Engineer — Open Source Contributions Role Type: ContractorLocation: Remotemicro1 is engaging Software Engineer — Open Source Contributions experts to participate in an impactful…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineer-backend-5809282305",
@@ -849,11 +866,11 @@
       "source": "Himalayas",
       "remote": true,
       "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
       "tags": [],
-      "summary": null
+      "summary": "Opportunity SnapshotPay: $50–100 Time per task: 5 hours for trainers and 1."
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/knack-cloud-engineer-1",
@@ -906,11 +923,11 @@
       "source": "Himalayas",
       "remote": true,
       "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
       "tags": [],
-      "summary": null
+      "summary": "Please do not contact us or apply if you are a recruiter, consultant or outsourcing company."
     },
     {
       "id": "himalayas:https://himalayas.app/companies/performativ/jobs/software-engineer-platform-scale-reliability",
@@ -923,11 +940,11 @@
       "source": "Himalayas",
       "remote": true,
       "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
       "tags": [],
-      "summary": null
+      "summary": "Please do not contact us or apply if you are a recruiter, consultant, or outsourcing company."
     },
     {
       "id": "himalayas:https://himalayas.app/companies/talent-map-global-bpo/jobs/senior-software-engineer-back-end",
@@ -940,11 +957,11 @@
       "source": "Himalayas",
       "remote": true,
       "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
       "tags": [],
-      "summary": null
+      "summary": "About the roleTalent Map Global BPO, Inc. is a global talent solutions and business process outsourcing company connecting skilled professionals in the Philippines with growing North American…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/talent-map-global-bpo/jobs/full-stack-software-engineer",
@@ -957,11 +974,11 @@
       "source": "Himalayas",
       "remote": true,
       "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
       "tags": [],
-      "summary": null
+      "summary": "About the role:Talent Map Global BPO, Inc. is a global talent solutions and business process outsourcing company connecting skilled professionals in the Philippines with growing North American…"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-document-intelligence",
@@ -1073,6 +1090,7 @@
     "jsearch:SrZe4Ak15VhTwFIBAAAAAA==": "2026-11-15T00:08:44.418530+00:00",
     "jsearch:UteFGUQnb3oZfoXoAAAAAA==": "2026-11-15T00:08:44.418530+00:00",
     "jsearch:Z7Pn2HJyAyI-mBwBAAAAAA==": "2026-11-14T18:09:19.748814+00:00",
+    "jsearch:_InPbcJ2CYIk3T0nAAAAAA==": "2026-11-15T01:07:27.053467+00:00",
     "jsearch:iQFAp103SFNWwNh_AAAAAA==": "2026-11-15T00:08:44.418530+00:00",
     "jsearch:klGlZlotilRFWg2mAAAAAA==": "2026-11-15T00:08:44.418530+00:00",
     "jsearch:oY0zeJcr0toZE1TjAAAAAA==": "2026-11-15T00:08:44.418530+00:00",
@@ -1106,6 +1124,7 @@
     "factset|lead software engineer": "2026-11-14T19:01:31.450382+00:00",
     "infor|software engineer ios development": "2026-11-14T19:01:31.450382+00:00",
     "jk network services|seasonal customer support specialist night differential ot pay allowance": "2026-11-14T18:09:19.748814+00:00",
+    "manila recruitment limited|agentic ai engineer build production ready ai solutions": "2026-11-15T01:07:27.053467+00:00",
     "mynt|senior software engineer fintech cloud": "2026-11-15T00:08:44.418530+00:00",
     "nebula studio|customer support specialist e commerce dtc philippines remote full time urgent hire": "2026-11-14T18:09:19.748814+00:00",
     "novawork|senior full stack software engineer": "2026-11-15T00:08:44.418530+00:00",
