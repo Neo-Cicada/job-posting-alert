@@ -4,15 +4,18 @@
     "5107473186": "2026-11-14T18:09:16.672194+00:00"
   },
   "welcome_pending": [],
-  "failures": {},
+  "failures": {
+    "indeed": 1,
+    "linkedin": 1
+  },
   "last_fetch": {
-    "himalayas": "2026-11-16T13:07:25.764942+00:00",
+    "himalayas": "2026-11-16T16:07:27.038633+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-11-16T15:07:28.773796+00:00",
-    "jsearch": "2026-11-16T15:07:28.773796+00:00",
+    "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-16T15:07:28.773796+00:00",
-    "weworkremotely": "2026-11-16T15:07:28.773796+00:00"
+    "remoteok": "2026-11-16T16:07:27.038633+00:00",
+    "weworkremotely": "2026-11-16T16:07:27.038633+00:00"
   },
   "pending": [],
   "recent": [
@@ -532,40 +535,6 @@
       "summary": "About DevRev At DevRev, we're building the future of work with Computer – your AI teammate. Unlike traditional tools, Computer unifies all your data sources, tools, and workflows into a single…"
     },
     {
-      "id": "jsearch:ZHSxY_QE6p7XhEWjAAAAAA==",
-      "title": "Software Engineer: Core",
-      "company": "Constructor",
-      "location": "Quezon City, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-11-15T16:00:00+00:00",
-      "url": "https://ph.trabajo.org/job-1943-febaced692ca3b1217fbaebd5d9dfdce",
-      "source": "Trabajo.org via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Overview Constructor is the next-generation platform for search and discovery in ecommerce, built to explicitly optimize for metrics like revenue, conversion rate, and profit. Our search engine is…"
-    },
-    {
-      "id": "jsearch:5p7qWbJlSnOY1a81AAAAAA==",
-      "title": "Remote .NET Software Engineer – Cloud",
-      "company": "DBTek",
-      "location": "Cebu City, Cebu",
-      "pay": null,
-      "posted_at": "2026-11-15T16:00:00+00:00",
-      "url": "https://ph.trabajo.org/job-1943-85c403a729eaff92069bce02fd37f202",
-      "source": "Trabajo.org via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Build, test, and deliver reliable software solutions that power modern, cloud‑based systems at DBTek. About DBTek At DBTek, we’re passionate about building great software and helping businesses get…"
-    },
-    {
       "id": "linkedin:4465407278",
       "title": "ServiceNow AI Engineering Manager",
       "company": "JTI",
@@ -717,6 +686,40 @@
       "level": null,
       "tags": [],
       "summary": "AboitizPower in the Philippines is hiring an AI and Data Science Architect to develop, maintain, and operationalize data-driven insights, dashboards, and foundational AI models across plant…"
+    },
+    {
+      "id": "jsearch:ZHSxY_QE6p7XhEWjAAAAAA==",
+      "title": "Software Engineer: Core",
+      "company": "Constructor",
+      "location": "Quezon City, Metro Manila",
+      "pay": null,
+      "posted_at": "2026-11-15T00:00:00+00:00",
+      "url": "https://ph.trabajo.org/job-1943-febaced692ca3b1217fbaebd5d9dfdce",
+      "source": "Trabajo.org via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "Overview Constructor is the next-generation platform for search and discovery in ecommerce, built to explicitly optimize for metrics like revenue, conversion rate, and profit. Our search engine is…"
+    },
+    {
+      "id": "jsearch:5p7qWbJlSnOY1a81AAAAAA==",
+      "title": "Remote .NET Software Engineer – Cloud",
+      "company": "DBTek",
+      "location": "Cebu City, Cebu",
+      "pay": null,
+      "posted_at": "2026-11-15T00:00:00+00:00",
+      "url": "https://ph.trabajo.org/job-1943-85c403a729eaff92069bce02fd37f202",
+      "source": "Trabajo.org via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "Build, test, and deliver reliable software solutions that power modern, cloud‑based systems at DBTek. About DBTek At DBTek, we’re passionate about building great software and helping businesses get…"
     },
     {
       "id": "jsearch:Nryj6ax_5n3CtohEAAAAAA==",
