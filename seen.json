@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 16,
-    "jsearch": 15,
-    "linkedin": 16
+    "indeed": 17,
+    "jsearch": 16,
+    "linkedin": 17
   },
   "last_fetch": {
-    "himalayas": "2026-11-17T04:07:26.236094+00:00",
+    "himalayas": "2026-11-17T07:07:28.651775+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-17T05:07:26.214799+00:00",
+    "jobicy": "2026-11-17T07:07:28.651775+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-17T06:07:27.817921+00:00",
-    "weworkremotely": "2026-11-17T06:07:27.817921+00:00"
+    "remoteok": "2026-11-17T07:07:28.651775+00:00",
+    "weworkremotely": "2026-11-17T07:07:28.651775+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "jobicy:155601",
+      "title": "Staff Software Engineer (SRE)",
+      "company": "Phantom",
+      "location": "Anywhere",
+      "pay": "USD 200,000–250,000/yr",
+      "posted_at": "2026-11-17T03:00:18+00:00",
+      "url": "https://jobicy.com/jobs/155601-staff-software-engineer-sre-2",
+      "source": "Jobicy",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "Phantom is on a mission to connect the world to the freedom of open markets. Tens of millions of people all over the world use Phantom to access global markets that never close, including perpetuals…"
+    },
     {
       "id": "linkedin:4409942926",
       "title": "Agentic AI Engineer",
@@ -1741,23 +1758,6 @@
       "level": null,
       "tags": [],
       "summary": null
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/truck-driver-nation/jobs/logistics-administrative-virtual-assistant-u-s-transportation",
-      "title": "Logistics Administrative Virtual Assistant — U.S. Transportation",
-      "company": "Truck Driver Nation",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-11-13T20:49:44+00:00",
-      "url": "https://himalayas.app/companies/truck-driver-nation/jobs/logistics-administrative-virtual-assistant-u-s-transportation?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": null
     }
   ],
   "seen": {
@@ -1780,6 +1780,7 @@
     "indeed:c184acbcda095b92": "2026-11-14T18:09:19.748814+00:00",
     "indeed:d3970e701cbf37c2": "2026-11-14T18:09:19.748814+00:00",
     "indeed:f1f1a1bfde0cdffd": "2026-11-14T18:09:19.748814+00:00",
+    "jobicy:155601": "2026-11-17T07:07:28.651775+00:00",
     "jsearch:-Y1uMOdzX6axX4l5AAAAAA==": "2026-11-15T02:07:42.591821+00:00",
     "jsearch:1rXJQmjGKTra5gBJAAAAAA==": "2026-11-15T00:08:44.418530+00:00",
     "jsearch:1t8i5L6lhf1LGpvoAAAAAA==": "2026-11-15T06:07:26.938910+00:00",
@@ -1922,6 +1923,7 @@
     "onebyzero|genai engineer build production grade ai": "2026-11-15T10:07:25.721392+00:00",
     "orcimed life sciences philippines opc|remote ai engineer": "2026-11-15T00:08:44.418530+00:00",
     "pavago|virtual assistant": "2026-11-14T18:09:19.748814+00:00",
+    "phantom|staff software engineer sre": "2026-11-17T07:07:28.651775+00:00",
     "real hires|full stack software engineer": "2026-11-16T11:07:35.533585+00:00",
     "red hat inc|software engineer performance and scale engineering spain italy portugal and czech republic": "2026-11-16T14:07:26.435333+00:00",
     "remote va|medical virtual assistant": "2026-11-14T18:09:19.748814+00:00",
