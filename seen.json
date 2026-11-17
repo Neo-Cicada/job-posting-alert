@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 26,
-    "jsearch": 25,
-    "linkedin": 26
+    "indeed": 27,
+    "jsearch": 26,
+    "linkedin": 27
   },
   "last_fetch": {
-    "himalayas": "2026-11-17T13:07:33.450563+00:00",
+    "himalayas": "2026-11-17T16:07:31.927281+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-11-17T15:07:28.824389+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-17T15:07:28.824389+00:00",
-    "weworkremotely": "2026-11-17T15:07:28.824389+00:00"
+    "remoteok": "2026-11-17T16:07:31.927281+00:00",
+    "weworkremotely": "2026-11-17T16:07:31.927281+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/international-sos/jobs/business-development-data-analyst",
+      "title": "Business Development Data Analyst",
+      "company": "International SOS",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-11-17T14:18:02+00:00",
+      "url": "https://himalayas.app/companies/international-sos/jobs/business-development-data-analyst?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
+      "tags": [],
+      "summary": "As a Business Development Data Analyst with International SOS Government Medical Services, you'll work at the intersection of data analytics, business development, and government market intelligence."
+    },
     {
       "id": "jobicy:155601",
       "title": "Staff Software Engineer (SRE)",
@@ -1741,28 +1758,12 @@
       "level": null,
       "tags": [],
       "summary": null
-    },
-    {
-      "id": "indeed:c184acbcda095b92",
-      "title": "Virtual Assistant",
-      "company": "Pavago",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-11-13T21:38:53+00:00",
-      "url": "https://apply.workable.com/j/8A41A3BD62",
-      "source": "Indeed",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": null
     }
   ],
   "seen": {
     "himalayas:https://himalayas.app/companies/bjak/jobs/android-software-engineer-5095428072": "2026-11-14T19:01:31.450382+00:00",
     "himalayas:https://himalayas.app/companies/evb/jobs/sr-full-stack-software-engineer": "2026-11-14T19:01:31.450382+00:00",
+    "himalayas:https://himalayas.app/companies/international-sos/jobs/business-development-data-analyst": "2026-11-17T16:07:31.927281+00:00",
     "himalayas:https://himalayas.app/companies/remote-va/jobs/medical-virtual-assistant": "2026-11-14T18:09:19.748814+00:00",
     "himalayas:https://himalayas.app/companies/remote-va/jobs/virtual-assistant": "2026-11-14T18:09:19.748814+00:00",
     "himalayas:https://himalayas.app/companies/remote-va/jobs/virtual-assistant-property-management": "2026-11-14T18:09:19.748814+00:00",
@@ -1907,6 +1908,7 @@
     "htu|remote junior software engineer": "2026-11-15T02:07:42.591821+00:00",
     "idc|data analyst imaging printing document solution": "2026-11-16T11:07:35.533585+00:00",
     "infor|software engineer ios development": "2026-11-14T19:01:31.450382+00:00",
+    "international sos|business development data analyst": "2026-11-17T16:07:31.927281+00:00",
     "jk network services|seasonal customer support specialist night differential ot pay allowance": "2026-11-14T18:09:19.748814+00:00",
     "jti|servicenow ai engineering manager": "2026-11-15T14:07:28.525068+00:00",
     "kadakareer|remote data analyst growth product insights": "2026-11-16T08:12:44.590695+00:00",
