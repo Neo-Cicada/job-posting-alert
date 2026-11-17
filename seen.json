@@ -5,21 +5,44 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 27,
-    "jsearch": 26,
-    "linkedin": 27
+    "indeed": 28,
+    "jsearch": 27,
+    "linkedin": 28
   },
   "last_fetch": {
     "himalayas": "2026-11-17T16:07:31.927281+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-17T15:07:28.824389+00:00",
+    "jobicy": "2026-11-17T17:07:27.655066+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-17T16:07:31.927281+00:00",
-    "weworkremotely": "2026-11-17T16:07:31.927281+00:00"
+    "remoteok": "2026-11-17T17:07:27.655066+00:00",
+    "weworkremotely": "2026-11-17T17:07:27.655066+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/prospex-crm-senior-software-engineer-1",
+      "title": "Senior Software Engineer",
+      "company": "Prospex CRM",
+      "location": "Anywhere in the World",
+      "pay": null,
+      "posted_at": "2026-11-17T16:21:58+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/prospex-crm-senior-software-engineer-1",
+      "source": "We Work Remotely",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "Cross-Browser Development",
+        "Digital Marketing",
+        "Email Marketing and Automation",
+        "Inbound Marketing",
+        "Influencer Marketing"
+      ],
+      "summary": "Headquarters: Egypt, Turkey, Bahrain URL: http://prospexcrm.xyz Senior Software Engineer About Our Client Our Client is a fast-growing procurement and technology company headquartered in Riyadh with…"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/international-sos/jobs/business-development-data-analyst",
       "title": "Business Development Data Analyst",
@@ -1741,23 +1764,6 @@
       "level": null,
       "tags": [],
       "summary": "eComSuite is seeking an AI Engineer Intern to bridge AI research and practical product features for Indian e-commerce. You will explore, validate, and help implement AI-powered capabilities across…"
-    },
-    {
-      "id": "linkedin:4489302047",
-      "title": "Real Estate Virtual Assistant",
-      "company": "ClearDesk",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-11-13T23:09:32.207131+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/real-estate-virtual-assistant-at-cleardesk-4489302047",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": null
     }
   ],
   "seen": {
@@ -1865,7 +1871,8 @@
     "linkedin:4489856226": "2026-11-14T18:09:19.748814+00:00",
     "linkedin:4490237462": "2026-11-15T18:07:32.022061+00:00",
     "linkedin:4490509800": "2026-11-16T11:07:35.533585+00:00",
-    "linkedin:4491297749": "2026-11-16T11:07:35.533585+00:00"
+    "linkedin:4491297749": "2026-11-16T11:07:35.533585+00:00",
+    "weworkremotely:https://weworkremotely.com/remote-jobs/prospex-crm-senior-software-engineer-1": "2026-11-17T17:07:27.655066+00:00"
   },
   "sent_posts": {
     "2go group|customer support associate": "2026-11-14T18:09:19.748814+00:00",
@@ -1926,6 +1933,7 @@
     "orcimed life sciences philippines opc|remote ai engineer": "2026-11-15T00:08:44.418530+00:00",
     "pavago|virtual assistant": "2026-11-14T18:09:19.748814+00:00",
     "phantom|staff software engineer sre": "2026-11-17T07:07:28.651775+00:00",
+    "prospex crm|senior software engineer": "2026-11-17T17:07:27.655066+00:00",
     "real hires|full stack software engineer": "2026-11-16T11:07:35.533585+00:00",
     "red hat inc|software engineer performance and scale engineering spain italy portugal and czech republic": "2026-11-16T14:07:26.435333+00:00",
     "remote va|medical virtual assistant": "2026-11-14T18:09:19.748814+00:00",
