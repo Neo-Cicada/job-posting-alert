@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 54,
-    "jsearch": 53,
-    "linkedin": 54
+    "indeed": 55,
+    "jsearch": 54,
+    "linkedin": 55
   },
   "last_fetch": {
     "himalayas": "2026-11-18T16:07:25.297630+00:00",
@@ -15,11 +15,34 @@
     "jobicy": "2026-11-18T17:07:29.474831+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-18T17:07:29.474831+00:00",
-    "weworkremotely": "2026-11-18T17:07:29.474831+00:00"
+    "remoteok": "2026-11-18T18:07:29.715573+00:00",
+    "weworkremotely": "2026-11-18T18:07:29.715573+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii",
+      "title": "Software Engineer II",
+      "company": "G-P",
+      "location": "Asia Only",
+      "pay": null,
+      "posted_at": "2026-11-18T11:31:09+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii",
+      "source": "We Work Remotely",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "Node.js",
+        "Python",
+        "React",
+        "Prompt Engineering",
+        "TypeScript"
+      ],
+      "summary": "About Us Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P…"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/legalmatch-com/jobs/ai-engineer",
       "title": "AI Engineer",
@@ -1747,23 +1770,6 @@
       "level": null,
       "tags": [],
       "summary": "Not everyone's built for a night shift. But for the right person, this schedule is a feature, not a footnote. You'll be working while the US team is on the clock, finishing up just as they're heading…"
-    },
-    {
-      "id": "jsearch:6uuI3vIPzRqkA28FAAAAAA==",
-      "title": "Development & Product Management Software Engineer - AI Agents Cebu City, Philippines",
-      "company": "AMCS Group",
-      "location": "Cebu City, Cebu",
-      "pay": null,
-      "posted_at": "2026-11-14T00:00:00+00:00",
-      "url": "https://ph.trabajo.org/job-5584-fa1a6c22ac34c2ed89f00784f2e5218d",
-      "source": "Trabajo.org via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "AI is changing how software gets built. At AMCS, you'll be at the forefront of that change—using AI-powered development tools to create scalable SaaS applications and intelligent agents that solve…"
     }
   ],
   "seen": {
@@ -1879,6 +1885,7 @@
     "linkedin:4490237462": "2026-11-15T18:07:32.022061+00:00",
     "linkedin:4490509800": "2026-11-16T11:07:35.533585+00:00",
     "linkedin:4491297749": "2026-11-16T11:07:35.533585+00:00",
+    "weworkremotely:https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii": "2026-11-18T18:07:29.715573+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/prospex-crm-senior-software-engineer-1": "2026-11-17T17:07:27.655066+00:00"
   },
   "sent_posts": {
@@ -1920,6 +1927,7 @@
     "first focus|night shift cloud engineer nutanix": "2026-11-15T07:07:37.933469+00:00",
     "frieslandcampina|data analyst": "2026-11-16T05:07:25.951113+00:00",
     "full scale|data analyst": "2026-11-18T04:07:33.631019+00:00",
+    "g p|software engineer ii": "2026-11-18T18:07:29.715573+00:00",
     "geco asia pte ltd|agentic ai engineer": "2026-11-15T18:07:32.022061+00:00",
     "htu|remote junior software engineer": "2026-11-15T02:07:42.591821+00:00",
     "idc|data analyst imaging printing document solution": "2026-11-16T11:07:35.533585+00:00",
