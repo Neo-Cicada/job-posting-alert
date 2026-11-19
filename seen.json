@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 62,
-    "jsearch": 61,
-    "linkedin": 62
+    "indeed": 63,
+    "jsearch": 62,
+    "linkedin": 63
   },
   "last_fetch": {
-    "himalayas": "2026-11-18T22:07:39.753463+00:00",
+    "himalayas": "2026-11-19T01:07:28.831180+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-18T23:07:28.572385+00:00",
+    "jobicy": "2026-11-19T01:07:28.831180+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-19T00:07:43.755086+00:00",
-    "weworkremotely": "2026-11-19T00:07:43.755086+00:00"
+    "remoteok": "2026-11-19T01:07:28.831180+00:00",
+    "weworkremotely": "2026-11-19T01:07:28.831180+00:00"
   },
   "pending": [],
   "recent": [
@@ -92,7 +92,7 @@
       "work_setup": "Remote",
       "level": "Senior",
       "tags": [],
-      "summary": "About Sharesource:We are a BCorp company whose purpose is to democratise opportunities for individuals from developing countries."
+      "summary": "About Sharesource: We are a BCorp company whose purpose is to democratise opportunities for individuals from developing countries."
     },
     {
       "id": "himalayas:https://himalayas.app/companies/boosta/jobs/middle-software-engineer-backend-platform-flintn",
@@ -160,7 +160,7 @@
       "work_setup": "Remote",
       "level": "Mid-level",
       "tags": [],
-      "summary": "Opportunity SnapshotPay: $50–100 Time per task: 5 hours for trainers and 1."
+      "summary": "Opportunity Snapshot Pay: $50–100 Time per task: 5 hours for trainers and 1."
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/prospex-crm-senior-software-engineer-1",
