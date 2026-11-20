@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 93,
-    "jsearch": 92,
-    "linkedin": 93
+    "indeed": 94,
+    "jsearch": 93,
+    "linkedin": 94
   },
   "last_fetch": {
     "himalayas": "2026-11-20T04:07:26.710400+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-11-20T05:07:28.262659+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-20T05:07:28.262659+00:00",
-    "weworkremotely": "2026-11-20T05:07:28.262659+00:00"
+    "remoteok": "2026-11-20T06:07:28.804879+00:00",
+    "weworkremotely": "2026-11-20T06:07:28.804879+00:00"
   },
   "pending": [],
   "recent": [
@@ -325,6 +325,29 @@
       "level": null,
       "tags": [],
       "summary": "About the Team As a Staff Software Engineer at Netlify, you'll join a collaborative team that values continuous learning, mutual support, and shared growth. Together, we create tools that help…"
+    },
+    {
+      "id": "remoteok:1137808",
+      "title": "Software Engineer AI Coding Tasks",
+      "company": "Askable",
+      "location": null,
+      "pay": "$10,000/yr",
+      "posted_at": "2026-11-19T05:56:01+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-ai-coding-tasks-askable-1137808",
+      "source": "Remote OK",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "dev",
+        "golang",
+        "python",
+        "javascript",
+        "typescript"
+      ],
+      "summary": "We're looking for experienced software engineers to build AI coding tasks from a codebase they know well. US$400-US$1,000 per task, and you can do as many tasks as you want. You turn a real change…"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii",
@@ -1753,23 +1776,6 @@
       "level": null,
       "tags": [],
       "summary": "Stratpoint Technologies Inc. seeks an AI/ML Specialist to interpret real-world use cases and develop pipelines using ML/DL techniques. You will research, prototype, and present solutions, leveraging…"
-    },
-    {
-      "id": "jsearch:CTEvGbwASucPw4boAAAAAA==",
-      "title": "GCP Cloud Engineer",
-      "company": "Brixio Singapore",
-      "location": "Taguig, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-11-14T06:00:00+00:00",
-      "url": "https://ph.trabajo.org/job-1943-a2fe10445c3e994e3182b4926a6abc05",
-      "source": "Trabajo.org via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "About the job GCP Cloud Engineer (Google Cloud Platform) • MUST BE RESIDING IN THE PHILIPPINES Location: Remote (Philippines) Reporting To: Technical Lead and Project Manager of Global Cloud…"
     }
   ],
   "seen": {
