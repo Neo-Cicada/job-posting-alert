@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 106,
-    "jsearch": 105,
-    "linkedin": 106
+    "indeed": 107,
+    "jsearch": 106,
+    "linkedin": 107
   },
   "last_fetch": {
     "himalayas": "2026-11-20T16:07:27.307035+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-11-20T17:07:29.965956+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-20T17:07:29.965956+00:00",
-    "weworkremotely": "2026-11-20T17:07:29.965956+00:00"
+    "remoteok": "2026-11-20T18:07:27.664016+00:00",
+    "weworkremotely": "2026-11-20T18:07:27.664016+00:00"
   },
   "pending": [],
   "recent": [
@@ -178,6 +178,25 @@
       "level": null,
       "tags": [],
       "summary": "Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments. Our infrastructure powers card programs for 100+ innovative…"
+    },
+    {
+      "id": "remoteok:1137844",
+      "title": "Staff Software Engineer (Interfaces)",
+      "company": "Netlify",
+      "location": "Worldwide",
+      "pay": null,
+      "posted_at": "2026-11-19T17:15:52+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-interfaces-netlify-1137844",
+      "source": "Remote OK",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "programming"
+      ],
+      "summary": "About the Team As a Staff Software Engineer at Netlify, you'll join a collaborative team that values continuous learning, mutual support, and shared growth. Together, we create tools that help…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/performativ/jobs/cloud-engineer",
@@ -1765,23 +1784,6 @@
       "level": null,
       "tags": [],
       "summary": "Emapta Philippines is seeking an AI Engineer to design scalable AI solutions using Microsoft Foundry, Azure AI, Microsoft Fabric, and Copilot Studio. You will connect enterprise data with practical…"
-    },
-    {
-      "id": "jsearch:xYdg6ia2uzpTjEB3AAAAAA==",
-      "title": "Remote AI Engineer",
-      "company": "OrciMed Life Sciences Philippines OPC",
-      "location": "Pasig, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-11-14T06:00:00+00:00",
-      "url": "https://ph.trabajo.org/job-1943-dfed1da444b1ce949e67b500ba367aeb",
-      "source": "Trabajo.org via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "OrciMed Life Sciences Philippines OPC is hiring an experienced AI Engineer to design, develop, and deploy production-grade AI applications using LLMs, RAG, and agentic workflows. You will collaborate…"
     }
   ],
   "seen": {
