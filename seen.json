@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 98,
-    "jsearch": 97,
-    "linkedin": 98
+    "indeed": 99,
+    "jsearch": 98,
+    "linkedin": 99
   },
   "last_fetch": {
-    "himalayas": "2026-11-20T07:07:27.739531+00:00",
+    "himalayas": "2026-11-20T10:07:27.128702+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-11-20T09:07:26.833466+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-20T09:07:26.833466+00:00",
-    "weworkremotely": "2026-11-20T09:07:26.833466+00:00"
+    "remoteok": "2026-11-20T10:07:27.128702+00:00",
+    "weworkremotely": "2026-11-20T10:07:27.128702+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-2893220370",
+      "title": "Backend Software Engineer - AI Finance Agent",
+      "company": "Bjak",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-11-20T05:04:40+00:00",
+      "url": "https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-2893220370?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
+      "tags": [],
+      "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money."
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-8764635135",
       "title": "Applied AI Engineer",
@@ -1759,29 +1776,13 @@
       "level": null,
       "tags": [],
       "summary": "Experis España busca un/a AI Engineer para diseñar y desplegar soluciones de IA generativa que conecten LLMs con datos corporativos. Participarás en diseño, desarrollo y despliegue, con enfoque en…"
-    },
-    {
-      "id": "jsearch:klGlZlotilRFWg2mAAAAAA==",
-      "title": "AI Engineer: Build Real-World ML Solutions",
-      "company": "Stratpoint Technologies Inc.",
-      "location": "Mandaluyong City, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-11-14T06:00:00+00:00",
-      "url": "https://ph.trabajo.org/job-1943-01191c919b1bcbc9b1660cdbdad21bf3",
-      "source": "Trabajo.org via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Stratpoint Technologies Inc. seeks an AI/ML Specialist to interpret real-world use cases and develop pipelines using ML/DL techniques. You will research, prototype, and present solutions, leveraging…"
     }
   ],
   "seen": {
     "himalayas:https://himalayas.app/companies/bjak/jobs/android-software-engineer-5095428072": "2026-11-14T19:01:31.450382+00:00",
     "himalayas:https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-8764635135": "2026-11-20T04:07:26.710400+00:00",
     "himalayas:https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-ai-finance-agent-9533607423": "2026-11-20T04:07:26.710400+00:00",
+    "himalayas:https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-2893220370": "2026-11-20T10:07:27.128702+00:00",
     "himalayas:https://himalayas.app/companies/bjak/jobs/full-stack-software-engineer-ai-finance-agent-8970390472": "2026-11-20T04:07:26.710400+00:00",
     "himalayas:https://himalayas.app/companies/boosta/jobs/middle-software-engineer-backend-platform-flintn": "2026-11-18T07:07:27.309392+00:00",
     "himalayas:https://himalayas.app/companies/clera/jobs/automation-engineer-dealership-integrations-software-engineer": "2026-11-20T04:07:26.710400+00:00",
@@ -1922,6 +1923,7 @@
     "bjak|android software engineer": "2026-11-14T19:01:31.450382+00:00",
     "bjak|applied ai engineer": "2026-11-20T04:07:26.710400+00:00",
     "bjak|applied ai engineer ai finance agent": "2026-11-20T04:07:26.710400+00:00",
+    "bjak|backend software engineer ai finance agent": "2026-11-20T10:07:27.128702+00:00",
     "bjak|full stack software engineer ai finance agent": "2026-11-20T04:07:26.710400+00:00",
     "boosta|middle software engineer backend platform flintn": "2026-11-18T07:07:27.309392+00:00",
     "brixio singapore|gcp cloud engineer": "2026-11-15T00:08:44.418530+00:00",
