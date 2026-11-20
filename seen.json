@@ -5,21 +5,44 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 105,
-    "jsearch": 104,
-    "linkedin": 105
+    "indeed": 106,
+    "jsearch": 105,
+    "linkedin": 106
   },
   "last_fetch": {
     "himalayas": "2026-11-20T16:07:27.307035+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-20T15:07:33.177071+00:00",
+    "jobicy": "2026-11-20T17:07:29.965956+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-20T16:07:27.307035+00:00",
-    "weworkremotely": "2026-11-20T16:07:27.307035+00:00"
+    "remoteok": "2026-11-20T17:07:29.965956+00:00",
+    "weworkremotely": "2026-11-20T17:07:29.965956+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/teamified-senior-software-engineer",
+      "title": "Senior Software Engineer",
+      "company": "Teamified",
+      "location": "Asia Only",
+      "pay": null,
+      "posted_at": "2026-11-20T17:01:26+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/teamified-senior-software-engineer",
+      "source": "We Work Remotely",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Contract",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "Debugging",
+        "Elasticsearch",
+        "JavaScript",
+        "PHP",
+        "Python"
+      ],
+      "summary": "Headquarters: Philippines URL: https://jobs.workable.com/company/sC3VVUzx14A9GZdFM7giB7/jobs-at-teamified About Teamified: Teamified is a talent partner helping companies build exceptional remote…"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-2893220370",
       "title": "Backend Software Engineer - AI Finance Agent",
@@ -1759,23 +1782,6 @@
       "level": null,
       "tags": [],
       "summary": "OrciMed Life Sciences Philippines OPC is hiring an experienced AI Engineer to design, develop, and deploy production-grade AI applications using LLMs, RAG, and agentic workflows. You will collaborate…"
-    },
-    {
-      "id": "jsearch:ErOpamD3o_n1zxpqAAAAAA==",
-      "title": "Remote AI Engineer – Generative AI",
-      "company": "Experis España",
-      "location": "Makati City, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-11-14T06:00:00+00:00",
-      "url": "https://ph.trabajo.org/job-1943-bb1d935fd589fd8610cc1ff74364b0bc",
-      "source": "Trabajo.org via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Experis España busca un/a AI Engineer para diseñar y desplegar soluciones de IA generativa que conecten LLMs con datos corporativos. Participarás en diseño, desarrollo y despliegue, con enfoque en…"
     }
   ],
   "seen": {
@@ -1907,7 +1913,8 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/legion-principal-software-engineer-devops": "2026-11-19T06:07:30.381513+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing": "2026-11-19T19:07:30.498939+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/netlify-staff-software-engineer-interfaces": "2026-11-19T06:07:30.381513+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/prospex-crm-senior-software-engineer-1": "2026-11-17T17:07:27.655066+00:00"
+    "weworkremotely:https://weworkremotely.com/remote-jobs/prospex-crm-senior-software-engineer-1": "2026-11-17T17:07:27.655066+00:00",
+    "weworkremotely:https://weworkremotely.com/remote-jobs/teamified-senior-software-engineer": "2026-11-20T17:07:29.965956+00:00"
   },
   "sent_posts": {
     "2go group|customer support associate": "2026-11-14T18:09:19.748814+00:00",
@@ -2009,6 +2016,7 @@
     "tasq staffing solutions|senior net cloud engineer": "2026-11-16T07:07:25.109042+00:00",
     "tasq staffing solutions|software engineer net angular bots": "2026-11-15T15:07:26.711053+00:00",
     "tasq|senior ai engineer": "2026-11-16T07:07:25.109042+00:00",
+    "teamified|senior software engineer": "2026-11-20T17:07:29.965956+00:00",
     "tesla motors philippines inc|customer support representative residential energy copy": "2026-11-14T18:09:19.748814+00:00",
     "the elite job|entry level virtual assistant â no experience needed": "2026-11-14T18:09:19.748814+00:00",
     "the virtual navigators|business analyst supply chain and inventory management virtual assistant": "2026-11-14T18:09:19.748814+00:00",
