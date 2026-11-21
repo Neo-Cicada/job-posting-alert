@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 134,
-    "jsearch": 133,
-    "linkedin": 134
+    "indeed": 135,
+    "jsearch": 134,
+    "linkedin": 135
   },
   "last_fetch": {
     "himalayas": "2026-11-21T19:07:27.141244+00:00",
@@ -15,28 +15,10 @@
     "jobicy": "2026-11-21T19:07:27.141244+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-21T19:07:27.141244+00:00",
-    "weworkremotely": "2026-11-21T19:07:27.141244+00:00"
+    "remoteok": "2026-11-21T19:44:53.865503+00:00",
+    "weworkremotely": "2026-11-21T19:44:53.865503+00:00"
   },
-  "pending": [
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer",
-      "title": "Principal Software Engineer",
-      "company": "ZoomInfo Technologies LLC",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-11-21T18:30:52+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and…"
-    }
-  ],
+  "pending": [],
   "recent": [
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-remote-eligible-in-bulgaria",
@@ -1929,6 +1911,7 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/teamified-senior-software-engineer": "2026-11-20T17:07:29.965956+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering": "2026-11-21T06:07:24.954006+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/upsun-software-engineer": "2026-11-20T19:07:25.432817+00:00",
+    "weworkremotely:https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer": "2026-11-21T19:44:53.865503+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-data": "2026-11-21T19:07:27.141244+00:00"
   },
   "sent_posts": {
@@ -2045,6 +2028,7 @@
     "yeah global|remote ai engineer build": "2026-11-15T00:08:44.418530+00:00",
     "yeah global|remote ai engineer build deploy advanced ml solutions": "2026-11-16T08:12:44.590695+00:00",
     "zenbusiness|sr software engineering manager": "2026-11-15T22:07:26.358933+00:00",
+    "zoominfo technologies llc|principal software engineer": "2026-11-21T19:44:53.865503+00:00",
     "zoominfo technologies llc|principal software engineer data": "2026-11-21T19:07:27.141244+00:00",
     "zylun philippines inc|sr software engineer ai": "2026-11-15T00:08:44.418530+00:00"
   }
