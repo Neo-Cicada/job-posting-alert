@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 155,
-    "jsearch": 154,
-    "linkedin": 155
+    "indeed": 156,
+    "jsearch": 155,
+    "linkedin": 156
   },
   "last_fetch": {
     "himalayas": "2026-11-22T13:07:38.237603+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-22T13:07:38.237603+00:00",
+    "jobicy": "2026-11-22T15:07:26.338927+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-22T14:07:27.074422+00:00",
-    "weworkremotely": "2026-11-22T14:07:27.074422+00:00"
+    "remoteok": "2026-11-22T15:07:26.338927+00:00",
+    "weworkremotely": "2026-11-22T15:07:26.338927+00:00"
   },
   "pending": [],
   "recent": [
@@ -1845,13 +1845,11 @@
     "jsearch:jVxIaI0KqEmUzAJYAAAAAA==": "2026-11-15T15:07:26.711053+00:00",
     "jsearch:lmDi7LGmTo_AlriRAAAAAA==": "2026-11-16T07:07:25.109042+00:00",
     "jsearch:qTBzubzc0t6yJSFEAAAAAA==": "2026-11-15T16:07:27.275680+00:00",
-    "jsearch:tufpr6EZaYLsfMgOAAAAAA==": "2026-11-15T14:07:28.525068+00:00",
     "jsearch:uAVP3wz-aCjNS4_MAAAAAA==": "2026-11-15T15:07:26.711053+00:00",
     "linkedin:4370242354": "2026-11-16T11:07:35.533585+00:00",
     "linkedin:4409942926": "2026-11-16T14:07:26.435333+00:00",
     "linkedin:4445525978": "2026-11-15T16:07:27.275680+00:00",
     "linkedin:4465126585": "2026-11-15T16:07:27.275680+00:00",
-    "linkedin:4465407278": "2026-11-15T14:07:28.525068+00:00",
     "linkedin:4466395031": "2026-11-16T05:07:25.951113+00:00",
     "linkedin:4490237462": "2026-11-15T18:07:32.022061+00:00",
     "linkedin:4490509800": "2026-11-16T11:07:35.533585+00:00",
@@ -1929,7 +1927,6 @@
     "gusto inc|software engineer financial data payments": "2026-11-21T06:07:24.954006+00:00",
     "idc|data analyst imaging printing document solution": "2026-11-16T11:07:35.533585+00:00",
     "international sos|business development data analyst": "2026-11-17T16:07:31.927281+00:00",
-    "jti|servicenow ai engineering manager": "2026-11-15T14:07:28.525068+00:00",
     "kadakareer|remote data analyst growth product insights": "2026-11-16T08:12:44.590695+00:00",
     "legalmatch com|ai engineer": "2026-11-18T13:07:26.976649+00:00",
     "legion|principal software engineer devops": "2026-11-19T06:07:30.381513+00:00",
@@ -1952,7 +1949,6 @@
     "real hires|full stack software engineer": "2026-11-16T11:07:35.533585+00:00",
     "red hat inc|software engineer performance and scale engineering spain italy portugal and czech republic": "2026-11-16T14:07:26.435333+00:00",
     "salmon group|finance data analyst": "2026-11-16T05:07:25.951113+00:00",
-    "sezzle|senior software engineer with accounting experience": "2026-11-15T14:07:28.525068+00:00",
     "sezzle|senior software engineer with accounting experience latam": "2026-11-16T10:07:26.348043+00:00",
     "sharesource australia bpo corporation|senior full stack software engineer net": "2026-11-18T07:07:27.309392+00:00",
     "smartsheet|software engineer i remote eligible": "2026-11-21T06:07:24.954006+00:00",
