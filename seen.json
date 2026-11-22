@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 142,
-    "jsearch": 141,
-    "linkedin": 142
+    "indeed": 143,
+    "jsearch": 142,
+    "linkedin": 143
   },
   "last_fetch": {
     "himalayas": "2026-11-22T01:07:26.509106+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-22T01:07:26.509106+00:00",
+    "jobicy": "2026-11-22T03:07:27.040549+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-22T02:07:36.420224+00:00",
-    "weworkremotely": "2026-11-22T02:07:36.420224+00:00"
+    "remoteok": "2026-11-22T03:07:27.040549+00:00",
+    "weworkremotely": "2026-11-22T03:07:27.040549+00:00"
   },
   "pending": [],
   "recent": [
@@ -1817,12 +1817,10 @@
     "jobicy:151013": "2026-11-21T07:07:28.978524+00:00",
     "jobicy:153449": "2026-11-18T07:07:27.309392+00:00",
     "jobicy:155601": "2026-11-17T07:07:28.651775+00:00",
-    "jsearch:-Y1uMOdzX6axX4l5AAAAAA==": "2026-11-15T02:07:42.591821+00:00",
     "jsearch:1t8i5L6lhf1LGpvoAAAAAA==": "2026-11-15T06:07:26.938910+00:00",
     "jsearch:3WylzRYzszATKbgqAAAAAA==": "2026-11-16T12:07:28.462749+00:00",
     "jsearch:4FginjYZF3yjuKSpAAAAAA==": "2026-11-16T05:07:25.951113+00:00",
     "jsearch:5p7qWbJlSnOY1a81AAAAAA==": "2026-11-16T06:07:29.415053+00:00",
-    "jsearch:6lnKwevqp9-kIdcaAAAAAA==": "2026-11-15T02:07:42.591821+00:00",
     "jsearch:6uuI3vIPzRqkA28FAAAAAA==": "2026-11-15T15:07:26.711053+00:00",
     "jsearch:7-lUxB4hdrtG6UbjAAAAAA==": "2026-11-15T20:07:34.029350+00:00",
     "jsearch:8r_RRTEaB6Mp9_tAAAAAAA==": "2026-11-16T07:07:25.109042+00:00",
@@ -1941,7 +1939,6 @@
     "gitlab|backend engineer python ai engineering agent foundations": "2026-11-21T19:07:27.141244+00:00",
     "gitlab|backend engineer ruby ai engineering ai catalog": "2026-11-21T19:07:27.141244+00:00",
     "gusto inc|software engineer financial data payments": "2026-11-21T06:07:24.954006+00:00",
-    "htu|remote junior software engineer": "2026-11-15T02:07:42.591821+00:00",
     "idc|data analyst imaging printing document solution": "2026-11-16T11:07:35.533585+00:00",
     "international sos|business development data analyst": "2026-11-17T16:07:31.927281+00:00",
     "jti|servicenow ai engineering manager": "2026-11-15T14:07:28.525068+00:00",
