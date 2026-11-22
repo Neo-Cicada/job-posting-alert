@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 149,
-    "jsearch": 148,
-    "linkedin": 149
+    "indeed": 150,
+    "jsearch": 149,
+    "linkedin": 150
   },
   "last_fetch": {
     "himalayas": "2026-11-22T07:07:25.306770+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-22T07:07:25.306770+00:00",
+    "jobicy": "2026-11-22T09:07:26.913065+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-22T08:07:27.453469+00:00",
-    "weworkremotely": "2026-11-22T08:07:27.453469+00:00"
+    "remoteok": "2026-11-22T09:07:26.913065+00:00",
+    "weworkremotely": "2026-11-22T09:07:26.913065+00:00"
   },
   "pending": [],
   "recent": [
@@ -1838,7 +1838,6 @@
     "jsearch:RHAPkWirlCG3HoytAAAAAA==": "2026-11-16T07:07:25.109042+00:00",
     "jsearch:Rc_cZQmki2z4a3QPAAAAAA==": "2026-11-16T08:12:44.590695+00:00",
     "jsearch:SWbQDWG2QsyWYJclAAAAAA==": "2026-11-15T10:07:25.721392+00:00",
-    "jsearch:UDeYta8SsLaxppd7AAAAAA==": "2026-11-15T08:07:33.404252+00:00",
     "jsearch:XW5nXqaACnCdRDqPAAAAAA==": "2026-11-15T22:07:26.358933+00:00",
     "jsearch:ZHSxY_QE6p7XhEWjAAAAAA==": "2026-11-15T23:07:27.895757+00:00",
     "jsearch:cxYxTV7_L3vDnZmfAAAAAA==": "2026-11-16T06:07:29.415053+00:00",
