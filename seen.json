@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 164,
-    "jsearch": 163,
-    "linkedin": 164
+    "indeed": 165,
+    "jsearch": 164,
+    "linkedin": 165
   },
   "last_fetch": {
     "himalayas": "2026-11-22T22:07:26.302966+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-22T21:07:26.886888+00:00",
+    "jobicy": "2026-11-22T23:07:29.025144+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-22T22:07:26.302966+00:00",
-    "weworkremotely": "2026-11-22T22:07:26.302966+00:00"
+    "remoteok": "2026-11-22T23:07:29.025144+00:00",
+    "weworkremotely": "2026-11-22T23:07:29.025144+00:00"
   },
   "pending": [],
   "recent": [
@@ -1834,8 +1834,6 @@
     "jsearch:Nryj6ax_5n3CtohEAAAAAA==": "2026-11-16T00:07:28.510452+00:00",
     "jsearch:RHAPkWirlCG3HoytAAAAAA==": "2026-11-16T07:07:25.109042+00:00",
     "jsearch:Rc_cZQmki2z4a3QPAAAAAA==": "2026-11-16T08:12:44.590695+00:00",
-    "jsearch:XW5nXqaACnCdRDqPAAAAAA==": "2026-11-15T22:07:26.358933+00:00",
-    "jsearch:ZHSxY_QE6p7XhEWjAAAAAA==": "2026-11-15T23:07:27.895757+00:00",
     "jsearch:cxYxTV7_L3vDnZmfAAAAAA==": "2026-11-16T06:07:29.415053+00:00",
     "jsearch:i8kr8vJlgyVe0RkJAAAAAA==": "2026-11-16T08:12:44.590695+00:00",
     "jsearch:iAprRjxzMaX5VItfAAAAAA==": "2026-11-16T05:07:25.951113+00:00",
@@ -1904,7 +1902,6 @@
     "clera|automation engineer dealership integrations software engineer": "2026-11-20T04:07:26.710400+00:00",
     "codev philippines|senior software engineer ai driven financial ledger remote": "2026-11-16T08:12:44.590695+00:00",
     "connexx strategies inc|senior full stack software engineer hl7 fhir digital health remote": "2026-11-16T14:07:26.435333+00:00",
-    "constructor|software engineer core": "2026-11-15T23:07:27.895757+00:00",
     "dbtek|alicloud cloud engineer remote first devops innovator": "2026-11-16T10:07:26.348043+00:00",
     "dbtek|remote net software engineer cloud": "2026-11-16T06:07:29.415053+00:00",
     "discord|staff software engineer enterprise platform": "2026-11-20T19:07:25.432817+00:00",
@@ -1967,7 +1964,6 @@
     "vision direct europe ltd essilor luxottica|remote data analyst drive insights": "2026-11-16T05:07:25.951113+00:00",
     "xperteez technology|sr full stack software engineer remote contract": "2026-11-16T04:07:29.628889+00:00",
     "yeah global|remote ai engineer build deploy advanced ml solutions": "2026-11-16T08:12:44.590695+00:00",
-    "zenbusiness|sr software engineering manager": "2026-11-15T22:07:26.358933+00:00",
     "zoominfo technologies llc|principal software engineer": "2026-11-21T19:44:53.865503+00:00",
     "zoominfo technologies llc|principal software engineer data": "2026-11-21T19:07:27.141244+00:00"
   }
