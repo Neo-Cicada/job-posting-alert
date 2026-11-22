@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 141,
-    "jsearch": 140,
-    "linkedin": 141
+    "indeed": 142,
+    "jsearch": 141,
+    "linkedin": 142
   },
   "last_fetch": {
     "himalayas": "2026-11-22T01:07:26.509106+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-11-22T01:07:26.509106+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-22T01:07:26.509106+00:00",
-    "weworkremotely": "2026-11-22T01:07:26.509106+00:00"
+    "remoteok": "2026-11-22T02:07:36.420224+00:00",
+    "weworkremotely": "2026-11-22T02:07:36.420224+00:00"
   },
   "pending": [],
   "recent": [
@@ -1847,7 +1847,6 @@
     "jsearch:XW5nXqaACnCdRDqPAAAAAA==": "2026-11-15T22:07:26.358933+00:00",
     "jsearch:Xtq1W1fMZK97RSPNAAAAAA==": "2026-11-15T04:07:29.321965+00:00",
     "jsearch:ZHSxY_QE6p7XhEWjAAAAAA==": "2026-11-15T23:07:27.895757+00:00",
-    "jsearch:_InPbcJ2CYIk3T0nAAAAAA==": "2026-11-15T01:07:27.053467+00:00",
     "jsearch:cxYxTV7_L3vDnZmfAAAAAA==": "2026-11-16T06:07:29.415053+00:00",
     "jsearch:gX7BrTyjzibyCPNbAAAAAA==": "2026-11-15T07:07:37.933469+00:00",
     "jsearch:hRUAq_WlkGYxRq-OAAAAAA==": "2026-11-15T18:07:32.022061+00:00",
@@ -1952,7 +1951,6 @@
     "lingaro group philippines|gen ai engineer": "2026-11-16T00:07:28.510452+00:00",
     "lithic|senior software engineer issuing": "2026-11-19T19:07:30.498939+00:00",
     "m365consult|senior microsoft ai engineer copilot foundry power automate": "2026-11-19T19:07:30.498939+00:00",
-    "manila recruitment limited|agentic ai engineer build production ready ai solutions": "2026-11-15T01:07:27.053467+00:00",
     "manila recruitment|agentic ai engineer": "2026-11-15T20:07:34.029350+00:00",
     "manulife|data analyst bi developer": "2026-11-16T11:07:35.533585+00:00",
     "manulife|full stack software engineer": "2026-11-16T11:07:35.533585+00:00",
