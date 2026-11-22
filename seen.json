@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 150,
-    "jsearch": 149,
-    "linkedin": 150
+    "indeed": 151,
+    "jsearch": 150,
+    "linkedin": 151
   },
   "last_fetch": {
-    "himalayas": "2026-11-22T07:07:25.306770+00:00",
+    "himalayas": "2026-11-22T10:07:26.548719+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-11-22T09:07:26.913065+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-22T09:07:26.913065+00:00",
-    "weworkremotely": "2026-11-22T09:07:26.913065+00:00"
+    "remoteok": "2026-11-22T10:07:26.548719+00:00",
+    "weworkremotely": "2026-11-22T10:07:26.548719+00:00"
   },
   "pending": [],
   "recent": [
@@ -1823,7 +1823,6 @@
     "jsearch:6uuI3vIPzRqkA28FAAAAAA==": "2026-11-15T15:07:26.711053+00:00",
     "jsearch:7-lUxB4hdrtG6UbjAAAAAA==": "2026-11-15T20:07:34.029350+00:00",
     "jsearch:8r_RRTEaB6Mp9_tAAAAAAA==": "2026-11-16T07:07:25.109042+00:00",
-    "jsearch:CIQ3B9LPBBIrwU-RAAAAAA==": "2026-11-15T09:07:27.305002+00:00",
     "jsearch:CYEi2uqP7GtzSlnlAAAAAA==": "2026-11-16T03:07:29.028236+00:00",
     "jsearch:E8TPD0uOH4ZgrS1DAAAAAA==": "2026-11-16T10:07:26.348043+00:00",
     "jsearch:E8m6ci56jWrlVQycAAAAAA==": "2026-11-16T01:07:28.381694+00:00",
@@ -1837,7 +1836,6 @@
     "jsearch:Nryj6ax_5n3CtohEAAAAAA==": "2026-11-16T00:07:28.510452+00:00",
     "jsearch:RHAPkWirlCG3HoytAAAAAA==": "2026-11-16T07:07:25.109042+00:00",
     "jsearch:Rc_cZQmki2z4a3QPAAAAAA==": "2026-11-16T08:12:44.590695+00:00",
-    "jsearch:SWbQDWG2QsyWYJclAAAAAA==": "2026-11-15T10:07:25.721392+00:00",
     "jsearch:XW5nXqaACnCdRDqPAAAAAA==": "2026-11-15T22:07:26.358933+00:00",
     "jsearch:ZHSxY_QE6p7XhEWjAAAAAA==": "2026-11-15T23:07:27.895757+00:00",
     "jsearch:cxYxTV7_L3vDnZmfAAAAAA==": "2026-11-16T06:07:29.415053+00:00",
@@ -1846,7 +1844,6 @@
     "jsearch:iAprRjxzMaX5VItfAAAAAA==": "2026-11-16T05:07:25.951113+00:00",
     "jsearch:jVxIaI0KqEmUzAJYAAAAAA==": "2026-11-15T15:07:26.711053+00:00",
     "jsearch:lmDi7LGmTo_AlriRAAAAAA==": "2026-11-16T07:07:25.109042+00:00",
-    "jsearch:pGRmOIMCXBzWz8_AAAAAAA==": "2026-11-15T09:07:27.305002+00:00",
     "jsearch:qTBzubzc0t6yJSFEAAAAAA==": "2026-11-15T16:07:27.275680+00:00",
     "jsearch:tufpr6EZaYLsfMgOAAAAAA==": "2026-11-15T14:07:28.525068+00:00",
     "jsearch:uAVP3wz-aCjNS4_MAAAAAA==": "2026-11-15T15:07:26.711053+00:00",
@@ -1921,7 +1918,6 @@
     "discord|staff software engineer safety platform": "2026-11-20T19:07:25.432817+00:00",
     "dremio|staff software engineer query planner reflections": "2026-11-19T06:07:30.381513+00:00",
     "dropbox|director data science engineering finance": "2026-11-22T06:07:35.088821+00:00",
-    "exin therapeutics|software engineer ai and lab systems": "2026-11-15T09:07:27.305002+00:00",
     "experis españa|remote generative ai engineer": "2026-11-16T06:07:29.415053+00:00",
     "firefly electric and lighting corporation|it software engineer 2 mobility backend development 1 3 years experience": "2026-11-16T03:07:29.028236+00:00",
     "frieslandcampina|data analyst": "2026-11-16T05:07:25.951113+00:00",
@@ -1947,7 +1943,6 @@
     "micro1|software engineer": "2026-11-18T04:07:33.631019+00:00",
     "morgan mckinley|senior software engineer net": "2026-11-15T18:07:32.022061+00:00",
     "netlify|staff software engineer interfaces": "2026-11-19T06:07:30.381513+00:00",
-    "onebyzero|genai engineer build production grade ai": "2026-11-15T10:07:25.721392+00:00",
     "pearster|senior agentic ai engineer aws remote global": "2026-11-18T13:07:26.976649+00:00",
     "performativ|cloud engineer": "2026-11-19T19:07:30.498939+00:00",
     "performativ|software engineer platform scale reliability": "2026-11-19T19:07:30.498939+00:00",
@@ -1964,7 +1959,6 @@
     "smartsheet|software engineer ii full stack remote eligible": "2026-11-21T06:07:24.954006+00:00",
     "smartsheet|software engineer remote eligible in bulgaria": "2026-11-21T19:07:27.141244+00:00",
     "stability ai|staff software engineer data": "2026-11-21T06:07:24.954006+00:00",
-    "suiteworks|software engineer php": "2026-11-15T09:07:27.305002+00:00",
     "sun savings bank inc|mid senior software engineer": "2026-11-16T07:13:24.384709+00:00",
     "supabase|software engineer auth": "2026-11-18T07:07:27.309392+00:00",
     "talkspace|data analyst": "2026-11-20T19:07:25.432817+00:00",
