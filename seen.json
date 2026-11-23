@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 170,
-    "jsearch": 169,
-    "linkedin": 170
+    "indeed": 171,
+    "jsearch": 170,
+    "linkedin": 171
   },
   "last_fetch": {
     "himalayas": "2026-11-23T04:07:31.242455+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-23T03:07:28.923701+00:00",
+    "jobicy": "2026-11-23T05:07:39.288771+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-23T04:07:31.242455+00:00",
-    "weworkremotely": "2026-11-23T04:07:31.242455+00:00"
+    "remoteok": "2026-11-23T05:07:39.288771+00:00",
+    "weworkremotely": "2026-11-23T05:07:39.288771+00:00"
   },
   "pending": [],
   "recent": [
@@ -1817,7 +1817,6 @@
     "jobicy:153449": "2026-11-18T07:07:27.309392+00:00",
     "jobicy:155601": "2026-11-17T07:07:28.651775+00:00",
     "jsearch:3WylzRYzszATKbgqAAAAAA==": "2026-11-16T12:07:28.462749+00:00",
-    "jsearch:4FginjYZF3yjuKSpAAAAAA==": "2026-11-16T05:07:25.951113+00:00",
     "jsearch:5p7qWbJlSnOY1a81AAAAAA==": "2026-11-16T06:07:29.415053+00:00",
     "jsearch:8r_RRTEaB6Mp9_tAAAAAAA==": "2026-11-16T07:07:25.109042+00:00",
     "jsearch:E8TPD0uOH4ZgrS1DAAAAAA==": "2026-11-16T10:07:26.348043+00:00",
@@ -1832,11 +1831,9 @@
     "jsearch:Rc_cZQmki2z4a3QPAAAAAA==": "2026-11-16T08:12:44.590695+00:00",
     "jsearch:cxYxTV7_L3vDnZmfAAAAAA==": "2026-11-16T06:07:29.415053+00:00",
     "jsearch:i8kr8vJlgyVe0RkJAAAAAA==": "2026-11-16T08:12:44.590695+00:00",
-    "jsearch:iAprRjxzMaX5VItfAAAAAA==": "2026-11-16T05:07:25.951113+00:00",
     "jsearch:lmDi7LGmTo_AlriRAAAAAA==": "2026-11-16T07:07:25.109042+00:00",
     "linkedin:4370242354": "2026-11-16T11:07:35.533585+00:00",
     "linkedin:4409942926": "2026-11-16T14:07:26.435333+00:00",
-    "linkedin:4466395031": "2026-11-16T05:07:25.951113+00:00",
     "linkedin:4490509800": "2026-11-16T11:07:35.533585+00:00",
     "linkedin:4491297749": "2026-11-16T11:07:35.533585+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query": "2026-11-19T06:07:30.381513+00:00",
@@ -1904,7 +1901,6 @@
     "dremio|staff software engineer query planner reflections": "2026-11-19T06:07:30.381513+00:00",
     "dropbox|director data science engineering finance": "2026-11-22T06:07:35.088821+00:00",
     "experis españa|remote generative ai engineer": "2026-11-16T06:07:29.415053+00:00",
-    "frieslandcampina|data analyst": "2026-11-16T05:07:25.951113+00:00",
     "full scale|data analyst": "2026-11-18T04:07:33.631019+00:00",
     "g p|software engineer ii": "2026-11-18T18:07:29.715573+00:00",
     "g2i inc|senior software engineer ai training": "2026-11-23T04:07:31.242455+00:00",
@@ -1933,7 +1929,6 @@
     "prospex crm|senior software engineer": "2026-11-17T17:07:27.655066+00:00",
     "real hires|full stack software engineer": "2026-11-16T11:07:35.533585+00:00",
     "red hat inc|software engineer performance and scale engineering spain italy portugal and czech republic": "2026-11-16T14:07:26.435333+00:00",
-    "salmon group|finance data analyst": "2026-11-16T05:07:25.951113+00:00",
     "samsara|ai engineer customer success": "2026-11-22T19:07:27.551494+00:00",
     "sezzle|senior software engineer with accounting experience latam": "2026-11-16T10:07:26.348043+00:00",
     "sharesource australia bpo corporation|senior full stack software engineer net": "2026-11-18T07:07:27.309392+00:00",
@@ -1954,7 +1949,6 @@
     "upsun|software engineer": "2026-11-20T19:07:25.432817+00:00",
     "us fair group inc|senior agentic ai software engineer": "2026-11-16T06:07:29.415053+00:00",
     "ust|embedded software engineer": "2026-11-16T07:07:25.109042+00:00",
-    "vision direct europe ltd essilor luxottica|remote data analyst drive insights": "2026-11-16T05:07:25.951113+00:00",
     "yeah global|remote ai engineer build deploy advanced ml solutions": "2026-11-16T08:12:44.590695+00:00",
     "zoominfo technologies llc|principal software engineer": "2026-11-21T19:44:53.865503+00:00",
     "zoominfo technologies llc|principal software engineer data": "2026-11-21T19:07:27.141244+00:00"
