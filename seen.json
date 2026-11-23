@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 176,
-    "jsearch": 175,
-    "linkedin": 176
+    "indeed": 177,
+    "jsearch": 176,
+    "linkedin": 177
   },
   "last_fetch": {
-    "himalayas": "2026-11-23T07:07:27.771111+00:00",
+    "himalayas": "2026-11-23T10:07:30.889121+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-11-23T09:07:27.369624+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-23T09:07:27.369624+00:00",
-    "weworkremotely": "2026-11-23T09:07:27.369624+00:00"
+    "remoteok": "2026-11-23T10:07:30.889121+00:00",
+    "weworkremotely": "2026-11-23T10:07:30.889121+00:00"
   },
   "pending": [],
   "recent": [
@@ -1814,8 +1814,6 @@
     "jobicy:153449": "2026-11-18T07:07:27.309392+00:00",
     "jobicy:155601": "2026-11-17T07:07:28.651775+00:00",
     "jsearch:3WylzRYzszATKbgqAAAAAA==": "2026-11-16T12:07:28.462749+00:00",
-    "jsearch:E8TPD0uOH4ZgrS1DAAAAAA==": "2026-11-16T10:07:26.348043+00:00",
-    "jsearch:GJ1I8CPiySxfgyc_AAAAAA==": "2026-11-16T10:07:26.348043+00:00",
     "jsearch:IBgVkut9aGxSxf4MAAAAAA==": "2026-11-16T11:07:35.533585+00:00",
     "jsearch:LqGgvAGgdy-pKvvOAAAAAA==": "2026-11-16T14:07:26.435333+00:00",
     "linkedin:4370242354": "2026-11-16T11:07:35.533585+00:00",
@@ -1877,7 +1875,6 @@
     "circleci|staff software engineer on prem": "2026-11-22T06:07:35.088821+00:00",
     "clera|automation engineer dealership integrations software engineer": "2026-11-20T04:07:26.710400+00:00",
     "connexx strategies inc|senior full stack software engineer hl7 fhir digital health remote": "2026-11-16T14:07:26.435333+00:00",
-    "dbtek|alicloud cloud engineer remote first devops innovator": "2026-11-16T10:07:26.348043+00:00",
     "descript|software engineer product": "2026-11-23T06:07:35.524104+00:00",
     "discord|staff software engineer enterprise platform": "2026-11-20T19:07:25.432817+00:00",
     "discord|staff software engineer safety platform": "2026-11-20T19:07:25.432817+00:00",
@@ -1913,7 +1910,6 @@
     "real hires|full stack software engineer": "2026-11-16T11:07:35.533585+00:00",
     "red hat inc|software engineer performance and scale engineering spain italy portugal and czech republic": "2026-11-16T14:07:26.435333+00:00",
     "samsara|ai engineer customer success": "2026-11-22T19:07:27.551494+00:00",
-    "sezzle|senior software engineer with accounting experience latam": "2026-11-16T10:07:26.348043+00:00",
     "sharesource australia bpo corporation|senior full stack software engineer net": "2026-11-18T07:07:27.309392+00:00",
     "smartsheet|software engineer i remote eligible": "2026-11-21T06:07:24.954006+00:00",
     "smartsheet|software engineer ii full stack remote eligible": "2026-11-21T06:07:24.954006+00:00",
