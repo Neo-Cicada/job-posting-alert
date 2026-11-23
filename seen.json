@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 173,
-    "jsearch": 172,
-    "linkedin": 173
+    "indeed": 174,
+    "jsearch": 173,
+    "linkedin": 174
   },
   "last_fetch": {
     "himalayas": "2026-11-23T07:07:27.771111+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-11-23T07:07:27.771111+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-23T07:07:27.771111+00:00",
-    "weworkremotely": "2026-11-23T07:07:27.771111+00:00"
+    "remoteok": "2026-11-23T08:07:27.291045+00:00",
+    "weworkremotely": "2026-11-23T08:07:27.291045+00:00"
   },
   "pending": [],
   "recent": [
@@ -1809,15 +1809,12 @@
     "himalayas:https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer": "2026-11-23T01:07:30.197823+00:00",
     "indeed:0a33728b04b5b4f4": "2026-11-16T11:07:35.533585+00:00",
     "indeed:39da1298a599bf0b": "2026-11-16T14:07:26.435333+00:00",
-    "indeed:5786fd0ae0994e4b": "2026-11-16T07:13:24.384709+00:00",
     "jobicy:150994": "2026-11-21T07:07:28.978524+00:00",
     "jobicy:151013": "2026-11-21T07:07:28.978524+00:00",
     "jobicy:153449": "2026-11-18T07:07:27.309392+00:00",
     "jobicy:155601": "2026-11-17T07:07:28.651775+00:00",
     "jsearch:3WylzRYzszATKbgqAAAAAA==": "2026-11-16T12:07:28.462749+00:00",
     "jsearch:E8TPD0uOH4ZgrS1DAAAAAA==": "2026-11-16T10:07:26.348043+00:00",
-    "jsearch:EfZKC78OsLVeerEqAAAAAA==": "2026-11-16T07:13:24.384709+00:00",
-    "jsearch:FBLy_fPUgZmuiOErAAAAAA==": "2026-11-16T07:13:24.384709+00:00",
     "jsearch:GJ1I8CPiySxfgyc_AAAAAA==": "2026-11-16T10:07:26.348043+00:00",
     "jsearch:IBgVkut9aGxSxf4MAAAAAA==": "2026-11-16T11:07:35.533585+00:00",
     "jsearch:JmU10Qj80uvEHaCiAAAAAA==": "2026-11-16T08:12:44.590695+00:00",
@@ -1869,7 +1866,6 @@
     "accpro international|data analyst account based marketing abm": "2026-11-16T11:07:35.533585+00:00",
     "advanced energy|agentic ai engineer": "2026-11-16T14:07:26.435333+00:00",
     "aevi|cloud engineer devops": "2026-11-21T22:07:29.249369+00:00",
-    "asian technology solutions|ai engineer developer ai automation systems intelligence": "2026-11-16T07:13:24.384709+00:00",
     "askable|software engineer ai coding tasks contract": "2026-11-21T07:07:28.978524+00:00",
     "bjak|applied ai engineer": "2026-11-20T04:07:26.710400+00:00",
     "bjak|applied ai engineer ai finance agent": "2026-11-20T04:07:26.710400+00:00",
@@ -1930,7 +1926,6 @@
     "smartsheet|sr software engineer i remote eligible": "2026-11-22T19:07:27.551494+00:00",
     "stability ai|staff software engineer data": "2026-11-21T06:07:24.954006+00:00",
     "stripe|amer data analyst sales strategy and operations": "2026-11-22T19:07:27.551494+00:00",
-    "sun savings bank inc|mid senior software engineer": "2026-11-16T07:13:24.384709+00:00",
     "supabase|software engineer auth": "2026-11-18T07:07:27.309392+00:00",
     "syd life ai|junior software engineer": "2026-11-23T01:07:30.197823+00:00",
     "talkspace|data analyst": "2026-11-20T19:07:25.432817+00:00",
