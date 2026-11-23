@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 166,
-    "jsearch": 165,
-    "linkedin": 166
+    "indeed": 167,
+    "jsearch": 166,
+    "linkedin": 167
   },
   "last_fetch": {
-    "himalayas": "2026-11-22T22:07:26.302966+00:00",
+    "himalayas": "2026-11-23T01:07:30.197823+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-22T23:07:29.025144+00:00",
+    "jobicy": "2026-11-23T01:07:30.197823+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-23T00:07:30.626297+00:00",
-    "weworkremotely": "2026-11-23T00:07:30.626297+00:00"
+    "remoteok": "2026-11-23T01:07:30.197823+00:00",
+    "weworkremotely": "2026-11-23T01:07:30.197823+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer",
+      "title": "Junior Software Engineer",
+      "company": "Syd Life AI",
+      "location": "Worldwide",
+      "pay": "USD 25,000–40,000/yr",
+      "posted_at": "2026-11-23T00:20:27+00:00",
+      "url": "https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Contract",
+      "work_setup": "Remote",
+      "level": "Mid-level",
+      "tags": [],
+      "summary": "About Syd Life AI We build life quality infrastructure that compounds validated research and action into better living ."
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-processing",
       "title": "Staff Software Engineer, Safety Processing",
@@ -1767,23 +1784,6 @@
       "level": null,
       "tags": [],
       "summary": "MicroSourcing, a leading offshore provider of managed services in the Philippines, invites you to join as a Data Analyst working remotely. You will analyze data to reveal trends, support decision…"
-    },
-    {
-      "id": "jsearch:cxYxTV7_L3vDnZmfAAAAAA==",
-      "title": "Remote Generative AI Engineer",
-      "company": "Experis España",
-      "location": "Pasig, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-11-15T00:00:00+00:00",
-      "url": "https://ph.trabajo.org/job-1943-02171484bca7db6afe293647498ecc16",
-      "source": "Trabajo.org via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Experis España busca un/a AI Developer / Agentic AI Engineer para un equipo de Innovación, orientado a diseñar y evolucionar agentes y sistemas multiagente con Python, LangChain y LangGraph.…"
     }
   ],
   "seen": {
@@ -1805,6 +1805,7 @@
     "himalayas:https://himalayas.app/companies/performativ/jobs/cloud-engineer": "2026-11-19T19:07:30.498939+00:00",
     "himalayas:https://himalayas.app/companies/performativ/jobs/software-engineer-platform-scale-reliability": "2026-11-19T19:07:30.498939+00:00",
     "himalayas:https://himalayas.app/companies/sharesource-australia-bpo-corporation/jobs/senior-full-stack-software-engineer-net-5577649453": "2026-11-18T07:07:27.309392+00:00",
+    "himalayas:https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer": "2026-11-23T01:07:30.197823+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract": "2026-11-16T04:07:29.628889+00:00",
     "indeed:0a33728b04b5b4f4": "2026-11-16T11:07:35.533585+00:00",
     "indeed:18dfbe35950278c9": "2026-11-16T03:07:29.028236+00:00",
@@ -1823,7 +1824,6 @@
     "jsearch:8r_RRTEaB6Mp9_tAAAAAAA==": "2026-11-16T07:07:25.109042+00:00",
     "jsearch:CYEi2uqP7GtzSlnlAAAAAA==": "2026-11-16T03:07:29.028236+00:00",
     "jsearch:E8TPD0uOH4ZgrS1DAAAAAA==": "2026-11-16T10:07:26.348043+00:00",
-    "jsearch:E8m6ci56jWrlVQycAAAAAA==": "2026-11-16T01:07:28.381694+00:00",
     "jsearch:EfZKC78OsLVeerEqAAAAAA==": "2026-11-16T07:13:24.384709+00:00",
     "jsearch:FBLy_fPUgZmuiOErAAAAAA==": "2026-11-16T07:13:24.384709+00:00",
     "jsearch:GJ1I8CPiySxfgyc_AAAAAA==": "2026-11-16T10:07:26.348043+00:00",
@@ -1878,7 +1878,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-data": "2026-11-21T19:07:27.141244+00:00"
   },
   "sent_posts": {
-    "aboitiz power corporation|ai data science architect analytics ai ops entry": "2026-11-16T01:07:28.381694+00:00",
     "accpro international|data analyst account based marketing abm": "2026-11-16T11:07:35.533585+00:00",
     "advanced energy|agentic ai engineer": "2026-11-16T14:07:26.435333+00:00",
     "aevi|cloud engineer devops": "2026-11-21T22:07:29.249369+00:00",
@@ -1951,6 +1950,7 @@
     "stripe|amer data analyst sales strategy and operations": "2026-11-22T19:07:27.551494+00:00",
     "sun savings bank inc|mid senior software engineer": "2026-11-16T07:13:24.384709+00:00",
     "supabase|software engineer auth": "2026-11-18T07:07:27.309392+00:00",
+    "syd life ai|junior software engineer": "2026-11-23T01:07:30.197823+00:00",
     "talkspace|data analyst": "2026-11-20T19:07:25.432817+00:00",
     "tasq staffing solutions|senior net cloud engineer": "2026-11-16T07:07:25.109042+00:00",
     "tasq|senior ai engineer": "2026-11-16T07:07:25.109042+00:00",
