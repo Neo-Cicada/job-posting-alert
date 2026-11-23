@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 175,
-    "jsearch": 174,
-    "linkedin": 175
+    "indeed": 176,
+    "jsearch": 175,
+    "linkedin": 176
   },
   "last_fetch": {
     "himalayas": "2026-11-23T07:07:27.771111+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-23T07:07:27.771111+00:00",
+    "jobicy": "2026-11-23T09:07:27.369624+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-23T08:08:27.957663+00:00",
-    "weworkremotely": "2026-11-23T08:08:27.957663+00:00"
+    "remoteok": "2026-11-23T09:07:27.369624+00:00",
+    "weworkremotely": "2026-11-23T09:07:27.369624+00:00"
   },
   "pending": [],
   "recent": [
@@ -1817,10 +1817,7 @@
     "jsearch:E8TPD0uOH4ZgrS1DAAAAAA==": "2026-11-16T10:07:26.348043+00:00",
     "jsearch:GJ1I8CPiySxfgyc_AAAAAA==": "2026-11-16T10:07:26.348043+00:00",
     "jsearch:IBgVkut9aGxSxf4MAAAAAA==": "2026-11-16T11:07:35.533585+00:00",
-    "jsearch:JmU10Qj80uvEHaCiAAAAAA==": "2026-11-16T08:12:44.590695+00:00",
     "jsearch:LqGgvAGgdy-pKvvOAAAAAA==": "2026-11-16T14:07:26.435333+00:00",
-    "jsearch:Rc_cZQmki2z4a3QPAAAAAA==": "2026-11-16T08:12:44.590695+00:00",
-    "jsearch:i8kr8vJlgyVe0RkJAAAAAA==": "2026-11-16T08:12:44.590695+00:00",
     "linkedin:4370242354": "2026-11-16T11:07:35.533585+00:00",
     "linkedin:4409942926": "2026-11-16T14:07:26.435333+00:00",
     "linkedin:4490509800": "2026-11-16T11:07:35.533585+00:00",
@@ -1879,7 +1876,6 @@
     "circleci|staff software engineer delivery engineering": "2026-11-19T19:07:30.498939+00:00",
     "circleci|staff software engineer on prem": "2026-11-22T06:07:35.088821+00:00",
     "clera|automation engineer dealership integrations software engineer": "2026-11-20T04:07:26.710400+00:00",
-    "codev philippines|senior software engineer ai driven financial ledger remote": "2026-11-16T08:12:44.590695+00:00",
     "connexx strategies inc|senior full stack software engineer hl7 fhir digital health remote": "2026-11-16T14:07:26.435333+00:00",
     "dbtek|alicloud cloud engineer remote first devops innovator": "2026-11-16T10:07:26.348043+00:00",
     "descript|software engineer product": "2026-11-23T06:07:35.524104+00:00",
@@ -1899,7 +1895,6 @@
     "gusto inc|software engineer financial data payments": "2026-11-21T06:07:24.954006+00:00",
     "idc|data analyst imaging printing document solution": "2026-11-16T11:07:35.533585+00:00",
     "international sos|business development data analyst": "2026-11-17T16:07:31.927281+00:00",
-    "kadakareer|remote data analyst growth product insights": "2026-11-16T08:12:44.590695+00:00",
     "legalmatch com|ai engineer": "2026-11-18T13:07:26.976649+00:00",
     "legion|principal software engineer devops": "2026-11-19T06:07:30.381513+00:00",
     "lithic|senior software engineer issuing": "2026-11-19T19:07:30.498939+00:00",
@@ -1933,7 +1928,6 @@
     "tebra|staff software engineer ai engineering": "2026-11-21T06:07:24.954006+00:00",
     "upstart|frontend software engineer personal loans": "2026-11-23T06:07:35.524104+00:00",
     "upsun|software engineer": "2026-11-20T19:07:25.432817+00:00",
-    "yeah global|remote ai engineer build deploy advanced ml solutions": "2026-11-16T08:12:44.590695+00:00",
     "zoominfo technologies llc|principal software engineer": "2026-11-21T19:44:53.865503+00:00",
     "zoominfo technologies llc|principal software engineer data": "2026-11-21T19:07:27.141244+00:00"
   }
