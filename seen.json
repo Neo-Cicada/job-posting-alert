@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 178,
-    "jsearch": 177,
-    "linkedin": 178
+    "indeed": 179,
+    "jsearch": 178,
+    "linkedin": 179
   },
   "last_fetch": {
     "himalayas": "2026-11-23T10:07:30.889121+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-11-23T11:07:28.421833+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-23T11:07:28.421833+00:00",
-    "weworkremotely": "2026-11-23T11:07:28.421833+00:00"
+    "remoteok": "2026-11-23T12:07:28.683278+00:00",
+    "weworkremotely": "2026-11-23T12:07:28.683278+00:00"
   },
   "pending": [],
   "recent": [
@@ -1807,19 +1807,13 @@
     "himalayas:https://himalayas.app/companies/performativ/jobs/software-engineer-platform-scale-reliability": "2026-11-19T19:07:30.498939+00:00",
     "himalayas:https://himalayas.app/companies/sharesource-australia-bpo-corporation/jobs/senior-full-stack-software-engineer-net-5577649453": "2026-11-18T07:07:27.309392+00:00",
     "himalayas:https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer": "2026-11-23T01:07:30.197823+00:00",
-    "indeed:0a33728b04b5b4f4": "2026-11-16T11:07:35.533585+00:00",
     "indeed:39da1298a599bf0b": "2026-11-16T14:07:26.435333+00:00",
     "jobicy:150994": "2026-11-21T07:07:28.978524+00:00",
     "jobicy:151013": "2026-11-21T07:07:28.978524+00:00",
     "jobicy:153449": "2026-11-18T07:07:27.309392+00:00",
     "jobicy:155601": "2026-11-17T07:07:28.651775+00:00",
-    "jsearch:3WylzRYzszATKbgqAAAAAA==": "2026-11-16T12:07:28.462749+00:00",
-    "jsearch:IBgVkut9aGxSxf4MAAAAAA==": "2026-11-16T11:07:35.533585+00:00",
     "jsearch:LqGgvAGgdy-pKvvOAAAAAA==": "2026-11-16T14:07:26.435333+00:00",
-    "linkedin:4370242354": "2026-11-16T11:07:35.533585+00:00",
     "linkedin:4409942926": "2026-11-16T14:07:26.435333+00:00",
-    "linkedin:4490509800": "2026-11-16T11:07:35.533585+00:00",
-    "linkedin:4491297749": "2026-11-16T11:07:35.533585+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query": "2026-11-19T06:07:30.381513+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer": "2026-11-19T19:07:30.498939+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering": "2026-11-19T19:07:30.498939+00:00",
@@ -1858,7 +1852,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-data": "2026-11-21T19:07:27.141244+00:00"
   },
   "sent_posts": {
-    "accpro international|data analyst account based marketing abm": "2026-11-16T11:07:35.533585+00:00",
     "advanced energy|agentic ai engineer": "2026-11-16T14:07:26.435333+00:00",
     "aevi|cloud engineer devops": "2026-11-21T22:07:29.249369+00:00",
     "askable|software engineer ai coding tasks contract": "2026-11-21T07:07:28.978524+00:00",
@@ -1890,14 +1883,11 @@
     "gitlab|backend engineer python ai engineering agent foundations": "2026-11-21T19:07:27.141244+00:00",
     "gitlab|backend engineer ruby ai engineering ai catalog": "2026-11-21T19:07:27.141244+00:00",
     "gusto inc|software engineer financial data payments": "2026-11-21T06:07:24.954006+00:00",
-    "idc|data analyst imaging printing document solution": "2026-11-16T11:07:35.533585+00:00",
     "international sos|business development data analyst": "2026-11-17T16:07:31.927281+00:00",
     "legalmatch com|ai engineer": "2026-11-18T13:07:26.976649+00:00",
     "legion|principal software engineer devops": "2026-11-19T06:07:30.381513+00:00",
     "lithic|senior software engineer issuing": "2026-11-19T19:07:30.498939+00:00",
     "m365consult|senior microsoft ai engineer copilot foundry power automate": "2026-11-19T19:07:30.498939+00:00",
-    "manulife|data analyst bi developer": "2026-11-16T11:07:35.533585+00:00",
-    "manulife|full stack software engineer": "2026-11-16T11:07:35.533585+00:00",
     "micro1|gpu programming software engineer": "2026-11-20T19:07:25.432817+00:00",
     "micro1|software engineer": "2026-11-18T04:07:33.631019+00:00",
     "netlify|staff software engineer interfaces": "2026-11-19T06:07:30.381513+00:00",
@@ -1907,7 +1897,6 @@
     "phantom|staff software engineer sre": "2026-11-17T07:07:28.651775+00:00",
     "postscript|senior software engineer full stack 80 backend": "2026-11-20T19:07:25.432817+00:00",
     "prospex crm|senior software engineer": "2026-11-17T17:07:27.655066+00:00",
-    "real hires|full stack software engineer": "2026-11-16T11:07:35.533585+00:00",
     "red hat inc|software engineer performance and scale engineering spain italy portugal and czech republic": "2026-11-16T14:07:26.435333+00:00",
     "samsara|ai engineer customer success": "2026-11-22T19:07:27.551494+00:00",
     "sharesource australia bpo corporation|senior full stack software engineer net": "2026-11-18T07:07:27.309392+00:00",
