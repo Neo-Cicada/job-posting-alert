@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 165,
-    "jsearch": 164,
-    "linkedin": 165
+    "indeed": 166,
+    "jsearch": 165,
+    "linkedin": 166
   },
   "last_fetch": {
     "himalayas": "2026-11-22T22:07:26.302966+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-11-22T23:07:29.025144+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-22T23:07:29.025144+00:00",
-    "weworkremotely": "2026-11-22T23:07:29.025144+00:00"
+    "remoteok": "2026-11-23T00:07:30.626297+00:00",
+    "weworkremotely": "2026-11-23T00:07:30.626297+00:00"
   },
   "pending": [],
   "recent": [
@@ -1831,7 +1831,6 @@
     "jsearch:IBgVkut9aGxSxf4MAAAAAA==": "2026-11-16T11:07:35.533585+00:00",
     "jsearch:JmU10Qj80uvEHaCiAAAAAA==": "2026-11-16T08:12:44.590695+00:00",
     "jsearch:LqGgvAGgdy-pKvvOAAAAAA==": "2026-11-16T14:07:26.435333+00:00",
-    "jsearch:Nryj6ax_5n3CtohEAAAAAA==": "2026-11-16T00:07:28.510452+00:00",
     "jsearch:RHAPkWirlCG3HoytAAAAAA==": "2026-11-16T07:07:25.109042+00:00",
     "jsearch:Rc_cZQmki2z4a3QPAAAAAA==": "2026-11-16T08:12:44.590695+00:00",
     "jsearch:cxYxTV7_L3vDnZmfAAAAAA==": "2026-11-16T06:07:29.415053+00:00",
@@ -1925,7 +1924,6 @@
     "kadakareer|remote data analyst growth product insights": "2026-11-16T08:12:44.590695+00:00",
     "legalmatch com|ai engineer": "2026-11-18T13:07:26.976649+00:00",
     "legion|principal software engineer devops": "2026-11-19T06:07:30.381513+00:00",
-    "lingaro group philippines|gen ai engineer": "2026-11-16T00:07:28.510452+00:00",
     "lithic|senior software engineer issuing": "2026-11-19T19:07:30.498939+00:00",
     "m365consult|senior microsoft ai engineer copilot foundry power automate": "2026-11-19T19:07:30.498939+00:00",
     "manulife|data analyst bi developer": "2026-11-16T11:07:35.533585+00:00",
