@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 199,
-    "jsearch": 198,
-    "linkedin": 199
+    "indeed": 200,
+    "jsearch": 199,
+    "linkedin": 200
   },
   "last_fetch": {
     "himalayas": "2026-11-24T07:07:28.444319+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-11-24T07:07:28.444319+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-24T07:07:28.444319+00:00",
-    "weworkremotely": "2026-11-24T07:07:28.444319+00:00"
+    "remoteok": "2026-11-24T08:07:29.064405+00:00",
+    "weworkremotely": "2026-11-24T08:07:29.064405+00:00"
   },
   "pending": [],
   "recent": [
@@ -1811,7 +1811,6 @@
     "jobicy:150994": "2026-11-21T07:07:28.978524+00:00",
     "jobicy:151013": "2026-11-21T07:07:28.978524+00:00",
     "jobicy:153449": "2026-11-18T07:07:27.309392+00:00",
-    "jobicy:155601": "2026-11-17T07:07:28.651775+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering": "2026-11-24T06:07:27.815639+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-guest-host": "2026-11-24T06:07:27.815639+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query": "2026-11-19T06:07:30.381513+00:00",
@@ -1900,7 +1899,6 @@
     "pearster|senior agentic ai engineer aws remote global": "2026-11-18T13:07:26.976649+00:00",
     "performativ|cloud engineer": "2026-11-19T19:07:30.498939+00:00",
     "performativ|software engineer platform scale reliability": "2026-11-19T19:07:30.498939+00:00",
-    "phantom|staff software engineer sre": "2026-11-17T07:07:28.651775+00:00",
     "pinterest|manager ii engineering analytics engineering core data science": "2026-11-23T19:07:29.127886+00:00",
     "postscript|senior software engineer full stack 80 backend": "2026-11-20T19:07:25.432817+00:00",
     "prospex crm|senior software engineer": "2026-11-17T17:07:27.655066+00:00",
