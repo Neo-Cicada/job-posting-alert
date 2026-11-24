@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 197,
-    "jsearch": 196,
-    "linkedin": 197
+    "indeed": 198,
+    "jsearch": 197,
+    "linkedin": 198
   },
   "last_fetch": {
     "himalayas": "2026-11-24T04:07:28.835936+00:00",
@@ -15,11 +15,45 @@
     "jobicy": "2026-11-24T05:07:28.211709+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-24T05:07:28.211709+00:00",
-    "weworkremotely": "2026-11-24T05:07:28.211709+00:00"
+    "remoteok": "2026-11-24T06:07:27.815639+00:00",
+    "weworkremotely": "2026-11-24T06:07:27.815639+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-guest-host",
+      "title": "Senior Software Engineer Guest & Host",
+      "company": "Airbnb",
+      "location": "Anywhere in the World, United States of America",
+      "pay": null,
+      "posted_at": "2026-11-24T06:02:14+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-guest-host",
+      "source": "We Work Remotely",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every…"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering",
+      "title": "Senior Mobile Software Engineer, Quality Engineering",
+      "company": "Airbnb",
+      "location": "Anywhere in the World",
+      "pay": null,
+      "posted_at": "2026-11-24T06:02:03+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering",
+      "source": "We Work Remotely",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every…"
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-full-stack-product-software-engineer",
       "title": "Full Stack Product Software Engineer",
@@ -1750,40 +1784,6 @@
       "level": null,
       "tags": [],
       "summary": "Job Description: Co Dev Philippines is seeking a senior engineer for a fully remote financial systems project operating on PH night shift (9 PM–6 AM). You will build ledger, reconciliation, and…"
-    },
-    {
-      "id": "jsearch:4FginjYZF3yjuKSpAAAAAA==",
-      "title": "Finance Data Analyst",
-      "company": "Salmon Group",
-      "location": "Quezon City, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-11-15T10:00:00+00:00",
-      "url": "https://ph.trabajo.org/job-1943-0300c84a4030311832efca605db810aa",
-      "source": "Trabajo.org via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Work on financial products that change the market Finance Data Analyst Employment Type Full time Location Type Remote Department Finance Salmon is a technology-driven financial company building a…"
-    },
-    {
-      "id": "jsearch:RHAPkWirlCG3HoytAAAAAA==",
-      "title": "Senior AI Engineer",
-      "company": "TASQ",
-      "location": "Pateros, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-11-15T10:00:00+00:00",
-      "url": "https://ph.trabajo.org/job-1943-85d306f95fc5676abd8fda60985bc0b2",
-      "source": "Trabajo.org via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "TASQ is seeking an AI Engineer Senior Associate in the Philippines to transform raw data into actionable insights through advanced analytics and ML techniques. You will work on exploratory analysis…"
     }
   ],
   "seen": {
@@ -1812,6 +1812,8 @@
     "jobicy:151013": "2026-11-21T07:07:28.978524+00:00",
     "jobicy:153449": "2026-11-18T07:07:27.309392+00:00",
     "jobicy:155601": "2026-11-17T07:07:28.651775+00:00",
+    "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering": "2026-11-24T06:07:27.815639+00:00",
+    "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-guest-host": "2026-11-24T06:07:27.815639+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query": "2026-11-19T06:07:30.381513+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer": "2026-11-19T19:07:30.498939+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering": "2026-11-19T19:07:30.498939+00:00",
@@ -1854,6 +1856,8 @@
   },
   "sent_posts": {
     "aevi|cloud engineer devops": "2026-11-21T22:07:29.249369+00:00",
+    "airbnb|senior mobile software engineer quality engineering": "2026-11-24T06:07:27.815639+00:00",
+    "airbnb|senior software engineer guest host": "2026-11-24T06:07:27.815639+00:00",
     "asg company|senior software engineer solutions architect": "2026-11-23T19:07:29.127886+00:00",
     "askable|software engineer ai coding tasks contract": "2026-11-21T07:07:28.978524+00:00",
     "bjak|applied ai engineer": "2026-11-20T04:07:26.710400+00:00",
