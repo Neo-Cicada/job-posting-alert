@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 209,
-    "jsearch": 208,
-    "linkedin": 209
+    "indeed": 210,
+    "jsearch": 209,
+    "linkedin": 210
   },
   "last_fetch": {
     "himalayas": "2026-11-24T16:07:25.938434+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-24T15:07:27.185309+00:00",
+    "jobicy": "2026-11-24T17:07:27.870917+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-24T16:07:25.938434+00:00",
-    "weworkremotely": "2026-11-24T16:07:25.938434+00:00"
+    "remoteok": "2026-11-24T17:07:27.870917+00:00",
+    "weworkremotely": "2026-11-24T17:07:27.870917+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "jobicy:164107",
+      "title": "Software Engineer- Agentic AI & Integrations",
+      "company": "WIN Home Inspection",
+      "location": "APAC",
+      "pay": null,
+      "posted_at": "2026-11-24T12:58:56+00:00",
+      "url": "https://jobicy.com/jobs/164107-software-engineer-agentic-ai-integrations",
+      "source": "Jobicy",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "ABOUT THE ROLE WIN is seeking highly skilled, hands-on Software Engineers to help build innovative digital applications, AI-powered solutions, and scalable technology platforms. WIN is investing…"
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-guest-host",
       "title": "Senior Software Engineer Guest & Host",
@@ -1767,23 +1784,6 @@
       "level": null,
       "tags": [],
       "summary": "A staffing solutions provider is seeking a senior.NET Consultant/Engineer for a full-time remote position based in the Philippines. The role includes application development with a focus on Azure…"
-    },
-    {
-      "id": "jsearch:JmU10Qj80uvEHaCiAAAAAA==",
-      "title": "Senior Software Engineer Ai‑driven Financial Ledger Remote",
-      "company": "CoDev Philippines",
-      "location": "Makati City, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-11-15T11:00:00+00:00",
-      "url": "https://ph.trabajo.org/job-1943-e62f603abaa813cd6df12f3c9fe5ccd9",
-      "source": "Trabajo.org via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Job Description: Co Dev Philippines is seeking a senior engineer for a fully remote financial systems project operating on PH night shift (9 PM–6 AM). You will build ledger, reconciliation, and…"
     }
   ],
   "seen": {
@@ -1798,7 +1798,6 @@
     "himalayas:https://himalayas.app/companies/clera/jobs/automation-engineer-dealership-integrations-software-engineer": "2026-11-20T04:07:26.710400+00:00",
     "himalayas:https://himalayas.app/companies/fullscale/jobs/data-analyst": "2026-11-18T04:07:33.631019+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/senior-software-engineer-ai-training-7373703440": "2026-11-23T04:07:31.242455+00:00",
-    "himalayas:https://himalayas.app/companies/international-sos/jobs/business-development-data-analyst": "2026-11-17T16:07:31.927281+00:00",
     "himalayas:https://himalayas.app/companies/legalmatch-com/jobs/ai-engineer": "2026-11-18T13:07:26.976649+00:00",
     "himalayas:https://himalayas.app/companies/m365consult/jobs/senior-microsoft-ai-engineer-copilot-foundry-power-automate-5732715370": "2026-11-19T19:07:30.498939+00:00",
     "himalayas:https://himalayas.app/companies/micro1/jobs/gpu-programming-software-engineer": "2026-11-20T19:07:25.432817+00:00",
@@ -1811,6 +1810,7 @@
     "jobicy:150994": "2026-11-21T07:07:28.978524+00:00",
     "jobicy:151013": "2026-11-21T07:07:28.978524+00:00",
     "jobicy:153449": "2026-11-18T07:07:27.309392+00:00",
+    "jobicy:164107": "2026-11-24T17:07:27.870917+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering": "2026-11-24T06:07:27.815639+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-guest-host": "2026-11-24T06:07:27.815639+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query": "2026-11-19T06:07:30.381513+00:00",
@@ -1837,7 +1837,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/netlify-staff-software-engineer-interfaces": "2026-11-19T06:07:30.381513+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-manager-ii-engineering-analytics-engineering-core-data-science": "2026-11-23T19:07:29.127886+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend": "2026-11-20T19:07:25.432817+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/prospex-crm-senior-software-engineer-1": "2026-11-17T17:07:27.655066+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/samsara-ai-engineer-customer-success": "2026-11-22T19:07:27.551494+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-i-remote-eligible": "2026-11-21T06:07:24.954006+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible": "2026-11-21T06:07:24.954006+00:00",
@@ -1888,7 +1887,6 @@
     "gitlab|backend engineer python ai engineering agent foundations": "2026-11-21T19:07:27.141244+00:00",
     "gitlab|backend engineer ruby ai engineering ai catalog": "2026-11-21T19:07:27.141244+00:00",
     "gusto inc|software engineer financial data payments": "2026-11-21T06:07:24.954006+00:00",
-    "international sos|business development data analyst": "2026-11-17T16:07:31.927281+00:00",
     "legalmatch com|ai engineer": "2026-11-18T13:07:26.976649+00:00",
     "legion|principal software engineer devops": "2026-11-19T06:07:30.381513+00:00",
     "lithic|senior software engineer issuing": "2026-11-19T19:07:30.498939+00:00",
@@ -1901,7 +1899,6 @@
     "performativ|software engineer platform scale reliability": "2026-11-19T19:07:30.498939+00:00",
     "pinterest|manager ii engineering analytics engineering core data science": "2026-11-23T19:07:29.127886+00:00",
     "postscript|senior software engineer full stack 80 backend": "2026-11-20T19:07:25.432817+00:00",
-    "prospex crm|senior software engineer": "2026-11-17T17:07:27.655066+00:00",
     "samsara|ai engineer customer success": "2026-11-22T19:07:27.551494+00:00",
     "sharesource australia bpo corporation|senior full stack software engineer net": "2026-11-18T07:07:27.309392+00:00",
     "smartsheet|software engineer i remote eligible": "2026-11-21T06:07:24.954006+00:00",
@@ -1917,6 +1914,7 @@
     "tebra|staff software engineer ai engineering": "2026-11-21T06:07:24.954006+00:00",
     "upstart|frontend software engineer personal loans": "2026-11-23T06:07:35.524104+00:00",
     "upsun|software engineer": "2026-11-20T19:07:25.432817+00:00",
+    "win home inspection|software engineer agentic ai integrations": "2026-11-24T17:07:27.870917+00:00",
     "zoominfo technologies llc|principal software engineer": "2026-11-21T19:44:53.865503+00:00",
     "zoominfo technologies llc|principal software engineer data": "2026-11-21T19:07:27.141244+00:00"
   }
