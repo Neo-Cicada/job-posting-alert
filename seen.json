@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 225,
-    "jsearch": 224,
-    "linkedin": 225
+    "indeed": 226,
+    "jsearch": 225,
+    "linkedin": 226
   },
   "last_fetch": {
     "himalayas": "2026-11-25T07:07:26.765116+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-11-25T07:07:26.765116+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-25T07:07:26.765116+00:00",
-    "weworkremotely": "2026-11-25T07:07:26.765116+00:00"
+    "remoteok": "2026-11-25T08:07:38.361928+00:00",
+    "weworkremotely": "2026-11-25T08:07:38.361928+00:00"
   },
   "pending": [],
   "recent": [
@@ -1794,7 +1794,6 @@
     "himalayas:https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-ai-finance-agent-9533607423": "2026-11-20T04:07:26.710400+00:00",
     "himalayas:https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-2893220370": "2026-11-20T10:07:27.128702+00:00",
     "himalayas:https://himalayas.app/companies/bjak/jobs/full-stack-software-engineer-ai-finance-agent-8970390472": "2026-11-20T04:07:26.710400+00:00",
-    "himalayas:https://himalayas.app/companies/boosta/jobs/middle-software-engineer-backend-platform-flintn": "2026-11-18T07:07:27.309392+00:00",
     "himalayas:https://himalayas.app/companies/clera/jobs/automation-engineer-dealership-integrations-software-engineer": "2026-11-20T04:07:26.710400+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/senior-software-engineer-ai-training-7373703440": "2026-11-23T04:07:31.242455+00:00",
     "himalayas:https://himalayas.app/companies/legalmatch-com/jobs/ai-engineer": "2026-11-18T13:07:26.976649+00:00",
@@ -1803,12 +1802,10 @@
     "himalayas:https://himalayas.app/companies/pearster/jobs/senior-agentic-ai-engineer-aws-remote-global": "2026-11-18T13:07:26.976649+00:00",
     "himalayas:https://himalayas.app/companies/performativ/jobs/cloud-engineer": "2026-11-19T19:07:30.498939+00:00",
     "himalayas:https://himalayas.app/companies/performativ/jobs/software-engineer-platform-scale-reliability": "2026-11-19T19:07:30.498939+00:00",
-    "himalayas:https://himalayas.app/companies/sharesource-australia-bpo-corporation/jobs/senior-full-stack-software-engineer-net-5577649453": "2026-11-18T07:07:27.309392+00:00",
     "himalayas:https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer": "2026-11-23T01:07:30.197823+00:00",
     "jobicy:149569": "2026-11-25T07:07:26.765116+00:00",
     "jobicy:150994": "2026-11-21T07:07:28.978524+00:00",
     "jobicy:151013": "2026-11-21T07:07:28.978524+00:00",
-    "jobicy:153449": "2026-11-18T07:07:27.309392+00:00",
     "jobicy:156940": "2026-11-25T07:07:26.765116+00:00",
     "jobicy:156997": "2026-11-25T07:07:26.765116+00:00",
     "jobicy:164107": "2026-11-24T17:07:27.870917+00:00",
@@ -1870,7 +1867,6 @@
     "bjak|applied ai engineer ai finance agent": "2026-11-20T04:07:26.710400+00:00",
     "bjak|backend software engineer ai finance agent": "2026-11-20T10:07:27.128702+00:00",
     "bjak|full stack software engineer ai finance agent": "2026-11-20T04:07:26.710400+00:00",
-    "boosta|middle software engineer backend platform flintn": "2026-11-18T07:07:27.309392+00:00",
     "canonical|cloud engineering manager": "2026-11-25T07:07:26.765116+00:00",
     "canonical|distributed systems testing software engineer python go": "2026-11-21T07:07:28.978524+00:00",
     "canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels": "2026-11-25T07:07:26.765116+00:00",
@@ -1911,14 +1907,12 @@
     "postscript|senior software engineer full stack 80 backend": "2026-11-20T19:07:25.432817+00:00",
     "ritual|software engineer intern": "2026-11-24T19:07:31.285819+00:00",
     "samsara|ai engineer customer success": "2026-11-22T19:07:27.551494+00:00",
-    "sharesource australia bpo corporation|senior full stack software engineer net": "2026-11-18T07:07:27.309392+00:00",
     "smartsheet|software engineer i remote eligible": "2026-11-21T06:07:24.954006+00:00",
     "smartsheet|software engineer ii full stack remote eligible": "2026-11-21T06:07:24.954006+00:00",
     "smartsheet|software engineer remote eligible in bulgaria": "2026-11-21T19:07:27.141244+00:00",
     "smartsheet|sr software engineer i remote eligible": "2026-11-22T19:07:27.551494+00:00",
     "stability ai|staff software engineer data": "2026-11-21T06:07:24.954006+00:00",
     "stripe|amer data analyst sales strategy and operations": "2026-11-22T19:07:27.551494+00:00",
-    "supabase|software engineer auth": "2026-11-18T07:07:27.309392+00:00",
     "supabase|software engineer storage": "2026-11-25T07:07:26.765116+00:00",
     "syd life ai|junior software engineer": "2026-11-23T01:07:30.197823+00:00",
     "talkspace|data analyst": "2026-11-20T19:07:25.432817+00:00",
