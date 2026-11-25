@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 231,
-    "jsearch": 230,
-    "linkedin": 231
+    "indeed": 232,
+    "jsearch": 231,
+    "linkedin": 232
   },
   "last_fetch": {
-    "himalayas": "2026-11-25T10:07:28.212377+00:00",
+    "himalayas": "2026-11-25T13:07:30.583491+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-25T11:07:39.130861+00:00",
+    "jobicy": "2026-11-25T13:07:30.583491+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-25T12:07:26.271257+00:00",
-    "weworkremotely": "2026-11-25T12:07:26.271257+00:00"
+    "remoteok": "2026-11-25T13:07:30.583491+00:00",
+    "weworkremotely": "2026-11-25T13:07:30.583491+00:00"
   },
   "pending": [],
   "recent": [
@@ -1796,10 +1796,8 @@
     "himalayas:https://himalayas.app/companies/bjak/jobs/full-stack-software-engineer-ai-finance-agent-8970390472": "2026-11-20T04:07:26.710400+00:00",
     "himalayas:https://himalayas.app/companies/clera/jobs/automation-engineer-dealership-integrations-software-engineer": "2026-11-20T04:07:26.710400+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/senior-software-engineer-ai-training-7373703440": "2026-11-23T04:07:31.242455+00:00",
-    "himalayas:https://himalayas.app/companies/legalmatch-com/jobs/ai-engineer": "2026-11-18T13:07:26.976649+00:00",
     "himalayas:https://himalayas.app/companies/m365consult/jobs/senior-microsoft-ai-engineer-copilot-foundry-power-automate-5732715370": "2026-11-19T19:07:30.498939+00:00",
     "himalayas:https://himalayas.app/companies/micro1/jobs/gpu-programming-software-engineer": "2026-11-20T19:07:25.432817+00:00",
-    "himalayas:https://himalayas.app/companies/pearster/jobs/senior-agentic-ai-engineer-aws-remote-global": "2026-11-18T13:07:26.976649+00:00",
     "himalayas:https://himalayas.app/companies/performativ/jobs/cloud-engineer": "2026-11-19T19:07:30.498939+00:00",
     "himalayas:https://himalayas.app/companies/performativ/jobs/software-engineer-platform-scale-reliability": "2026-11-19T19:07:30.498939+00:00",
     "himalayas:https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer": "2026-11-23T01:07:30.197823+00:00",
@@ -1894,13 +1892,11 @@
     "gitlab|backend engineer python ai engineering agent foundations": "2026-11-21T19:07:27.141244+00:00",
     "gitlab|backend engineer ruby ai engineering ai catalog": "2026-11-21T19:07:27.141244+00:00",
     "gusto inc|software engineer financial data payments": "2026-11-21T06:07:24.954006+00:00",
-    "legalmatch com|ai engineer": "2026-11-18T13:07:26.976649+00:00",
     "legion|principal software engineer devops": "2026-11-19T06:07:30.381513+00:00",
     "lithic|senior software engineer issuing": "2026-11-19T19:07:30.498939+00:00",
     "m365consult|senior microsoft ai engineer copilot foundry power automate": "2026-11-19T19:07:30.498939+00:00",
     "micro1|gpu programming software engineer": "2026-11-20T19:07:25.432817+00:00",
     "netlify|staff software engineer interfaces": "2026-11-19T06:07:30.381513+00:00",
-    "pearster|senior agentic ai engineer aws remote global": "2026-11-18T13:07:26.976649+00:00",
     "performativ|cloud engineer": "2026-11-19T19:07:30.498939+00:00",
     "performativ|software engineer platform scale reliability": "2026-11-19T19:07:30.498939+00:00",
     "pinterest|manager ii engineering analytics engineering core data science": "2026-11-23T19:07:29.127886+00:00",
