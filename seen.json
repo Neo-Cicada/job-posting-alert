@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 223,
-    "jsearch": 222,
-    "linkedin": 223
+    "indeed": 224,
+    "jsearch": 223,
+    "linkedin": 224
   },
   "last_fetch": {
     "himalayas": "2026-11-25T04:07:28.743402+00:00",
@@ -15,11 +15,62 @@
     "jobicy": "2026-11-25T05:07:28.730167+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-25T05:07:28.730167+00:00",
-    "weworkremotely": "2026-11-25T05:07:28.730167+00:00"
+    "remoteok": "2026-11-25T06:07:29.195875+00:00",
+    "weworkremotely": "2026-11-25T06:07:29.195875+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1",
+      "title": "Staff Software Engineer",
+      "company": "Wrike",
+      "location": "Anywhere in the World",
+      "pay": null,
+      "posted_at": "2026-11-25T06:03:11+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1",
+      "source": "We Work Remotely",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to…"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend",
+      "title": "Senior Software Engineer, Backend",
+      "company": "Customer.io",
+      "location": "Anywhere in the World",
+      "pay": null,
+      "posted_at": "2026-11-25T06:02:50+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend",
+      "source": "We Work Remotely",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Hi, I’m Paul, VP of Engineering at Customer.io. We’re looking for experienced backend engineers who care deeply about reliability, performance, and scalability. You’ll design, build, and evolve the…"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer",
+      "title": "Staff Software Engineer",
+      "company": "Wrike",
+      "location": "Anywhere in the World",
+      "pay": null,
+      "posted_at": "2026-11-25T06:02:50+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer",
+      "source": "We Work Remotely",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to…"
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern",
       "title": "Software Engineer Intern",
@@ -1733,57 +1784,6 @@
       "level": null,
       "tags": [],
       "summary": "Are you a visionary technologist passionate about the intersection of machine learning and workflow automation? Asian Technology Solutions is looking for a talented AI Engineer / Developer to join…"
-    },
-    {
-      "id": "linkedin:4490237462",
-      "title": "Senior Software Engineer (.NET)",
-      "company": "Morgan McKinley",
-      "location": "Taguig, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-11-15T18:07:34.515512+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/senior-software-engineer-net-at-morgan-mckinley-4490237462",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Mid-Senior level",
-      "tags": [],
-      "summary": "We’re on the hunt for a Senior Full Stack Developer ready to design, build, and scale cutting-edge applications. If you thrive in dynamic environments and love solving complex problems with modern…"
-    },
-    {
-      "id": "linkedin:4445525978",
-      "title": "GDS Consulting_DE_Azure Cloud Engineering & DevOps - Senior",
-      "company": "EY",
-      "location": "Taguig, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-11-15T16:07:40.413918+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/gds-consulting-de-azure-cloud-engineering-devops-senior-at-ey-4445525978",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Mid-Senior level",
-      "tags": [],
-      "summary": "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your…"
-    },
-    {
-      "id": "linkedin:4465126585",
-      "title": "Software Engineer - Applied AI",
-      "company": "DevRev",
-      "location": "Metro Manila",
-      "pay": null,
-      "posted_at": "2026-11-15T16:07:34.515512+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/software-engineer-applied-ai-at-devrev-4465126585",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "About DevRev At DevRev, we're building the future of work with Computer – your AI teammate. Unlike traditional tools, Computer unifies all your data sources, tools, and workflows into a single…"
     }
   ],
   "seen": {
@@ -1816,6 +1816,7 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer": "2026-11-19T19:07:30.498939+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering": "2026-11-19T19:07:30.498939+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem": "2026-11-22T06:07:35.088821+00:00",
+    "weworkremotely:https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend": "2026-11-25T06:07:29.195875+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/descript-software-engineer-product": "2026-11-23T06:07:35.524104+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-enterprise-platform": "2026-11-20T19:07:25.432817+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-platform": "2026-11-20T19:07:25.432817+00:00",
@@ -1850,6 +1851,8 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering": "2026-11-21T06:07:24.954006+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans": "2026-11-23T06:07:35.524104+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/upsun-software-engineer": "2026-11-20T19:07:25.432817+00:00",
+    "weworkremotely:https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer": "2026-11-25T06:07:29.195875+00:00",
+    "weworkremotely:https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1": "2026-11-25T06:07:29.195875+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer": "2026-11-21T19:44:53.865503+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-data": "2026-11-21T19:07:27.141244+00:00"
   },
@@ -1872,6 +1875,7 @@
     "circleci|staff software engineer delivery engineering": "2026-11-19T19:07:30.498939+00:00",
     "circleci|staff software engineer on prem": "2026-11-22T06:07:35.088821+00:00",
     "clera|automation engineer dealership integrations software engineer": "2026-11-20T04:07:26.710400+00:00",
+    "customer io|senior software engineer backend": "2026-11-25T06:07:29.195875+00:00",
     "descript|software engineer product": "2026-11-23T06:07:35.524104+00:00",
     "discord|staff software engineer enterprise platform": "2026-11-20T19:07:25.432817+00:00",
     "discord|staff software engineer safety platform": "2026-11-20T19:07:25.432817+00:00",
@@ -1917,6 +1921,7 @@
     "upstart|frontend software engineer personal loans": "2026-11-23T06:07:35.524104+00:00",
     "upsun|software engineer": "2026-11-20T19:07:25.432817+00:00",
     "win home inspection|software engineer agentic ai integrations": "2026-11-24T17:07:27.870917+00:00",
+    "wrike|staff software engineer": "2026-11-25T06:07:29.195875+00:00",
     "zoominfo technologies llc|principal software engineer": "2026-11-21T19:44:53.865503+00:00",
     "zoominfo technologies llc|principal software engineer data": "2026-11-21T19:07:27.141244+00:00"
   }
