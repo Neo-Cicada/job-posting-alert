@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 260,
-    "jsearch": 259,
-    "linkedin": 260
+    "indeed": 261,
+    "jsearch": 260,
+    "linkedin": 261
   },
   "last_fetch": {
-    "himalayas": "2026-11-26T14:07:29.937882+00:00",
+    "himalayas": "2026-11-26T17:07:29.482842+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-26T15:07:25.504257+00:00",
+    "jobicy": "2026-11-26T17:07:29.482842+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-26T16:07:26.720266+00:00",
-    "weworkremotely": "2026-11-26T16:07:26.720266+00:00"
+    "remoteok": "2026-11-26T17:07:29.482842+00:00",
+    "weworkremotely": "2026-11-26T17:07:29.482842+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/pavago/jobs/senior-software-engineer-3689741181",
+      "title": "Senior Software Engineer",
+      "company": "Pavago",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-11-26T16:41:31+00:00",
+      "url": "https://himalayas.app/companies/pavago/jobs/senior-software-engineer-3689741181?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "Senior Software Engineer Position Type: Full-Time | Remote Working Hours: U."
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-software-engineer-java-us-remote",
       "title": "Senior Software Engineer (Java)- US Remote",
@@ -155,23 +172,6 @@
       "level": "Senior",
       "tags": [],
       "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is widely used in breakthrough enterprise…"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/pavago/jobs/senior-software-engineer-3689741181",
-      "title": "Senior Software Engineer",
-      "company": "Pavago",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-11-25T22:42:37+00:00",
-      "url": "https://himalayas.app/companies/pavago/jobs/senior-software-engineer-3689741181?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": "Senior",
-      "tags": [],
-      "summary": "Senior Software Engineer Position Type: Full-Time | Remote Working Hours: U."
     },
     {
       "id": "himalayas:https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/software-engineer-java-kotlin-senior-auth",
