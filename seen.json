@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 247,
-    "jsearch": 246,
-    "linkedin": 247
+    "indeed": 248,
+    "jsearch": 247,
+    "linkedin": 248
   },
   "last_fetch": {
-    "himalayas": "2026-11-26T02:07:24.932670+00:00",
+    "himalayas": "2026-11-26T05:07:29.288554+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-26T03:07:25.769298+00:00",
+    "jobicy": "2026-11-26T05:07:29.288554+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-26T04:07:25.738281+00:00",
-    "weworkremotely": "2026-11-26T04:07:25.738281+00:00"
+    "remoteok": "2026-11-26T05:07:29.288554+00:00",
+    "weworkremotely": "2026-11-26T05:07:29.288554+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/abnormal-software-engineer-i-backend",
+      "title": "Software Engineer I - Backend",
+      "company": "Abnormal",
+      "location": "Asia Only",
+      "pay": null,
+      "posted_at": "2026-11-26T05:00:14+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/abnormal-software-engineer-i-backend",
+      "source": "We Work Remotely",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Headquarters: Remote - Singapore URL: https://abnormal.ai What you will do Abnormal AI is looking for a growth-oriented Backend Software Engineer to join our Critical Email Products team in…"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/pavago/jobs/senior-software-engineer-3689741181",
       "title": "Senior Software Engineer",
@@ -1767,23 +1784,6 @@
       "level": null,
       "tags": [],
       "summary": "A global tech company is seeking highly skilled AI Engineers to join their dynamic team remotely from the Philippines. In this role, you will design and deploy state-of-the-art AI solutions, analyze…"
-    },
-    {
-      "id": "jsearch:i8kr8vJlgyVe0RkJAAAAAA==",
-      "title": "Remote Data Analyst: Growth & Product Insights",
-      "company": "KadaKareer",
-      "location": "Taguig, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-11-16T00:00:00+00:00",
-      "url": "https://ph.jobrapido.com/jobpreview/3195951995718467584",
-      "source": "Jobrapido.com via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "AICines is hiring a Data Analyst to work remotely with a global creator base. You will build dashboards, analyze user behavior, retention, and engagement, and turn findings into actionable…"
     }
   ],
   "seen": {
@@ -1809,6 +1809,7 @@
     "jobicy:156940": "2026-11-25T07:07:26.765116+00:00",
     "jobicy:156997": "2026-11-25T07:07:26.765116+00:00",
     "jobicy:164107": "2026-11-24T17:07:27.870917+00:00",
+    "weworkremotely:https://weworkremotely.com/remote-jobs/abnormal-software-engineer-i-backend": "2026-11-26T05:07:29.288554+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering": "2026-11-24T06:07:27.815639+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-guest-host": "2026-11-24T06:07:27.815639+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-partner-integrations": "2026-11-24T19:07:31.285819+00:00",
@@ -1859,6 +1860,7 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-data": "2026-11-21T19:07:27.141244+00:00"
   },
   "sent_posts": {
+    "abnormal|software engineer i backend": "2026-11-26T05:07:29.288554+00:00",
     "aevi|cloud engineer devops": "2026-11-21T22:07:29.249369+00:00",
     "airbnb|senior mobile software engineer quality engineering": "2026-11-24T06:07:27.815639+00:00",
     "airbnb|senior software engineer guest host": "2026-11-24T06:07:27.815639+00:00",
