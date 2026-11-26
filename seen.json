@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 252,
-    "jsearch": 251,
-    "linkedin": 252
+    "indeed": 253,
+    "jsearch": 252,
+    "linkedin": 253
   },
   "last_fetch": {
     "himalayas": "2026-11-26T08:07:25.722337+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-26T07:07:26.197127+00:00",
+    "jobicy": "2026-11-26T09:07:25.533545+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-26T08:51:33.091638+00:00",
-    "weworkremotely": "2026-11-26T08:51:33.091638+00:00"
+    "remoteok": "2026-11-26T09:07:25.533545+00:00",
+    "weworkremotely": "2026-11-26T09:07:25.533545+00:00"
   },
   "pending": [],
   "recent": [
@@ -138,6 +138,23 @@
       "level": null,
       "tags": [],
       "summary": "Headquarters: Remote - Singapore URL: https://abnormal.ai What you will do Abnormal AI is looking for a growth-oriented Backend Software Engineer to join our Critical Email Products team in…"
+    },
+    {
+      "id": "jobicy:149550",
+      "title": "Security Software Engineer",
+      "company": "Canonical",
+      "location": "Anywhere",
+      "pay": null,
+      "posted_at": "2026-11-26T04:20:43+00:00",
+      "url": "https://jobicy.com/jobs/149550-security-software-engineer",
+      "source": "Jobicy",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is widely used in breakthrough enterprise…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/pavago/jobs/senior-software-engineer-3689741181",
@@ -1744,29 +1761,6 @@
         "Python"
       ],
       "summary": "NOW HIRING: SOFTWARE ENGINEER – ENGINEERING SYSTEMS INTEGRATION Job Summary We are looking for a skilled and detail-oriented Software Engineer to develop and maintain API, middleware, and automation…"
-    },
-    {
-      "id": "indeed:21b1fc3781b176dc",
-      "title": "Senior agentic AI & Software Engineer",
-      "company": "US Fair Group Inc",
-      "location": "Manila, Philippines",
-      "pay": "PHP 70,000 - PHP 150,000 a month",
-      "posted_at": "2026-11-16T02:32:43+00:00",
-      "url": "https://ph.indeed.com/job/senior-agentic-ai-software-engineer-21b1fc3781b176dc",
-      "source": "Indeed",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [
-        "React",
-        "Sales",
-        "Customer service",
-        "Master's",
-        "Bachelor's"
-      ],
-      "summary": "FAIR GROUP AI INC. — WE ARE HIRINGFounding Senior AI / Agentic Systems & Full-Stack Software Engineer Specialization: AI Model Training • Pre-Training • Fine-Tuning • Reinforcement Learning •…"
     }
   ],
   "seen": {
@@ -1786,6 +1780,7 @@
     "himalayas:https://himalayas.app/companies/performativ/jobs/cloud-engineer": "2026-11-19T19:07:30.498939+00:00",
     "himalayas:https://himalayas.app/companies/performativ/jobs/software-engineer-platform-scale-reliability": "2026-11-19T19:07:30.498939+00:00",
     "himalayas:https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer": "2026-11-23T01:07:30.197823+00:00",
+    "jobicy:149550": "2026-11-26T09:07:25.533545+00:00",
     "jobicy:149569": "2026-11-25T07:07:26.765116+00:00",
     "jobicy:150994": "2026-11-21T07:07:28.978524+00:00",
     "jobicy:151013": "2026-11-21T07:07:28.978524+00:00",
@@ -1860,6 +1855,7 @@
     "canonical|cloud engineering manager": "2026-11-25T07:07:26.765116+00:00",
     "canonical|distributed systems testing software engineer python go": "2026-11-21T07:07:28.978524+00:00",
     "canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels": "2026-11-25T07:07:26.765116+00:00",
+    "canonical|security software engineer": "2026-11-26T09:07:25.533545+00:00",
     "canonical|software engineer secure container images": "2026-11-21T07:07:28.978524+00:00",
     "circleci|staff software engineer": "2026-11-19T19:07:30.498939+00:00",
     "circleci|staff software engineer delivery engineering": "2026-11-19T19:07:30.498939+00:00",
