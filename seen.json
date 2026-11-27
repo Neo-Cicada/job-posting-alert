@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 279,
-    "jsearch": 278,
-    "linkedin": 279
+    "indeed": 280,
+    "jsearch": 279,
+    "linkedin": 280
   },
   "last_fetch": {
     "himalayas": "2026-11-27T08:07:27.071616+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-11-27T09:00:24.100063+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-27T09:07:25.160004+00:00",
-    "weworkremotely": "2026-11-27T09:07:25.160004+00:00"
+    "remoteok": "2026-11-27T10:07:27.905355+00:00",
+    "weworkremotely": "2026-11-27T10:07:27.905355+00:00"
   },
   "pending": [],
   "recent": [
@@ -1747,7 +1747,6 @@
     "himalayas:https://himalayas.app/companies/askable/jobs/software-engineer-ai-coding-tasks-contract-5812118603": "2026-11-21T07:07:28.978524+00:00",
     "himalayas:https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/software-engineer-java-kotlin-senior-auth": "2026-11-25T23:07:28.171436+00:00",
     "himalayas:https://himalayas.app/companies/bjak/jobs/android-software-engineer-ai-finance-agent-2778617867": "2026-11-27T02:07:27.392016+00:00",
-    "himalayas:https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-2893220370": "2026-11-20T10:07:27.128702+00:00",
     "himalayas:https://himalayas.app/companies/bjak/jobs/principal-software-engineer-4268593614": "2026-11-27T08:07:27.071616+00:00",
     "himalayas:https://himalayas.app/companies/bjak/jobs/staff-software-engineer-8956429061": "2026-11-27T08:07:27.071616+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/senior-software-engineer-ai-training-7373703440": "2026-11-23T04:07:31.242455+00:00",
@@ -1830,7 +1829,6 @@
     "askable|software engineer ai coding tasks contract": "2026-11-21T07:07:28.978524+00:00",
     "banco plata s a institución de banca múltiple|software engineer java kotlin senior auth": "2026-11-25T23:07:28.171436+00:00",
     "bjak|android software engineer ai finance agent": "2026-11-27T02:07:27.392016+00:00",
-    "bjak|backend software engineer ai finance agent": "2026-11-20T10:07:27.128702+00:00",
     "bjak|principal software engineer": "2026-11-27T08:07:27.071616+00:00",
     "bjak|staff software engineer": "2026-11-27T08:07:27.071616+00:00",
     "canonical|cloud engineering manager": "2026-11-25T07:07:26.765116+00:00",
