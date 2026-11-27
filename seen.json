@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 272,
-    "jsearch": 271,
-    "linkedin": 272
+    "indeed": 273,
+    "jsearch": 272,
+    "linkedin": 273
   },
   "last_fetch": {
     "himalayas": "2026-11-27T02:07:27.392016+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-11-27T03:07:26.634486+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-27T03:07:26.634486+00:00",
-    "weworkremotely": "2026-11-27T03:07:26.634486+00:00"
+    "remoteok": "2026-11-27T04:07:27.565578+00:00",
+    "weworkremotely": "2026-11-27T04:07:27.565578+00:00"
   },
   "pending": [],
   "recent": [
@@ -1759,11 +1759,7 @@
     "himalayas:https://himalayas.app/companies/askable/jobs/software-engineer-ai-coding-tasks-contract-5812118603": "2026-11-21T07:07:28.978524+00:00",
     "himalayas:https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/software-engineer-java-kotlin-senior-auth": "2026-11-25T23:07:28.171436+00:00",
     "himalayas:https://himalayas.app/companies/bjak/jobs/android-software-engineer-ai-finance-agent-2778617867": "2026-11-27T02:07:27.392016+00:00",
-    "himalayas:https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-8764635135": "2026-11-20T04:07:26.710400+00:00",
-    "himalayas:https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-ai-finance-agent-9533607423": "2026-11-20T04:07:26.710400+00:00",
     "himalayas:https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-2893220370": "2026-11-20T10:07:27.128702+00:00",
-    "himalayas:https://himalayas.app/companies/bjak/jobs/full-stack-software-engineer-ai-finance-agent-8970390472": "2026-11-20T04:07:26.710400+00:00",
-    "himalayas:https://himalayas.app/companies/clera/jobs/automation-engineer-dealership-integrations-software-engineer": "2026-11-20T04:07:26.710400+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/senior-software-engineer-ai-training-7373703440": "2026-11-23T04:07:31.242455+00:00",
     "himalayas:https://himalayas.app/companies/micro1/jobs/gpu-programming-software-engineer": "2026-11-20T19:07:25.432817+00:00",
     "himalayas:https://himalayas.app/companies/pavago/jobs/senior-software-engineer-3689741181": "2026-11-26T02:07:24.932670+00:00",
@@ -1837,17 +1833,13 @@
     "askable|software engineer ai coding tasks contract": "2026-11-21T07:07:28.978524+00:00",
     "banco plata s a institución de banca múltiple|software engineer java kotlin senior auth": "2026-11-25T23:07:28.171436+00:00",
     "bjak|android software engineer ai finance agent": "2026-11-27T02:07:27.392016+00:00",
-    "bjak|applied ai engineer": "2026-11-20T04:07:26.710400+00:00",
-    "bjak|applied ai engineer ai finance agent": "2026-11-20T04:07:26.710400+00:00",
     "bjak|backend software engineer ai finance agent": "2026-11-20T10:07:27.128702+00:00",
-    "bjak|full stack software engineer ai finance agent": "2026-11-20T04:07:26.710400+00:00",
     "canonical|cloud engineering manager": "2026-11-25T07:07:26.765116+00:00",
     "canonical|distributed systems testing software engineer python go": "2026-11-21T07:07:28.978524+00:00",
     "canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels": "2026-11-25T07:07:26.765116+00:00",
     "canonical|security software engineer": "2026-11-26T09:07:25.533545+00:00",
     "canonical|software engineer secure container images": "2026-11-21T07:07:28.978524+00:00",
     "circleci|staff software engineer on prem": "2026-11-22T06:07:35.088821+00:00",
-    "clera|automation engineer dealership integrations software engineer": "2026-11-20T04:07:26.710400+00:00",
     "customer io|senior software engineer backend": "2026-11-25T06:07:29.195875+00:00",
     "customer io|senior software engineer backend platform": "2026-11-26T06:07:25.259827+00:00",
     "customer io|senior software engineer product ai": "2026-11-26T06:07:25.259827+00:00",
