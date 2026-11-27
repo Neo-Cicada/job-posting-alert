@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 287,
-    "jsearch": 286,
-    "linkedin": 287
+    "indeed": 288,
+    "jsearch": 287,
+    "linkedin": 288
   },
   "last_fetch": {
     "himalayas": "2026-11-27T17:07:26.100186+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-11-27T17:07:26.100186+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-27T17:07:26.100186+00:00",
-    "weworkremotely": "2026-11-27T17:07:26.100186+00:00"
+    "remoteok": "2026-11-27T18:07:23.825009+00:00",
+    "weworkremotely": "2026-11-27T18:07:23.825009+00:00"
   },
   "pending": [],
   "recent": [
@@ -1808,7 +1808,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/stripe-amer-data-analyst-sales-strategy-and-operations": "2026-11-22T19:07:27.551494+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/talkspace-data-analyst": "2026-11-20T19:07:25.432817+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/talkspace-senior-ai-engineer": "2026-11-27T06:07:28.326460+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/teamified-senior-software-engineer": "2026-11-20T17:07:29.965956+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering": "2026-11-21T06:07:24.954006+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans": "2026-11-23T06:07:35.524104+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/upsun-software-engineer": "2026-11-20T19:07:25.432817+00:00",
@@ -1883,7 +1882,6 @@
     "syd life ai|junior software engineer": "2026-11-23T01:07:30.197823+00:00",
     "talkspace|data analyst": "2026-11-20T19:07:25.432817+00:00",
     "talkspace|senior ai engineer": "2026-11-27T06:07:28.326460+00:00",
-    "teamified|senior software engineer": "2026-11-20T17:07:29.965956+00:00",
     "tebra|staff software engineer ai engineering": "2026-11-21T06:07:24.954006+00:00",
     "upstart|frontend software engineer personal loans": "2026-11-23T06:07:35.524104+00:00",
     "upsun|software engineer": "2026-11-20T19:07:25.432817+00:00",
