@@ -5,21 +5,55 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 286,
-    "jsearch": 285,
-    "linkedin": 286
+    "indeed": 287,
+    "jsearch": 286,
+    "linkedin": 287
   },
   "last_fetch": {
-    "himalayas": "2026-11-27T14:07:27.085865+00:00",
+    "himalayas": "2026-11-27T17:07:26.100186+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-27T15:07:30.459529+00:00",
+    "jobicy": "2026-11-27T17:07:26.100186+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-27T16:07:27.771942+00:00",
-    "weworkremotely": "2026-11-27T16:07:27.771942+00:00"
+    "remoteok": "2026-11-27T17:07:26.100186+00:00",
+    "weworkremotely": "2026-11-27T17:07:26.100186+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/teamified/jobs/senior-software-engineer-1731027206",
+      "title": "Senior Software Engineer",
+      "company": "Teamified",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-11-27T16:39:43+00:00",
+      "url": "https://himalayas.app/companies/teamified/jobs/senior-software-engineer-1731027206?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Contract",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "About Teamified: Teamified is a talent partner helping companies build exceptional remote teams across IT, software, product, and digital innovation."
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/sharesource-australia-bpo-corporation/jobs/senior-full-stack-software-engineer-net-6704073887",
+      "title": "Senior Full Stack Software Engineer (.NET)",
+      "company": "Sharesource Australia BPO Corporation",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-11-27T16:32:01+00:00",
+      "url": "https://himalayas.app/companies/sharesource-australia-bpo-corporation/jobs/senior-full-stack-software-engineer-net-6704073887?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "About Sharesource: We are a BCorp company whose purpose is to democratise opportunities for individuals from developing countries."
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/talkspace-senior-ai-engineer",
       "title": "Senior AI Engineer",
@@ -155,23 +189,6 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money."
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/teamified/jobs/senior-software-engineer-1731027206",
-      "title": "Senior Software Engineer",
-      "company": "Teamified",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-11-26T23:39:34+00:00",
-      "url": "https://himalayas.app/companies/teamified/jobs/senior-software-engineer-1731027206?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Contract",
-      "work_setup": "Remote",
-      "level": "Senior",
-      "tags": [],
-      "summary": "About Teamified: Teamified is a talent partner helping companies build exceptional remote teams across IT, software, product, and digital innovation."
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes",
@@ -1722,23 +1739,6 @@
       "level": null,
       "tags": [],
       "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime…"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineer-5564722222",
-      "title": "Software Engineer",
-      "company": "micro1",
-      "location": "Worldwide",
-      "pay": "USD 50–100/hr",
-      "posted_at": "2026-11-18T02:21:05+00:00",
-      "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-5564722222?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": "Mid-level",
-      "tags": [],
-      "summary": "Opportunity Snapshot Pay: $50–100 Time per task: 5 hours for trainers and 1."
     }
   ],
   "seen": {
@@ -1752,6 +1752,7 @@
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/senior-software-engineer-ai-training-7373703440": "2026-11-23T04:07:31.242455+00:00",
     "himalayas:https://himalayas.app/companies/micro1/jobs/gpu-programming-software-engineer": "2026-11-20T19:07:25.432817+00:00",
     "himalayas:https://himalayas.app/companies/pavago/jobs/senior-software-engineer-3689741181": "2026-11-26T02:07:24.932670+00:00",
+    "himalayas:https://himalayas.app/companies/sharesource-australia-bpo-corporation/jobs/senior-full-stack-software-engineer-net-6704073887": "2026-11-27T17:07:26.100186+00:00",
     "himalayas:https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer": "2026-11-23T01:07:30.197823+00:00",
     "himalayas:https://himalayas.app/companies/teamified/jobs/senior-software-engineer-1731027206": "2026-11-27T02:07:27.392016+00:00",
     "jobicy:149550": "2026-11-26T09:07:25.533545+00:00",
@@ -1871,6 +1872,7 @@
     "sezzle|junior software engineer with accounting experience argentina": "2026-11-25T19:07:28.050393+00:00",
     "sezzle|junior software engineer with accounting experience brazil": "2026-11-27T06:07:28.326460+00:00",
     "sezzle|junior software engineer with accounting experience chile": "2026-11-27T06:07:28.326460+00:00",
+    "sharesource australia bpo corporation|senior full stack software engineer net": "2026-11-27T17:07:26.100186+00:00",
     "smartsheet|software engineer i remote eligible": "2026-11-21T06:07:24.954006+00:00",
     "smartsheet|software engineer ii full stack remote eligible": "2026-11-21T06:07:24.954006+00:00",
     "smartsheet|software engineer remote eligible in bulgaria": "2026-11-21T19:07:27.141244+00:00",
