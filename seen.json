@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 319,
-    "jsearch": 318,
-    "linkedin": 319
+    "indeed": 320,
+    "jsearch": 319,
+    "linkedin": 320
   },
   "last_fetch": {
-    "himalayas": "2026-11-28T20:07:25.378724+00:00",
+    "himalayas": "2026-11-28T23:07:24.311055+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-28T21:07:25.628183+00:00",
+    "jobicy": "2026-11-28T23:07:24.311055+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-28T22:07:25.956160+00:00",
-    "weworkremotely": "2026-11-28T22:07:25.956160+00:00"
+    "remoteok": "2026-11-28T23:07:24.311055+00:00",
+    "weworkremotely": "2026-11-28T23:07:24.311055+00:00"
   },
   "pending": [],
   "recent": [
@@ -1730,7 +1730,6 @@
     }
   ],
   "seen": {
-    "himalayas:https://himalayas.app/companies/aevi/jobs/cloud-engineer-devops": "2026-11-21T22:07:29.249369+00:00",
     "himalayas:https://himalayas.app/companies/asg-company/jobs/senior-software-engineer-solutions-architect": "2026-11-23T19:07:29.127886+00:00",
     "himalayas:https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/software-engineer-java-kotlin-senior-auth": "2026-11-25T23:07:28.171436+00:00",
     "himalayas:https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/senior-full-stack-ai-engineer-finance-applications-integrations": "2026-11-27T23:07:30.086910+00:00",
@@ -1808,7 +1807,6 @@
   },
   "sent_posts": {
     "abnormal|software engineer i backend": "2026-11-26T05:07:29.288554+00:00",
-    "aevi|cloud engineer devops": "2026-11-21T22:07:29.249369+00:00",
     "airbnb|senior mobile software engineer quality engineering": "2026-11-24T06:07:27.815639+00:00",
     "airbnb|senior software engineer guest host": "2026-11-24T06:07:27.815639+00:00",
     "airbnb|senior software engineer partner integrations": "2026-11-24T19:07:31.285819+00:00",
