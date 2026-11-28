@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 297,
-    "jsearch": 296,
-    "linkedin": 297
+    "indeed": 298,
+    "jsearch": 297,
+    "linkedin": 298
   },
   "last_fetch": {
     "himalayas": "2026-11-28T02:07:25.882597+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-28T01:07:35.129382+00:00",
+    "jobicy": "2026-11-28T03:07:26.340269+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-28T02:07:25.882597+00:00",
-    "weworkremotely": "2026-11-28T02:07:25.882597+00:00"
+    "remoteok": "2026-11-28T03:07:26.340269+00:00",
+    "weworkremotely": "2026-11-28T03:07:26.340269+00:00"
   },
   "pending": [],
   "recent": [
@@ -325,6 +325,25 @@
       "level": "Senior, Director",
       "tags": [],
       "summary": "The Role BJAK builds technology products used by millions of users across Southeast Asia."
+    },
+    {
+      "id": "remoteok:1138211",
+      "title": "Software Engineer - Backend",
+      "company": "Sardine",
+      "location": "Asia",
+      "pay": "$3,000,000–$5,000,000/yr",
+      "posted_at": "2026-11-27T02:41:10+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
+      "source": "Remote OK",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "programming"
+      ],
+      "summary": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/bjak/jobs/staff-software-engineer-8956429061",
@@ -1710,23 +1729,6 @@
       "level": "Senior",
       "tags": [],
       "summary": "Spoiler: This is where your next big move begins."
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/fullscale/jobs/data-analyst",
-      "title": "Data Analyst",
-      "company": "Full Scale",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-11-19T16:39:28+00:00",
-      "url": "https://himalayas.app/companies/fullscale/jobs/data-analyst?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Contract",
-      "work_setup": "Remote",
-      "level": "Mid-level",
-      "tags": [],
-      "summary": "This is a remote position. Join one of the Philippines' fastest-growing tech companies!"
     }
   ],
   "seen": {
