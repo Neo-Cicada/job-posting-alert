@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 327,
-    "jsearch": 326,
-    "linkedin": 327
+    "indeed": 328,
+    "jsearch": 327,
+    "linkedin": 328
   },
   "last_fetch": {
     "himalayas": "2026-11-29T05:07:26.554042+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-29T05:07:26.554042+00:00",
+    "jobicy": "2026-11-29T07:07:27.459945+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-29T06:07:26.309546+00:00",
-    "weworkremotely": "2026-11-29T06:07:26.309546+00:00"
+    "remoteok": "2026-11-29T07:07:27.459945+00:00",
+    "weworkremotely": "2026-11-29T07:07:27.459945+00:00"
   },
   "pending": [],
   "recent": [
@@ -1761,7 +1761,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments": "2026-11-27T06:07:28.326460+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments": "2026-11-28T19:07:27.230915+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure": "2026-11-29T06:07:26.309546+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem": "2026-11-22T06:07:35.088821+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend": "2026-11-25T06:07:29.195875+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend-platform": "2026-11-26T06:07:25.259827+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-product-ai": "2026-11-26T06:07:25.259827+00:00",
@@ -1769,7 +1768,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/descript-software-engineer-product": "2026-11-23T06:07:35.524104+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/discord-staff-software-engineer-safety-processing": "2026-11-22T19:07:27.551494+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform": "2026-11-22T19:07:27.551494+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-director-data-science-engineering-finance": "2026-11-22T06:07:35.088821+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-full-stack-product-software-engineer": "2026-11-23T19:07:29.127886+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-infrastructure-software-engineer-orchestration": "2026-11-26T06:07:25.259827+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-principal-software-engineer-product-engineering": "2026-11-27T19:07:24.635737+00:00",
@@ -1825,7 +1823,6 @@
     "canonical|cloud engineering manager": "2026-11-25T07:07:26.765116+00:00",
     "canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels": "2026-11-25T07:07:26.765116+00:00",
     "canonical|security software engineer": "2026-11-26T09:07:25.533545+00:00",
-    "circleci|staff software engineer on prem": "2026-11-22T06:07:35.088821+00:00",
     "customer io|senior software engineer backend": "2026-11-25T06:07:29.195875+00:00",
     "customer io|senior software engineer backend platform": "2026-11-26T06:07:25.259827+00:00",
     "customer io|senior software engineer product ai": "2026-11-26T06:07:25.259827+00:00",
@@ -1834,7 +1831,6 @@
     "descript|software engineer product": "2026-11-23T06:07:35.524104+00:00",
     "discord|staff software engineer safety processing": "2026-11-22T19:07:27.551494+00:00",
     "doximity|senior software engineer data platform": "2026-11-22T19:07:27.551494+00:00",
-    "dropbox|director data science engineering finance": "2026-11-22T06:07:35.088821+00:00",
     "dropbox|full stack product software engineer": "2026-11-23T19:07:29.127886+00:00",
     "dropbox|infrastructure software engineer orchestration": "2026-11-26T06:07:25.259827+00:00",
     "dropbox|principal software engineer product engineering": "2026-11-27T19:07:24.635737+00:00",
