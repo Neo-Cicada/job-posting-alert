@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 326,
-    "jsearch": 325,
-    "linkedin": 326
+    "indeed": 327,
+    "jsearch": 326,
+    "linkedin": 327
   },
   "last_fetch": {
     "himalayas": "2026-11-29T05:07:26.554042+00:00",
@@ -15,11 +15,28 @@
     "jobicy": "2026-11-29T05:07:26.554042+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-29T05:07:26.554042+00:00",
-    "weworkremotely": "2026-11-29T05:07:26.554042+00:00"
+    "remoteok": "2026-11-29T06:07:26.309546+00:00",
+    "weworkremotely": "2026-11-29T06:07:26.309546+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure",
+      "title": "Staff Software Engineer, Cloud Infrastructure",
+      "company": "Airbnb",
+      "location": "Anywhere in the World, United States of America",
+      "pay": null,
+      "posted_at": "2026-11-29T06:03:03+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure",
+      "source": "We Work Remotely",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every…"
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments",
       "title": "Software Engineer, Payments",
@@ -1710,23 +1727,6 @@
       "level": "Mid-level, Senior",
       "tags": [],
       "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money."
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/bjak/jobs/full-stack-software-engineer-ai-finance-agent-8970390472",
-      "title": "Full Stack Software Engineer - AI Finance Agent",
-      "company": "Bjak",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-11-20T00:38:40+00:00",
-      "url": "https://himalayas.app/companies/bjak/jobs/full-stack-software-engineer-ai-finance-agent-8970390472?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": "Mid-level",
-      "tags": [],
-      "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money."
     }
   ],
   "seen": {
@@ -1760,6 +1760,7 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-marketing-technology": "2026-11-27T06:07:28.326460+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments": "2026-11-27T06:07:28.326460+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments": "2026-11-28T19:07:27.230915+00:00",
+    "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure": "2026-11-29T06:07:26.309546+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-on-prem": "2026-11-22T06:07:35.088821+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend": "2026-11-25T06:07:29.195875+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend-platform": "2026-11-26T06:07:25.259827+00:00",
@@ -1813,6 +1814,7 @@
     "airbnb|senior staff software engineer marketing technology": "2026-11-27T06:07:28.326460+00:00",
     "airbnb|senior staff software engineer payments": "2026-11-27T06:07:28.326460+00:00",
     "airbnb|software engineer payments": "2026-11-28T19:07:27.230915+00:00",
+    "airbnb|staff software engineer cloud infrastructure": "2026-11-29T06:07:26.309546+00:00",
     "asg company|senior software engineer solutions architect": "2026-11-23T19:07:29.127886+00:00",
     "banco plata s a institución de banca múltiple|software engineer java kotlin senior auth": "2026-11-25T23:07:28.171436+00:00",
     "berry virtual medvirtual ai virtual|senior full stack ai engineer finance applications integrations": "2026-11-27T23:07:30.086910+00:00",
