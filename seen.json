@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 351,
-    "jsearch": 350,
-    "linkedin": 351
+    "indeed": 352,
+    "jsearch": 351,
+    "linkedin": 352
   },
   "last_fetch": {
-    "himalayas": "2026-11-30T02:07:26.017864+00:00",
+    "himalayas": "2026-11-30T05:07:26.654737+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-11-30T03:07:27.282507+00:00",
+    "jobicy": "2026-11-30T05:07:26.654737+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-11-30T04:07:26.159457+00:00",
-    "weworkremotely": "2026-11-30T04:07:26.159457+00:00"
+    "remoteok": "2026-11-30T05:07:26.654737+00:00",
+    "weworkremotely": "2026-11-30T05:07:26.654737+00:00"
   },
   "pending": [],
   "recent": [
@@ -1738,7 +1738,6 @@
     "himalayas:https://himalayas.app/companies/bjak/jobs/principal-software-engineer-4268593614": "2026-11-27T08:07:27.071616+00:00",
     "himalayas:https://himalayas.app/companies/bjak/jobs/staff-software-engineer-8956429061": "2026-11-27T08:07:27.071616+00:00",
     "himalayas:https://himalayas.app/companies/d2b/jobs/senior-full-stack-software-engineer-childcare-saas-platform-php-laravel": "2026-11-28T02:07:25.882597+00:00",
-    "himalayas:https://himalayas.app/companies/g2i-inc/jobs/senior-software-engineer-ai-training-7373703440": "2026-11-23T04:07:31.242455+00:00",
     "himalayas:https://himalayas.app/companies/hyre/jobs/junior-ai-engineer": "2026-11-28T14:07:25.230927+00:00",
     "himalayas:https://himalayas.app/companies/pavago/jobs/senior-software-engineer-3689741181": "2026-11-26T02:07:24.932670+00:00",
     "himalayas:https://himalayas.app/companies/sharesource-australia-bpo-corporation/jobs/senior-full-stack-software-engineer-net-6704073887": "2026-11-27T17:07:26.100186+00:00",
@@ -1831,7 +1830,6 @@
     "elation health|staff software engineer": "2026-11-23T19:07:29.127886+00:00",
     "fivetran|manager software engineering": "2026-11-24T19:07:31.285819+00:00",
     "fivetran|principal software engineer data lakes": "2026-11-26T19:07:28.618928+00:00",
-    "g2i inc|senior software engineer ai training": "2026-11-23T04:07:31.242455+00:00",
     "gusto inc|staff software engineer retirement financial platform": "2026-11-26T06:07:25.259827+00:00",
     "hyre|junior ai engineer": "2026-11-28T14:07:25.230927+00:00",
     "launchdarkly|gtm ai engineer": "2026-11-26T06:07:25.259827+00:00",
