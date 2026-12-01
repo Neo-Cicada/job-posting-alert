@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 386,
-    "jsearch": 385,
-    "linkedin": 386
+    "indeed": 387,
+    "jsearch": 386,
+    "linkedin": 387
   },
   "last_fetch": {
-    "himalayas": "2026-12-01T11:07:27.496280+00:00",
+    "himalayas": "2026-12-01T14:07:27.372290+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-01T13:07:27.158878+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-01T13:07:27.158878+00:00",
-    "weworkremotely": "2026-12-01T13:07:27.158878+00:00"
+    "remoteok": "2026-12-01T14:07:27.372290+00:00",
+    "weworkremotely": "2026-12-01T14:07:27.372290+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/data-analyst-insights-specialist-700183871",
+      "title": "Data Analyst - Insights Specialist",
+      "company": "Mercor",
+      "location": "Philippines, Albania, Algeria (+104 others)",
+      "pay": "USD 80–160/hr",
+      "posted_at": "2026-12-01T10:42:12+00:00",
+      "url": "https://himalayas.app/companies/mercor/jobs/data-analyst-insights-specialist-700183871?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Contract",
+      "work_setup": "Remote",
+      "level": "Mid-level",
+      "tags": [],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs."
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web",
       "title": "Software Engineer, Profile & Community, Web",
@@ -1704,23 +1721,6 @@
       "level": null,
       "tags": [],
       "summary": "Tebra only initiates contact with candidates via email from an official Tebra email address (@tebra.com, @patientpop.com, or @kareo.com) or through our applicant tracking system, Greenhouse. We will…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data",
-      "title": "Staff Software Engineer, Data",
-      "company": "Stability AI",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-11-21T06:02:13+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "The Team The Data team builds and runs the systems that make Stability AI's data usable, both to operate the business and to train our models. We're a small, collaborative team that works closely…"
     }
   ],
   "seen": {
@@ -1733,6 +1733,7 @@
     "himalayas:https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term": "2026-11-30T20:07:27.827585+00:00",
     "himalayas:https://himalayas.app/companies/d2b/jobs/senior-full-stack-software-engineer-childcare-saas-platform-php-laravel": "2026-11-28T02:07:25.882597+00:00",
     "himalayas:https://himalayas.app/companies/hyre/jobs/junior-ai-engineer": "2026-11-28T14:07:25.230927+00:00",
+    "himalayas:https://himalayas.app/companies/mercor/jobs/data-analyst-insights-specialist-700183871": "2026-12-01T14:07:27.372290+00:00",
     "himalayas:https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert": "2026-12-01T05:07:28.145109+00:00",
     "himalayas:https://himalayas.app/companies/pavago/jobs/senior-software-engineer-3689741181": "2026-11-26T02:07:24.932670+00:00",
     "himalayas:https://himalayas.app/companies/sharesource-australia-bpo-corporation/jobs/senior-full-stack-software-engineer-net-6704073887": "2026-11-27T17:07:26.100186+00:00",
@@ -1831,6 +1832,7 @@
     "maven clinic|senior software engineer backend engineering": "2026-11-30T06:07:26.737324+00:00",
     "maven clinic|staff software engineer ai ml": "2026-11-30T19:07:26.008879+00:00",
     "maven clinic|staff software engineer backend engineering": "2026-12-01T06:07:27.134252+00:00",
+    "mercor|data analyst insights specialist": "2026-12-01T14:07:27.372290+00:00",
     "mercor|data science evaluator expert": "2026-12-01T05:07:28.145109+00:00",
     "mercury|senior data analyst reconciliation": "2026-12-01T06:07:27.134252+00:00",
     "metamask|senior software engineer assets": "2026-11-25T19:07:28.050393+00:00",
