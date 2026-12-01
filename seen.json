@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 379,
-    "jsearch": 378,
-    "linkedin": 379
+    "indeed": 380,
+    "jsearch": 379,
+    "linkedin": 380
   },
   "last_fetch": {
     "himalayas": "2026-12-01T05:07:28.145109+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-01T05:07:28.145109+00:00",
+    "jobicy": "2026-12-01T07:07:27.730958+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-01T06:07:27.134252+00:00",
-    "weworkremotely": "2026-12-01T06:07:27.134252+00:00"
+    "remoteok": "2026-12-01T07:07:27.730958+00:00",
+    "weworkremotely": "2026-12-01T07:07:27.730958+00:00"
   },
   "pending": [],
   "recent": [
@@ -1747,8 +1747,6 @@
     "jobicy:156997": "2026-11-25T07:07:26.765116+00:00",
     "jobicy:164107": "2026-11-24T17:07:27.870917+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/abnormal-software-engineer-i-backend": "2026-11-26T05:07:29.288554+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering": "2026-11-24T06:07:27.815639+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-guest-host": "2026-11-24T06:07:27.815639+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-partner-integrations": "2026-11-24T19:07:31.285819+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-marketing-technology": "2026-11-27T06:07:28.326460+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments": "2026-11-27T06:07:28.326460+00:00",
@@ -1798,8 +1796,6 @@
   },
   "sent_posts": {
     "abnormal|software engineer i backend": "2026-11-26T05:07:29.288554+00:00",
-    "airbnb|senior mobile software engineer quality engineering": "2026-11-24T06:07:27.815639+00:00",
-    "airbnb|senior software engineer guest host": "2026-11-24T06:07:27.815639+00:00",
     "airbnb|senior software engineer partner integrations": "2026-11-24T19:07:31.285819+00:00",
     "airbnb|senior staff software engineer marketing technology": "2026-11-27T06:07:28.326460+00:00",
     "airbnb|senior staff software engineer payments": "2026-11-27T06:07:28.326460+00:00",
