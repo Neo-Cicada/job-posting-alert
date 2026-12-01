@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 377,
-    "jsearch": 376,
-    "linkedin": 377
+    "indeed": 378,
+    "jsearch": 377,
+    "linkedin": 378
   },
   "last_fetch": {
-    "himalayas": "2026-12-01T02:07:26.630135+00:00",
+    "himalayas": "2026-12-01T05:07:28.145109+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-01T03:06:08.176522+00:00",
+    "jobicy": "2026-12-01T05:07:28.145109+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-01T04:07:27.693359+00:00",
-    "weworkremotely": "2026-12-01T04:07:27.693359+00:00"
+    "remoteok": "2026-12-01T05:07:28.145109+00:00",
+    "weworkremotely": "2026-12-01T05:07:28.145109+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert",
+      "title": "Data Science Evaluator - Expert",
+      "company": "Mercor",
+      "location": "Philippines, Albania, Algeria (+104 others)",
+      "pay": "USD 100–150/hr",
+      "posted_at": "2026-12-01T03:29:43+00:00",
+      "url": "https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Contract",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs."
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml",
       "title": "Staff Software Engineer, AI/ML",
@@ -1704,23 +1721,6 @@
       "level": null,
       "tags": [],
       "summary": "Postscript is the AI-powered, all-in-one retention platform trusted by 20,000+ Shopify brands, including Brooklinen, Ruggable, True Classic, and Dr. Squatch. Our mission is to maximize the lifetime…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/talkspace-data-analyst",
-      "title": "Data Analyst",
-      "company": "Talkspace",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-11-20T18:32:02+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/talkspace-data-analyst",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "At Talkspace, we are committed to fostering a diverse, equitable, inclusive, and belonging-centered workplace where everyone can thrive while making a difference in mental health. Want to help over…"
     }
   ],
   "seen": {
@@ -1733,6 +1733,7 @@
     "himalayas:https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term": "2026-11-30T20:07:27.827585+00:00",
     "himalayas:https://himalayas.app/companies/d2b/jobs/senior-full-stack-software-engineer-childcare-saas-platform-php-laravel": "2026-11-28T02:07:25.882597+00:00",
     "himalayas:https://himalayas.app/companies/hyre/jobs/junior-ai-engineer": "2026-11-28T14:07:25.230927+00:00",
+    "himalayas:https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert": "2026-12-01T05:07:28.145109+00:00",
     "himalayas:https://himalayas.app/companies/pavago/jobs/senior-software-engineer-3689741181": "2026-11-26T02:07:24.932670+00:00",
     "himalayas:https://himalayas.app/companies/sharesource-australia-bpo-corporation/jobs/senior-full-stack-software-engineer-net-6704073887": "2026-11-27T17:07:26.100186+00:00",
     "himalayas:https://himalayas.app/companies/sps-commerce/jobs/associate-software-engineer-i": "2026-11-28T20:07:25.378724+00:00",
@@ -1827,6 +1828,7 @@
     "launchdarkly|gtm ai engineer": "2026-11-26T06:07:25.259827+00:00",
     "maven clinic|senior software engineer backend engineering": "2026-11-30T06:07:26.737324+00:00",
     "maven clinic|staff software engineer ai ml": "2026-11-30T19:07:26.008879+00:00",
+    "mercor|data science evaluator expert": "2026-12-01T05:07:28.145109+00:00",
     "metamask|senior software engineer assets": "2026-11-25T19:07:28.050393+00:00",
     "pavago|senior software engineer": "2026-11-26T02:07:24.932670+00:00",
     "ping identity|principal software engineer": "2026-11-26T19:07:28.618928+00:00",
