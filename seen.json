@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 405,
-    "jsearch": 404,
-    "linkedin": 405
+    "indeed": 406,
+    "jsearch": 405,
+    "linkedin": 406
   },
   "last_fetch": {
-    "himalayas": "2026-12-02T05:07:29.439840+00:00",
+    "himalayas": "2026-12-02T08:07:38.374553+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-02T07:07:28.503041+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-02T07:07:28.503041+00:00",
-    "weworkremotely": "2026-12-02T07:07:28.503041+00:00"
+    "remoteok": "2026-12-02T08:07:38.374553+00:00",
+    "weworkremotely": "2026-12-02T08:07:38.374553+00:00"
   },
   "pending": [],
   "recent": [
@@ -70,6 +70,23 @@
       "level": null,
       "tags": [],
       "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By…"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert-ai-trainer",
+      "title": "Data Science Evaluator - Expert - AI Trainer",
+      "company": "Mercor",
+      "location": "Philippines, Albania, Algeria (+104 others)",
+      "pay": "USD 100–150/hr",
+      "posted_at": "2026-12-02T03:51:07+00:00",
+      "url": "https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert-ai-trainer?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Contract",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs."
     },
     {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/originpro-expert-data-analyst",
@@ -1704,23 +1721,6 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "At Aevi, we're not just a team; we're a vibrant, global business, committed to shaking up the payments industry."
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-remote-eligible-in-bulgaria",
-      "title": "Software Engineer (Remote Eligible in Bulgaria)",
-      "company": "Smartsheet",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-11-21T18:32:07+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-remote-eligible-in-bulgaria",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By…"
     }
   ],
   "seen": {
@@ -1735,6 +1735,7 @@
     "himalayas:https://himalayas.app/companies/hyre/jobs/junior-ai-engineer": "2026-11-28T14:07:25.230927+00:00",
     "himalayas:https://himalayas.app/companies/mercor/jobs/data-analyst-insights-specialist-700183871": "2026-12-01T14:07:27.372290+00:00",
     "himalayas:https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert": "2026-12-01T05:07:28.145109+00:00",
+    "himalayas:https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert-ai-trainer": "2026-12-02T08:07:38.374553+00:00",
     "himalayas:https://himalayas.app/companies/mercor/jobs/eviews-specialist-data-analyst-ai-trainer": "2026-12-02T02:07:28.658791+00:00",
     "himalayas:https://himalayas.app/companies/mercor/jobs/originpro-expert-data-analyst": "2026-12-02T02:07:28.658791+00:00",
     "himalayas:https://himalayas.app/companies/pavago/jobs/senior-software-engineer-3689741181": "2026-11-26T02:07:24.932670+00:00",
@@ -1831,6 +1832,7 @@
     "maven clinic|staff software engineer product security": "2026-12-01T19:07:27.646253+00:00",
     "mercor|data analyst insights specialist": "2026-12-01T14:07:27.372290+00:00",
     "mercor|data science evaluator expert": "2026-12-01T05:07:28.145109+00:00",
+    "mercor|data science evaluator expert ai trainer": "2026-12-02T08:07:38.374553+00:00",
     "mercor|eviews specialist data analyst ai trainer": "2026-12-02T02:07:28.658791+00:00",
     "mercor|originpro expert data analyst": "2026-12-02T02:07:28.658791+00:00",
     "mercury|senior data analyst reconciliation": "2026-12-01T06:07:27.134252+00:00",
