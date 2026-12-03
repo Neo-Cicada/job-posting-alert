@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 421,
-    "jsearch": 420,
-    "linkedin": 421
+    "indeed": 422,
+    "jsearch": 421,
+    "linkedin": 422
   },
   "last_fetch": {
     "himalayas": "2026-12-02T23:07:28.170699+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-02T23:07:28.170699+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-02T23:07:28.170699+00:00",
-    "weworkremotely": "2026-12-02T23:07:28.170699+00:00"
+    "remoteok": "2026-12-03T00:07:25.956533+00:00",
+    "weworkremotely": "2026-12-03T00:07:25.956533+00:00"
   },
   "pending": [],
   "recent": [
@@ -1724,7 +1724,6 @@
     }
   ],
   "seen": {
-    "himalayas:https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/software-engineer-java-kotlin-senior-auth": "2026-11-25T23:07:28.171436+00:00",
     "himalayas:https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/senior-full-stack-ai-engineer-finance-applications-integrations": "2026-11-27T23:07:30.086910+00:00",
     "himalayas:https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/senior-full-stack-ai-engineer-marketing-applications-integrations": "2026-11-28T02:07:25.882597+00:00",
     "himalayas:https://himalayas.app/companies/bjak/jobs/android-software-engineer-ai-finance-agent-2778617867": "2026-11-27T02:07:27.392016+00:00",
@@ -1804,7 +1803,6 @@
     "airbnb|software engineer profile community web": "2026-12-01T06:07:27.134252+00:00",
     "airbnb|staff software engineer cloud infrastructure": "2026-11-29T06:07:26.309546+00:00",
     "airbnb|staff software engineer payments aircover insurance platform": "2026-11-29T19:07:28.508593+00:00",
-    "banco plata s a institución de banca múltiple|software engineer java kotlin senior auth": "2026-11-25T23:07:28.171436+00:00",
     "berry virtual medvirtual ai virtual|senior full stack ai engineer finance applications integrations": "2026-11-27T23:07:30.086910+00:00",
     "berry virtual medvirtual ai virtual|senior full stack ai engineer marketing applications integrations": "2026-11-28T02:07:25.882597+00:00",
     "beyondtrust|sr software engineer": "2026-12-02T19:07:31.386495+00:00",
