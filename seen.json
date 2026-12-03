@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 442,
-    "jsearch": 441,
-    "linkedin": 442
+    "indeed": 443,
+    "jsearch": 442,
+    "linkedin": 443
   },
   "last_fetch": {
-    "himalayas": "2026-12-03T17:07:30.266695+00:00",
+    "himalayas": "2026-12-03T20:07:27.654416+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-03T19:07:27.768695+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-03T19:07:27.768695+00:00",
-    "weworkremotely": "2026-12-03T19:07:27.768695+00:00"
+    "remoteok": "2026-12-03T20:07:27.654416+00:00",
+    "weworkremotely": "2026-12-03T20:07:27.654416+00:00"
   },
   "pending": [],
   "recent": [
@@ -1759,7 +1759,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer": "2026-12-03T06:07:28.330920+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-principal-software-engineer-product-engineering": "2026-11-27T19:07:24.635737+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer": "2026-12-03T19:07:27.768695+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes": "2026-11-26T19:07:28.618928+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/fivetran-staff-software-engineer": "2026-11-30T19:07:26.008879+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering": "2026-11-30T06:07:26.737324+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml": "2026-11-30T19:07:26.008879+00:00",
@@ -1767,7 +1766,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-infrastructure": "2026-12-01T19:07:27.646253+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security": "2026-12-01T19:07:27.646253+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-data-analyst-reconciliation": "2026-12-01T06:07:27.134252+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/ping-identity-principal-software-engineer": "2026-11-26T19:07:28.618928+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads": "2026-11-28T06:07:27.989667+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-2027-usa": "2026-11-28T19:07:27.230915+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals": "2026-12-03T06:07:28.330920+00:00",
@@ -1814,7 +1812,6 @@
     "doximity|senior software engineer": "2026-12-03T06:07:28.330920+00:00",
     "dropbox|principal software engineer product engineering": "2026-11-27T19:07:24.635737+00:00",
     "fivetran|principal software engineer": "2026-12-03T19:07:27.768695+00:00",
-    "fivetran|principal software engineer data lakes": "2026-11-26T19:07:28.618928+00:00",
     "fivetran|staff software engineer": "2026-11-30T19:07:26.008879+00:00",
     "hyre|junior ai engineer": "2026-11-28T14:07:25.230927+00:00",
     "maven clinic|senior software engineer backend engineering": "2026-11-30T06:07:26.737324+00:00",
@@ -1828,7 +1825,6 @@
     "mercor|eviews specialist data analyst ai trainer": "2026-12-02T02:07:28.658791+00:00",
     "mercor|originpro expert data analyst": "2026-12-02T02:07:28.658791+00:00",
     "mercury|senior data analyst reconciliation": "2026-12-01T06:07:27.134252+00:00",
-    "ping identity|principal software engineer": "2026-11-26T19:07:28.618928+00:00",
     "pinterest|software engineer ii epd ads": "2026-11-28T06:07:27.989667+00:00",
     "pinterest|software engineer intern 2027 usa": "2026-11-28T19:07:27.230915+00:00",
     "reddit|full stack software engineer signals": "2026-12-03T06:07:28.330920+00:00",
