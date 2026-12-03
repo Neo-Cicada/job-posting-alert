@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 431,
-    "jsearch": 430,
-    "linkedin": 431
+    "indeed": 432,
+    "jsearch": 431,
+    "linkedin": 432
   },
   "last_fetch": {
     "himalayas": "2026-12-03T08:07:28.971120+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-03T07:07:30.504975+00:00",
+    "jobicy": "2026-12-03T09:07:27.241211+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-03T08:10:41.882766+00:00",
-    "weworkremotely": "2026-12-03T08:10:41.882766+00:00"
+    "remoteok": "2026-12-03T09:07:27.241211+00:00",
+    "weworkremotely": "2026-12-03T09:07:27.241211+00:00"
   },
   "pending": [],
   "recent": [
@@ -1743,7 +1743,6 @@
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-backend-global-remote-contract": "2026-11-28T14:07:25.230927+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-global-remote-contract": "2026-11-28T14:07:25.230927+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-global-remote-contract": "2026-11-27T23:07:30.086910+00:00",
-    "jobicy:149550": "2026-11-26T09:07:25.533545+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-marketing-technology": "2026-11-27T06:07:28.326460+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-staff-software-engineer-payments": "2026-11-27T06:07:28.326460+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web": "2026-12-01T06:07:27.134252+00:00",
@@ -1803,7 +1802,6 @@
     "bjak|android software engineer ai finance agent": "2026-11-27T02:07:27.392016+00:00",
     "bjak|principal software engineer": "2026-11-27T08:07:27.071616+00:00",
     "bjak|staff software engineer": "2026-11-27T08:07:27.071616+00:00",
-    "canonical|security software engineer": "2026-11-26T09:07:25.533545+00:00",
     "carrot|software engineer": "2026-12-02T19:07:31.386495+00:00",
     "census sa|front end software engineer 6 month fixed term": "2026-11-30T20:07:27.827585+00:00",
     "clover health|senior software engineer interoperability": "2026-12-01T19:07:27.646253+00:00",
