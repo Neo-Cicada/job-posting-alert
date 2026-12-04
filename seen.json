@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 454,
-    "jsearch": 453,
-    "linkedin": 454
+    "indeed": 455,
+    "jsearch": 454,
+    "linkedin": 455
   },
   "last_fetch": {
-    "himalayas": "2026-12-04T05:07:26.390538+00:00",
+    "himalayas": "2026-12-04T08:07:31.754424+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-04T07:07:27.911350+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-04T07:07:27.911350+00:00",
-    "weworkremotely": "2026-12-04T07:07:27.911350+00:00"
+    "remoteok": "2026-12-04T08:07:31.754424+00:00",
+    "weworkremotely": "2026-12-04T08:07:31.754424+00:00"
   },
   "pending": [],
   "recent": [
@@ -1729,8 +1729,6 @@
     "himalayas:https://himalayas.app/companies/alignerr/jobs/software-engineer": "2026-12-04T02:07:28.846682+00:00",
     "himalayas:https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/senior-full-stack-ai-engineer-finance-applications-integrations": "2026-11-27T23:07:30.086910+00:00",
     "himalayas:https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/senior-full-stack-ai-engineer-marketing-applications-integrations": "2026-11-28T02:07:25.882597+00:00",
-    "himalayas:https://himalayas.app/companies/bjak/jobs/principal-software-engineer-4268593614": "2026-11-27T08:07:27.071616+00:00",
-    "himalayas:https://himalayas.app/companies/bjak/jobs/staff-software-engineer-8956429061": "2026-11-27T08:07:27.071616+00:00",
     "himalayas:https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term": "2026-11-30T20:07:27.827585+00:00",
     "himalayas:https://himalayas.app/companies/d2b/jobs/senior-full-stack-software-engineer-childcare-saas-platform-php-laravel": "2026-11-28T02:07:25.882597+00:00",
     "himalayas:https://himalayas.app/companies/hyre/jobs/junior-ai-engineer": "2026-11-28T14:07:25.230927+00:00",
@@ -1804,8 +1802,6 @@
     "berry virtual medvirtual ai virtual|senior full stack ai engineer finance applications integrations": "2026-11-27T23:07:30.086910+00:00",
     "berry virtual medvirtual ai virtual|senior full stack ai engineer marketing applications integrations": "2026-11-28T02:07:25.882597+00:00",
     "beyondtrust|sr software engineer": "2026-12-02T19:07:31.386495+00:00",
-    "bjak|principal software engineer": "2026-11-27T08:07:27.071616+00:00",
-    "bjak|staff software engineer": "2026-11-27T08:07:27.071616+00:00",
     "carrot|software engineer": "2026-12-02T19:07:31.386495+00:00",
     "census sa|front end software engineer 6 month fixed term": "2026-11-30T20:07:27.827585+00:00",
     "clover health|senior software engineer interoperability": "2026-12-01T19:07:27.646253+00:00",
