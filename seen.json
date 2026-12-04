@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 464,
-    "jsearch": 463,
-    "linkedin": 464
+    "indeed": 465,
+    "jsearch": 464,
+    "linkedin": 465
   },
   "last_fetch": {
-    "himalayas": "2026-12-04T14:07:30.963426+00:00",
+    "himalayas": "2026-12-04T17:07:26.889635+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-04T15:07:27.380259+00:00",
+    "jobicy": "2026-12-04T17:07:26.889635+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-04T16:07:29.337031+00:00",
-    "weworkremotely": "2026-12-04T16:07:29.337031+00:00"
+    "remoteok": "2026-12-04T17:07:26.889635+00:00",
+    "weworkremotely": "2026-12-04T17:07:26.889635+00:00"
   },
   "pending": [],
   "recent": [
@@ -1741,7 +1741,6 @@
     "himalayas:https://himalayas.app/companies/mercor/jobs/originpro-expert-data-analyst": "2026-12-02T02:07:28.658791+00:00",
     "himalayas:https://himalayas.app/companies/micro1/jobs/senior-software-engineer-320247539": "2026-12-04T02:07:28.846682+00:00",
     "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineering-expert": "2026-12-03T23:07:27.498274+00:00",
-    "himalayas:https://himalayas.app/companies/sharesource-australia-bpo-corporation/jobs/senior-full-stack-software-engineer-net-6704073887": "2026-11-27T17:07:26.100186+00:00",
     "himalayas:https://himalayas.app/companies/spreetail-inc/jobs/senior-data-analyst-transportation": "2026-12-04T11:07:28.885180+00:00",
     "himalayas:https://himalayas.app/companies/sps-commerce/jobs/associate-software-engineer-i": "2026-11-28T20:07:25.378724+00:00",
     "himalayas:https://himalayas.app/companies/thakral-one/jobs/senior-azure-cloud-engineer": "2026-12-03T23:07:27.498274+00:00",
@@ -1842,7 +1841,6 @@
     "sezzle|junior software engineer brazil": "2026-12-04T06:07:28.357707+00:00",
     "sezzle|junior software engineer with accounting experience latam": "2026-11-27T19:07:24.635737+00:00",
     "sezzle|junior software engineer with accounting experience mexico": "2026-11-27T19:07:24.635737+00:00",
-    "sharesource australia bpo corporation|senior full stack software engineer net": "2026-11-27T17:07:26.100186+00:00",
     "smartsheet|software engineer ii ai experience remote eligible": "2026-11-28T06:07:27.989667+00:00",
     "smartsheet|software engineer mobile ios remote eligible in bulgaria": "2026-12-02T19:07:31.386495+00:00",
     "smartsheet|sr software engineer ii ai experience remote eligible": "2026-12-02T06:07:27.347083+00:00",
