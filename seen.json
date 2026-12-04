@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 471,
-    "jsearch": 470,
-    "linkedin": 471
+    "indeed": 472,
+    "jsearch": 471,
+    "linkedin": 472
   },
   "last_fetch": {
-    "himalayas": "2026-12-04T20:07:34.252219+00:00",
+    "himalayas": "2026-12-04T23:07:27.710106+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-04T21:07:27.698075+00:00",
+    "jobicy": "2026-12-04T23:07:27.710106+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-04T22:07:27.386797+00:00",
-    "weworkremotely": "2026-12-04T22:07:27.386797+00:00"
+    "remoteok": "2026-12-04T23:07:27.710106+00:00",
+    "weworkremotely": "2026-12-04T23:07:27.710106+00:00"
   },
   "pending": [],
   "recent": [
@@ -121,6 +121,23 @@
       "level": null,
       "tags": [],
       "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit…"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/supportninja/jobs/data-analyst",
+      "title": "Data Analyst",
+      "company": "SupportNinja",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-12-04T15:58:33+00:00",
+      "url": "https://himalayas.app/companies/supportninja/jobs/data-analyst?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
+      "tags": [],
+      "summary": "Work Setup:Remote - Philippines Equipment: Schedule: Type of Contract:Full-time Job Summary:Our Team is looking for an analyst to keep its daily and weekly reporting accurate and support its email…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/citadel/jobs/logistics-data-analyst",
@@ -1706,23 +1723,6 @@
       "level": null,
       "tags": [],
       "summary": "Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend",
-      "title": "Senior Software Engineer, Backend",
-      "company": "Customer.io",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-11-25T06:02:50+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Hi, I’m Paul, VP of Engineering at Customer.io. We’re looking for experienced backend engineers who care deeply about reliability, performance, and scalability. You’ll design, build, and evolve the…"
     }
   ],
   "seen": {
@@ -1743,6 +1743,7 @@
     "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineering-expert": "2026-12-03T23:07:27.498274+00:00",
     "himalayas:https://himalayas.app/companies/spreetail-inc/jobs/senior-data-analyst-transportation": "2026-12-04T11:07:28.885180+00:00",
     "himalayas:https://himalayas.app/companies/sps-commerce/jobs/associate-software-engineer-i": "2026-11-28T20:07:25.378724+00:00",
+    "himalayas:https://himalayas.app/companies/supportninja/jobs/data-analyst": "2026-12-04T23:07:27.710106+00:00",
     "himalayas:https://himalayas.app/companies/thakral-one/jobs/senior-azure-cloud-engineer": "2026-12-03T23:07:27.498274+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-backend-global-remote-contract": "2026-11-28T14:07:25.230927+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-global-remote-contract": "2026-11-28T14:07:25.230927+00:00",
@@ -1847,6 +1848,7 @@
     "smartsheet|sr software engineer ii ai experience remote eligible": "2026-12-02T06:07:27.347083+00:00",
     "spreetail inc|senior data analyst transportation": "2026-12-04T11:07:28.885180+00:00",
     "sps commerce|associate software engineer i": "2026-11-28T20:07:25.378724+00:00",
+    "supportninja|data analyst": "2026-12-04T23:07:27.710106+00:00",
     "talkspace|senior software engineer": "2026-11-28T06:07:27.989667+00:00",
     "thakral one|senior azure cloud engineer": "2026-12-03T23:07:27.498274+00:00",
     "upstart|principal software engineer core pricing": "2026-11-28T06:07:27.989667+00:00",
