@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 497,
-    "jsearch": 496,
-    "linkedin": 497
+    "indeed": 498,
+    "jsearch": 497,
+    "linkedin": 498
   },
   "last_fetch": {
-    "himalayas": "2026-12-05T20:07:27.277396+00:00",
+    "himalayas": "2026-12-05T23:07:28.121550+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-05T21:07:26.471011+00:00",
+    "jobicy": "2026-12-05T23:07:28.121550+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-05T22:07:27.383409+00:00",
-    "weworkremotely": "2026-12-05T22:07:27.383409+00:00"
+    "remoteok": "2026-12-05T23:07:28.121550+00:00",
+    "weworkremotely": "2026-12-05T23:07:28.121550+00:00"
   },
   "pending": [],
   "recent": [
@@ -87,6 +87,23 @@
       "level": null,
       "tags": [],
       "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on…"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955",
+      "title": "Senior Software Engineer, Remote - Contract",
+      "company": "Xperteez Technology",
+      "location": "Worldwide",
+      "pay": "USD 80–120/hr",
+      "posted_at": "2026-12-05T15:46:23+00:00",
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Contract",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "Job Title: Senior Software Engineer Job Type: Contractor (~15 hrs a week) Location: Remote (Globally) Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems."
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform",
@@ -1708,23 +1725,6 @@
       "level": null,
       "tags": [],
       "summary": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-infrastructure-software-engineer-orchestration",
-      "title": "Infrastructure Software Engineer, Orchestration",
-      "company": "Dropbox",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-11-26T06:02:20+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-infrastructure-software-engineer-orchestration",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Role Description As an Infrastructure Software Engineer on Dropbox’s Orchestration team, you’ll build and operate the platforms that help engineering teams run services reliably, efficiently, and at…"
     }
   ],
   "seen": {
@@ -1743,6 +1743,7 @@
     "himalayas:https://himalayas.app/companies/spreetail-inc/jobs/senior-data-analyst-transportation": "2026-12-04T11:07:28.885180+00:00",
     "himalayas:https://himalayas.app/companies/supportninja/jobs/data-analyst": "2026-12-04T23:07:27.710106+00:00",
     "himalayas:https://himalayas.app/companies/thakral-one/jobs/senior-azure-cloud-engineer": "2026-12-03T23:07:27.498274+00:00",
+    "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955": "2026-12-05T23:07:28.121550+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902": "2026-12-05T02:07:26.030585+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241": "2026-12-04T20:07:34.252219+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference": "2026-12-04T06:07:28.357707+00:00",
@@ -1850,6 +1851,7 @@
     "upstart|senior backend software engineer personal loans": "2026-11-30T06:07:26.737324+00:00",
     "upstart|senior frontend software engineer personal loans": "2026-12-03T06:07:28.330920+00:00",
     "vercel|security software engineer detection response": "2026-11-30T06:07:26.737324+00:00",
+    "xperteez technology|senior software engineer remote contract": "2026-12-05T23:07:28.121550+00:00",
     "xperteez technology|sr full stack software engineer remote contract": "2026-12-04T20:07:34.252219+00:00",
     "zoominfo technologies llc|principal software engineer applied ai": "2026-12-05T06:07:27.477096+00:00",
     "zoominfo technologies llc|senior software engineer ai platform": "2026-12-02T19:07:31.386495+00:00"
