@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 480,
-    "jsearch": 479,
-    "linkedin": 480
+    "indeed": 481,
+    "jsearch": 480,
+    "linkedin": 481
   },
   "last_fetch": {
-    "himalayas": "2026-12-05T05:07:27.754371+00:00",
+    "himalayas": "2026-12-05T08:07:27.287366+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-05T07:07:25.199884+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-05T07:07:25.199884+00:00",
-    "weworkremotely": "2026-12-05T07:07:25.199884+00:00"
+    "remoteok": "2026-12-05T08:07:27.287366+00:00",
+    "weworkremotely": "2026-12-05T08:07:27.287366+00:00"
   },
   "pending": [],
   "recent": [
@@ -274,6 +274,25 @@
       "level": "Senior",
       "tags": [],
       "summary": "Spreetail propels brands to increase their ecommerce market share across the globe while improving their operational costs."
+    },
+    {
+      "id": "remoteok:1138556",
+      "title": "Software Engineer, Developer Relations",
+      "company": "Vultr",
+      "location": "Asia",
+      "pay": null,
+      "posted_at": "2026-12-04T08:00:06+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
+      "source": "Remote OK",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "marketing"
+      ],
+      "summary": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud…"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-data-science-manager-ii-search-quality-intelligence",
@@ -1706,23 +1725,6 @@
       "level": null,
       "tags": [],
       "summary": "About Gusto At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/abnormal-software-engineer-i-backend",
-      "title": "Software Engineer I - Backend",
-      "company": "Abnormal",
-      "location": "Asia Only",
-      "pay": null,
-      "posted_at": "2026-11-26T05:00:14+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/abnormal-software-engineer-i-backend",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Headquarters: Remote - Singapore URL: https://abnormal.ai What you will do Abnormal AI is looking for a growth-oriented Backend Software Engineer to join our Critical Email Products team in…"
     }
   ],
   "seen": {
