@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 493,
-    "jsearch": 492,
-    "linkedin": 493
+    "indeed": 494,
+    "jsearch": 493,
+    "linkedin": 494
   },
   "last_fetch": {
-    "himalayas": "2026-12-05T17:07:29.878029+00:00",
+    "himalayas": "2026-12-05T20:07:27.277396+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-05T19:07:28.711727+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-05T19:07:28.711727+00:00",
-    "weworkremotely": "2026-12-05T19:07:28.711727+00:00"
+    "remoteok": "2026-12-05T20:07:27.277396+00:00",
+    "weworkremotely": "2026-12-05T20:07:27.277396+00:00"
   },
   "pending": [],
   "recent": [
@@ -1741,7 +1741,6 @@
     "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineer-web-marketing-4311641571": "2026-12-05T02:07:26.030585+00:00",
     "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineering-expert": "2026-12-03T23:07:27.498274+00:00",
     "himalayas:https://himalayas.app/companies/spreetail-inc/jobs/senior-data-analyst-transportation": "2026-12-04T11:07:28.885180+00:00",
-    "himalayas:https://himalayas.app/companies/sps-commerce/jobs/associate-software-engineer-i": "2026-11-28T20:07:25.378724+00:00",
     "himalayas:https://himalayas.app/companies/supportninja/jobs/data-analyst": "2026-12-04T23:07:27.710106+00:00",
     "himalayas:https://himalayas.app/companies/thakral-one/jobs/senior-azure-cloud-engineer": "2026-12-03T23:07:27.498274+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902": "2026-12-05T02:07:26.030585+00:00",
@@ -1846,7 +1845,6 @@
     "smartsheet|software engineer mobile ios remote eligible in bulgaria": "2026-12-02T19:07:31.386495+00:00",
     "smartsheet|sr software engineer ii ai experience remote eligible": "2026-12-02T06:07:27.347083+00:00",
     "spreetail inc|senior data analyst transportation": "2026-12-04T11:07:28.885180+00:00",
-    "sps commerce|associate software engineer i": "2026-11-28T20:07:25.378724+00:00",
     "supportninja|data analyst": "2026-12-04T23:07:27.710106+00:00",
     "thakral one|senior azure cloud engineer": "2026-12-03T23:07:27.498274+00:00",
     "upstart|senior backend software engineer personal loans": "2026-11-30T06:07:26.737324+00:00",
