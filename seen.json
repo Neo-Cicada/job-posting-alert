@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 512,
-    "jsearch": 511,
-    "linkedin": 512
+    "indeed": 513,
+    "jsearch": 512,
+    "linkedin": 513
   },
   "last_fetch": {
     "himalayas": "2026-12-06T11:07:25.378726+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-06T11:07:25.378726+00:00",
+    "jobicy": "2026-12-06T13:07:34.808923+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-06T12:07:29.132740+00:00",
-    "weworkremotely": "2026-12-06T12:07:29.132740+00:00"
+    "remoteok": "2026-12-06T13:07:34.808923+00:00",
+    "weworkremotely": "2026-12-06T13:07:34.808923+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "jobicy:167731",
+      "title": "Data Analyst II",
+      "company": "Motive",
+      "location": "APAC",
+      "pay": null,
+      "posted_at": "2026-12-06T08:37:38+00:00",
+      "url": "https://jobicy.com/jobs/167731-data-analyst-ii",
+      "source": "Jobicy",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance…"
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/ping-identity-staff-software-engineer-machine-learning",
       "title": "Staff Software Engineer, Machine Learning",
@@ -1708,23 +1725,6 @@
       "level": "Senior",
       "tags": [],
       "summary": "Senior Software Engineer Position Type: Full-Time | Remote Working Hours: U."
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-software-engineer-java-us-remote",
-      "title": "Senior Software Engineer (Java)- US Remote",
-      "company": "ZoomInfo Technologies LLC",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-11-26T06:02:29+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-software-engineer-java-us-remote",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and…"
     }
   ],
   "seen": {
@@ -1746,6 +1746,7 @@
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955": "2026-12-05T23:07:28.121550+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902": "2026-12-05T02:07:26.030585+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241": "2026-12-04T20:07:34.252219+00:00",
+    "jobicy:167731": "2026-12-06T13:07:34.808923+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference": "2026-12-04T06:07:28.357707+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-payments": "2026-12-04T19:07:26.861245+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web": "2026-12-01T06:07:27.134252+00:00",
@@ -1823,6 +1824,7 @@
     "micro1|senior software engineer": "2026-12-04T02:07:28.846682+00:00",
     "micro1|software engineer web marketing": "2026-12-05T02:07:26.030585+00:00",
     "micro1|software engineering expert": "2026-12-03T23:07:27.498274+00:00",
+    "motive|data analyst ii": "2026-12-06T13:07:34.808923+00:00",
     "ping identity|staff software engineer machine learning": "2026-12-05T19:07:28.711727+00:00",
     "pinterest|data science manager ii content": "2026-12-04T06:07:28.357707+00:00",
     "pinterest|data science manager ii search quality intelligence": "2026-12-04T06:07:28.357707+00:00",
