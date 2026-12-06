@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 504,
-    "jsearch": 503,
-    "linkedin": 504
+    "indeed": 505,
+    "jsearch": 504,
+    "linkedin": 505
   },
   "last_fetch": {
     "himalayas": "2026-12-06T05:07:25.544285+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-06T05:07:25.544285+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-06T05:07:25.544285+00:00",
-    "weworkremotely": "2026-12-06T05:07:25.544285+00:00"
+    "remoteok": "2026-12-06T06:07:27.907839+00:00",
+    "weworkremotely": "2026-12-06T06:07:27.907839+00:00"
   },
   "pending": [],
   "recent": [
@@ -1750,7 +1750,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-payments": "2026-12-04T19:07:26.861245+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web": "2026-12-01T06:07:27.134252+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web": "2026-12-01T06:07:27.134252+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure": "2026-11-29T06:07:26.309546+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-payments-aircover-insurance-platform": "2026-11-29T19:07:28.508593+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer": "2026-12-02T19:07:31.386495+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/carrot-software-engineer": "2026-12-02T19:07:31.386495+00:00",
@@ -1797,7 +1796,6 @@
     "airbnb|senior software engineer payments": "2026-12-04T19:07:26.861245+00:00",
     "airbnb|software engineer passport commerce web": "2026-12-01T06:07:27.134252+00:00",
     "airbnb|software engineer profile community web": "2026-12-01T06:07:27.134252+00:00",
-    "airbnb|staff software engineer cloud infrastructure": "2026-11-29T06:07:26.309546+00:00",
     "airbnb|staff software engineer payments aircover insurance platform": "2026-11-29T19:07:28.508593+00:00",
     "alignerr|software engineer": "2026-12-04T02:07:28.846682+00:00",
     "beyondtrust|sr software engineer": "2026-12-02T19:07:31.386495+00:00",
