@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 518,
-    "jsearch": 517,
-    "linkedin": 518
+    "indeed": 519,
+    "jsearch": 518,
+    "linkedin": 519
   },
   "last_fetch": {
     "himalayas": "2026-12-06T17:07:30.426145+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-06T17:07:30.426145+00:00",
+    "jobicy": "2026-12-06T19:07:27.203513+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-06T18:07:25.641406+00:00",
-    "weworkremotely": "2026-12-06T18:07:25.641406+00:00"
+    "remoteok": "2026-12-06T19:07:27.203513+00:00",
+    "weworkremotely": "2026-12-06T19:07:27.203513+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management",
+      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+      "company": "Dropbox",
+      "location": "Anywhere in the World",
+      "pay": null,
+      "posted_at": "2026-12-06T18:31:43+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "We Work Remotely",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Role Description Our Corporate IT team is seeking Senior Atlassian Cloud Administrators to help design, build and evolve our enterprise Atlassian ecosystem, with a particular focus on Jira Service…"
+    },
     {
       "id": "jobicy:167731",
       "title": "Data Analyst II",
@@ -1708,23 +1725,6 @@
       "level": null,
       "tags": [],
       "summary": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something…"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/pavago/jobs/senior-software-engineer-3689741181",
-      "title": "Senior Software Engineer",
-      "company": "Pavago",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-11-26T16:41:31+00:00",
-      "url": "https://himalayas.app/companies/pavago/jobs/senior-software-engineer-3689741181?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": "Senior",
-      "tags": [],
-      "summary": "Senior Software Engineer Position Type: Full-Time | Remote Working Hours: U."
     }
   ],
   "seen": {
@@ -1758,6 +1758,7 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d": "2026-12-02T06:07:27.347083+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai": "2026-11-29T19:07:28.508593+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer": "2026-12-03T06:07:28.330920+00:00",
+    "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management": "2026-12-06T19:07:27.203513+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer": "2026-12-03T19:07:27.768695+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/fivetran-staff-software-engineer": "2026-11-30T19:07:26.008879+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering": "2026-11-30T06:07:26.737324+00:00",
@@ -1807,6 +1808,7 @@
     "clover health|senior software engineer r d": "2026-12-02T06:07:27.347083+00:00",
     "customer io|staff software engineer product ai": "2026-11-29T19:07:28.508593+00:00",
     "doximity|senior software engineer": "2026-12-03T06:07:28.330920+00:00",
+    "dropbox|senior atlassian cloud engineer jira service management": "2026-12-06T19:07:27.203513+00:00",
     "fivetran|principal software engineer": "2026-12-03T19:07:27.768695+00:00",
     "fivetran|staff software engineer": "2026-11-30T19:07:26.008879+00:00",
     "lifted an upwork company|106 backend software engineer java kotlin aws graphql": "2026-12-04T02:07:28.846682+00:00",
