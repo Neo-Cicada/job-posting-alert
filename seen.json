@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 547,
-    "jsearch": 546,
-    "linkedin": 547
+    "indeed": 548,
+    "jsearch": 547,
+    "linkedin": 548
   },
   "last_fetch": {
     "himalayas": "2026-12-07T20:07:28.928813+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-07T21:07:32.741513+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-07T21:07:32.741513+00:00",
-    "weworkremotely": "2026-12-07T21:07:32.741513+00:00"
+    "remoteok": "2026-12-07T22:07:35.688935+00:00",
+    "weworkremotely": "2026-12-07T22:07:35.688935+00:00"
   },
   "pending": [],
   "recent": [
@@ -35,7 +35,7 @@
       "work_setup": "Remote",
       "level": null,
       "tags": [],
-      "summary": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience…"
+      "summary": "Headquarters: Brazil, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is…"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-argentina",
@@ -52,7 +52,7 @@
       "work_setup": "Remote",
       "level": null,
       "tags": [],
-      "summary": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience…"
+      "summary": "Headquarters: Argentina, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is…"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-cards",
@@ -69,7 +69,7 @@
       "work_setup": "Remote",
       "level": null,
       "tags": [],
-      "summary": "As the story goes, in 1949 Frank McNamara finished dinner at a New York restaurant and found he'd left his wallet in another suit. His fix was a card that let members eat now and pay later. That card…"
+      "summary": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States As the story goes, in 1949 Frank McNamara finished dinner at a New York restaurant and found he'd…"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences",
@@ -86,7 +86,7 @@
       "work_setup": "Remote",
       "level": null,
       "tags": [],
-      "summary": "In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve the…"
+      "summary": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks…"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-identity",
@@ -103,7 +103,7 @@
       "work_setup": "Remote",
       "level": null,
       "tags": [],
-      "summary": "About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and…"
+      "summary": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring…"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech",
@@ -120,7 +120,7 @@
       "work_setup": "Remote",
       "level": null,
       "tags": [],
-      "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a…"
+      "summary": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI…"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-home-lending",
@@ -137,7 +137,7 @@
       "work_setup": "Remote",
       "level": null,
       "tags": [],
-      "summary": "About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and…"
+      "summary": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring…"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering",
@@ -154,7 +154,7 @@
       "work_setup": "Remote",
       "level": null,
       "tags": [],
-      "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit…"
+      "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the…"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault",
@@ -171,7 +171,7 @@
       "work_setup": "Remote",
       "level": null,
       "tags": [],
-      "summary": "Description Keeper Security is hiring an experienced Senior Software Engineer to join our Vault team. In this role, you will help design and build modern, high-performance web and Electron-based…"
+      "summary": "Headquarters: Remote, US Description Keeper Security is hiring an experienced Senior Software Engineer to join our Vault team. In this role, you will help design and build modern, high-performance…"
     },
     {
       "id": "jobicy:167820",
@@ -460,7 +460,7 @@
       "work_setup": "Remote",
       "level": null,
       "tags": [],
-      "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on…"
+      "summary": "Headquarters: San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new…"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-colombia",
@@ -511,7 +511,7 @@
       "work_setup": "Remote",
       "level": null,
       "tags": [],
-      "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit…"
+      "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/supportninja/jobs/data-analyst",
@@ -940,7 +940,7 @@
       "work_setup": "Remote",
       "level": null,
       "tags": [],
-      "summary": "At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&D organization operates with high autonomy, fast delivery cadence, and a…"
+      "summary": "Headquarters: Remote - USA At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&D organization operates with high autonomy…"
     },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure",
