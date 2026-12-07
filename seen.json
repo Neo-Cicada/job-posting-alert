@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 545,
-    "jsearch": 544,
-    "linkedin": 545
+    "indeed": 546,
+    "jsearch": 545,
+    "linkedin": 546
   },
   "last_fetch": {
-    "himalayas": "2026-12-07T17:07:26.868908+00:00",
+    "himalayas": "2026-12-07T20:07:28.928813+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-07T19:07:28.256091+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-07T19:07:28.256091+00:00",
-    "weworkremotely": "2026-12-07T19:07:28.256091+00:00"
+    "remoteok": "2026-12-07T20:07:28.928813+00:00",
+    "weworkremotely": "2026-12-07T20:07:28.928813+00:00"
   },
   "pending": [],
   "recent": [
@@ -1727,7 +1727,6 @@
   ],
   "seen": {
     "himalayas:https://himalayas.app/companies/alignerr/jobs/software-engineer": "2026-12-04T02:07:28.846682+00:00",
-    "himalayas:https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term": "2026-11-30T20:07:27.827585+00:00",
     "himalayas:https://himalayas.app/companies/citadel/jobs/logistics-data-analyst": "2026-12-04T11:07:28.885180+00:00",
     "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/106-backend-software-engineer-java-kotlin-aws-graphql-540743127": "2026-12-04T02:07:28.846682+00:00",
     "himalayas:https://himalayas.app/companies/mercor/jobs/data-analyst-insights-specialist-700183871": "2026-12-01T14:07:27.372290+00:00",
@@ -1803,7 +1802,6 @@
     "anthropic|senior software engineer legal tech": "2026-12-07T19:07:28.256091+00:00",
     "beyondtrust|sr software engineer": "2026-12-02T19:07:31.386495+00:00",
     "carrot|software engineer": "2026-12-02T19:07:31.386495+00:00",
-    "census sa|front end software engineer 6 month fixed term": "2026-11-30T20:07:27.827585+00:00",
     "citadel|logistics data analyst": "2026-12-04T11:07:28.885180+00:00",
     "clover health|senior software engineer interoperability": "2026-12-01T19:07:27.646253+00:00",
     "clover health|senior software engineer r d": "2026-12-02T06:07:27.347083+00:00",
