@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 548,
-    "jsearch": 547,
-    "linkedin": 548
+    "indeed": 549,
+    "jsearch": 548,
+    "linkedin": 549
   },
   "last_fetch": {
-    "himalayas": "2026-12-07T20:07:28.928813+00:00",
+    "himalayas": "2026-12-07T23:07:26.550842+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-07T21:07:32.741513+00:00",
+    "jobicy": "2026-12-07T23:07:26.550842+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-07T22:07:35.688935+00:00",
-    "weworkremotely": "2026-12-07T22:07:35.688935+00:00"
+    "remoteok": "2026-12-07T23:07:26.550842+00:00",
+    "weworkremotely": "2026-12-07T23:07:26.550842+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph",
+      "title": "Paid Media and Marketing Data Analyst - PH",
+      "company": "Outsourced Pro Global",
+      "location": "Philippines",
+      "pay": "PHP 100,000/mo",
+      "posted_at": "2026-12-07T20:44:02+00:00",
+      "url": "https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
+      "tags": [],
+      "summary": "Benefits:• Service Fee: ₱100,000 PHP per month (depending on experience) • Location: Remote – Philippines • Job Type: Full Time | Day Shift (Sydney, Australia Time Zone) • 28 days of paid time off…"
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil",
       "title": "Senior Software Engineer (Brazil)",
@@ -1706,23 +1723,6 @@
       "level": "Senior",
       "tags": [],
       "summary": "About Sharesource: We are a BCorp company whose purpose is to democratise opportunities for individuals from developing countries."
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/talkspace-senior-ai-engineer",
-      "title": "Senior AI Engineer",
-      "company": "Talkspace",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-11-27T06:02:21+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/talkspace-senior-ai-engineer",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "At Talkspace, we are committed to fostering a diverse, equitable, inclusive, and belonging-centered workplace where everyone can thrive while making a difference in mental health. Want to help over…"
     }
   ],
   "seen": {
@@ -1737,6 +1737,7 @@
     "himalayas:https://himalayas.app/companies/micro1/jobs/senior-software-engineer-320247539": "2026-12-04T02:07:28.846682+00:00",
     "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineer-web-marketing-4311641571": "2026-12-05T02:07:26.030585+00:00",
     "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineering-expert": "2026-12-03T23:07:27.498274+00:00",
+    "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph": "2026-12-07T23:07:26.550842+00:00",
     "himalayas:https://himalayas.app/companies/spreetail-inc/jobs/senior-data-analyst-transportation": "2026-12-04T11:07:28.885180+00:00",
     "himalayas:https://himalayas.app/companies/supportninja/jobs/data-analyst": "2026-12-04T23:07:27.710106+00:00",
     "himalayas:https://himalayas.app/companies/thakral-one/jobs/senior-azure-cloud-engineer": "2026-12-03T23:07:27.498274+00:00",
@@ -1826,6 +1827,7 @@
     "micro1|software engineer web marketing": "2026-12-05T02:07:26.030585+00:00",
     "micro1|software engineering expert": "2026-12-03T23:07:27.498274+00:00",
     "motive|data analyst ii": "2026-12-06T13:07:34.808923+00:00",
+    "outsourced pro global|paid media and marketing data analyst ph": "2026-12-07T23:07:26.550842+00:00",
     "ping identity|staff software engineer machine learning": "2026-12-05T19:07:28.711727+00:00",
     "pinterest|data science manager ii content": "2026-12-04T06:07:28.357707+00:00",
     "pinterest|data science manager ii search quality intelligence": "2026-12-04T06:07:28.357707+00:00",
