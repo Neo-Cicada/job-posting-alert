@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 567,
-    "jsearch": 566,
-    "linkedin": 567
+    "indeed": 568,
+    "jsearch": 567,
+    "linkedin": 568
   },
   "last_fetch": {
-    "himalayas": "2026-12-08T14:07:29.241554+00:00",
+    "himalayas": "2026-12-08T17:07:29.056230+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-08T15:07:26.840235+00:00",
+    "jobicy": "2026-12-08T17:07:29.056230+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-08T16:07:28.454496+00:00",
-    "weworkremotely": "2026-12-08T16:07:28.454496+00:00"
+    "remoteok": "2026-12-08T17:07:29.056230+00:00",
+    "weworkremotely": "2026-12-08T17:07:29.056230+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "jobicy:168071",
+      "title": "AI Engineer — FFG AI Fellowship (Part-Time, Founding Cohort)",
+      "company": "Foundry for Good",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-12-08T12:19:34+00:00",
+      "url": "https://jobicy.com/jobs/168071-ai-engineer-ffg-ai-fellowship-part-time-founding-cohort",
+      "source": "Jobicy",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Part-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "Be Part of a Mission-Driven Team At Foundry for Good, we don’t just build businesses—we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and…"
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-colombia",
       "title": "Senior Software Engineer (Colombia)",
@@ -1706,23 +1723,6 @@
       "level": null,
       "tags": [],
       "summary": "Hi, I'm Paul, VP of Engineering at Customer.io. We're looking for a staff engineer to set technical direction for the systems that move billions of messages a day. This isn't a role about shipping…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-principal-software-engineer-product-engineering",
-      "title": "Principal Software Engineer, Product Engineering",
-      "company": "Dropbox",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-11-27T18:32:08+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-software-engineer-product-engineering",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Role Description As a Principal Engineer at Dropbox, you will own company critical, loosely defined technical problems with multi year impact, operating at the intersection of technology, product…"
     }
   ],
   "seen": {
@@ -1744,6 +1744,7 @@
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241": "2026-12-04T20:07:34.252219+00:00",
     "jobicy:167731": "2026-12-06T13:07:34.808923+00:00",
     "jobicy:167820": "2026-12-07T08:54:02.567819+00:00",
+    "jobicy:168071": "2026-12-08T17:07:29.056230+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering": "2026-12-08T06:07:25.902485+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference": "2026-12-04T06:07:28.357707+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-payments": "2026-12-04T19:07:26.861245+00:00",
@@ -1808,6 +1809,7 @@
     "doximity|senior software engineer": "2026-12-03T06:07:28.330920+00:00",
     "dropbox|senior atlassian cloud engineer jira service management": "2026-12-06T19:07:27.203513+00:00",
     "fivetran|principal software engineer": "2026-12-03T19:07:27.768695+00:00",
+    "foundry for good|ai engineer ffg ai fellowship part time founding cohort": "2026-12-08T17:07:29.056230+00:00",
     "foundry for good|software engineer software developer": "2026-12-07T08:54:02.567819+00:00",
     "keeper security|senior frontend software engineer web vault": "2026-12-07T06:07:26.945563+00:00",
     "lifted an upwork company|106 backend software engineer java kotlin aws graphql": "2026-12-04T02:07:28.846682+00:00",
