@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 557,
-    "jsearch": 556,
-    "linkedin": 557
+    "indeed": 558,
+    "jsearch": 557,
+    "linkedin": 558
   },
   "last_fetch": {
     "himalayas": "2026-12-08T05:07:26.306628+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-08T05:07:26.306628+00:00",
+    "jobicy": "2026-12-08T07:07:26.907350+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-08T06:07:25.902485+00:00",
-    "weworkremotely": "2026-12-08T06:07:25.902485+00:00"
+    "remoteok": "2026-12-08T07:07:26.907350+00:00",
+    "weworkremotely": "2026-12-08T07:07:26.907350+00:00"
   },
   "pending": [],
   "recent": [
@@ -1093,7 +1093,7 @@
       "work_setup": "Remote",
       "level": null,
       "tags": [],
-      "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By…"
+      "summary": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert-ai-trainer",
@@ -1748,8 +1748,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering": "2026-12-08T06:07:25.902485+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference": "2026-12-04T06:07:28.357707+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-payments": "2026-12-04T19:07:26.861245+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web": "2026-12-01T06:07:27.134252+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web": "2026-12-01T06:07:27.134252+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech": "2026-12-07T19:07:28.256091+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer": "2026-12-02T19:07:31.386495+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/carrot-software-engineer": "2026-12-02T19:07:31.386495+00:00",
@@ -1759,10 +1757,8 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management": "2026-12-06T19:07:27.203513+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer": "2026-12-03T19:07:27.768695+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault": "2026-12-07T06:07:26.945563+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering": "2026-12-01T06:07:27.134252+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-infrastructure": "2026-12-01T19:07:27.646253+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security": "2026-12-01T19:07:27.646253+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-data-analyst-reconciliation": "2026-12-01T06:07:27.134252+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences": "2026-12-07T19:07:28.256091+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-cards": "2026-12-07T19:07:28.256091+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments": "2026-12-08T06:07:25.902485+00:00",
@@ -1803,8 +1799,6 @@
     "affirm|manager software engineering": "2026-12-08T06:07:25.902485+00:00",
     "airbnb|manager data science marketplace intelligence forecasting inference": "2026-12-04T06:07:28.357707+00:00",
     "airbnb|senior software engineer payments": "2026-12-04T19:07:26.861245+00:00",
-    "airbnb|software engineer passport commerce web": "2026-12-01T06:07:27.134252+00:00",
-    "airbnb|software engineer profile community web": "2026-12-01T06:07:27.134252+00:00",
     "alignerr|software engineer": "2026-12-04T02:07:28.846682+00:00",
     "anthropic|senior software engineer legal tech": "2026-12-07T19:07:28.256091+00:00",
     "beyondtrust|sr software engineer": "2026-12-02T19:07:31.386495+00:00",
@@ -1818,14 +1812,12 @@
     "foundry for good|software engineer software developer": "2026-12-07T08:54:02.567819+00:00",
     "keeper security|senior frontend software engineer web vault": "2026-12-07T06:07:26.945563+00:00",
     "lifted an upwork company|106 backend software engineer java kotlin aws graphql": "2026-12-04T02:07:28.846682+00:00",
-    "maven clinic|staff software engineer backend engineering": "2026-12-01T06:07:27.134252+00:00",
     "maven clinic|staff software engineer infrastructure": "2026-12-01T19:07:27.646253+00:00",
     "maven clinic|staff software engineer product security": "2026-12-01T19:07:27.646253+00:00",
     "mercor|data analyst insights specialist": "2026-12-01T14:07:27.372290+00:00",
     "mercor|data science evaluator expert ai trainer": "2026-12-02T08:07:38.374553+00:00",
     "mercor|eviews specialist data analyst ai trainer": "2026-12-02T02:07:28.658791+00:00",
     "mercor|originpro expert data analyst": "2026-12-02T02:07:28.658791+00:00",
-    "mercury|senior data analyst reconciliation": "2026-12-01T06:07:27.134252+00:00",
     "mercury|senior software engineer ai experiences": "2026-12-07T19:07:28.256091+00:00",
     "mercury|senior software engineer cards": "2026-12-07T19:07:28.256091+00:00",
     "mercury|senior software engineer investments": "2026-12-08T06:07:25.902485+00:00",
