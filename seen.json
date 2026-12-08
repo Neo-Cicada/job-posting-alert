@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 570,
-    "jsearch": 569,
-    "linkedin": 570
+    "indeed": 571,
+    "jsearch": 570,
+    "linkedin": 571
   },
   "last_fetch": {
     "himalayas": "2026-12-08T17:07:29.056230+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-08T19:00:01.394507+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-08T19:00:01.394507+00:00",
-    "weworkremotely": "2026-12-08T19:00:01.394507+00:00"
+    "remoteok": "2026-12-08T19:07:28.398503+00:00",
+    "weworkremotely": "2026-12-08T19:07:28.398503+00:00"
   },
   "pending": [],
   "recent": [
@@ -1753,14 +1753,11 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech": "2026-12-07T19:07:28.256091+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer": "2026-12-02T19:07:31.386495+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/carrot-software-engineer": "2026-12-02T19:07:31.386495+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability": "2026-12-01T19:07:27.646253+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d": "2026-12-02T06:07:27.347083+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer": "2026-12-03T06:07:28.330920+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management": "2026-12-06T19:07:27.203513+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer": "2026-12-03T19:07:27.768695+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault": "2026-12-07T06:07:26.945563+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-infrastructure": "2026-12-01T19:07:27.646253+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security": "2026-12-01T19:07:27.646253+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences": "2026-12-07T19:07:28.256091+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-cards": "2026-12-07T19:07:28.256091+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments": "2026-12-08T06:07:25.902485+00:00",
@@ -1810,7 +1807,6 @@
     "beyondtrust|sr software engineer": "2026-12-02T19:07:31.386495+00:00",
     "carrot|software engineer": "2026-12-02T19:07:31.386495+00:00",
     "citadel|logistics data analyst": "2026-12-04T11:07:28.885180+00:00",
-    "clover health|senior software engineer interoperability": "2026-12-01T19:07:27.646253+00:00",
     "clover health|senior software engineer r d": "2026-12-02T06:07:27.347083+00:00",
     "doximity|senior software engineer": "2026-12-03T06:07:28.330920+00:00",
     "dropbox|senior atlassian cloud engineer jira service management": "2026-12-06T19:07:27.203513+00:00",
@@ -1819,8 +1815,6 @@
     "foundry for good|software engineer software developer": "2026-12-07T08:54:02.567819+00:00",
     "keeper security|senior frontend software engineer web vault": "2026-12-07T06:07:26.945563+00:00",
     "lifted an upwork company|106 backend software engineer java kotlin aws graphql": "2026-12-04T02:07:28.846682+00:00",
-    "maven clinic|staff software engineer infrastructure": "2026-12-01T19:07:27.646253+00:00",
-    "maven clinic|staff software engineer product security": "2026-12-01T19:07:27.646253+00:00",
     "mercor|data science evaluator expert ai trainer": "2026-12-02T08:07:38.374553+00:00",
     "mercor|eviews specialist data analyst ai trainer": "2026-12-02T02:07:28.658791+00:00",
     "mercor|originpro expert data analyst": "2026-12-02T02:07:28.658791+00:00",
