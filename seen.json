@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 577,
-    "jsearch": 576,
-    "linkedin": 577
+    "indeed": 578,
+    "jsearch": 577,
+    "linkedin": 578
   },
   "last_fetch": {
-    "himalayas": "2026-12-08T23:07:27.047939+00:00",
+    "himalayas": "2026-12-09T02:07:37.239996+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-09T01:07:27.207540+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-09T01:07:27.207540+00:00",
-    "weworkremotely": "2026-12-09T01:07:27.207540+00:00"
+    "remoteok": "2026-12-09T02:07:37.239996+00:00",
+    "weworkremotely": "2026-12-09T02:07:37.239996+00:00"
   },
   "pending": [],
   "recent": [
@@ -1730,8 +1730,6 @@
     "himalayas:https://himalayas.app/companies/citadel/jobs/logistics-data-analyst": "2026-12-04T11:07:28.885180+00:00",
     "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/106-backend-software-engineer-java-kotlin-aws-graphql-540743127": "2026-12-04T02:07:28.846682+00:00",
     "himalayas:https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert-ai-trainer": "2026-12-02T08:07:38.374553+00:00",
-    "himalayas:https://himalayas.app/companies/mercor/jobs/eviews-specialist-data-analyst-ai-trainer": "2026-12-02T02:07:28.658791+00:00",
-    "himalayas:https://himalayas.app/companies/mercor/jobs/originpro-expert-data-analyst": "2026-12-02T02:07:28.658791+00:00",
     "himalayas:https://himalayas.app/companies/micro1/jobs/senior-software-engineer-320247539": "2026-12-04T02:07:28.846682+00:00",
     "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineer-web-marketing-4311641571": "2026-12-05T02:07:26.030585+00:00",
     "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineering-expert": "2026-12-03T23:07:27.498274+00:00",
@@ -1816,8 +1814,6 @@
     "keeper security|senior frontend software engineer web vault": "2026-12-07T06:07:26.945563+00:00",
     "lifted an upwork company|106 backend software engineer java kotlin aws graphql": "2026-12-04T02:07:28.846682+00:00",
     "mercor|data science evaluator expert ai trainer": "2026-12-02T08:07:38.374553+00:00",
-    "mercor|eviews specialist data analyst ai trainer": "2026-12-02T02:07:28.658791+00:00",
-    "mercor|originpro expert data analyst": "2026-12-02T02:07:28.658791+00:00",
     "mercury|senior software engineer ai experiences": "2026-12-07T19:07:28.256091+00:00",
     "mercury|senior software engineer cards": "2026-12-07T19:07:28.256091+00:00",
     "mercury|senior software engineer investments": "2026-12-08T06:07:25.902485+00:00",
