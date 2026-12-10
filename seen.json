@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 619,
-    "jsearch": 618,
-    "linkedin": 619
+    "indeed": 620,
+    "jsearch": 619,
+    "linkedin": 620
   },
   "last_fetch": {
     "himalayas": "2026-12-10T18:07:27.241889+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-10T18:07:27.241889+00:00",
+    "jobicy": "2026-12-10T20:07:27.701955+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-10T19:07:26.753649+00:00",
-    "weworkremotely": "2026-12-10T19:07:26.753649+00:00"
+    "remoteok": "2026-12-10T20:07:27.701955+00:00",
+    "weworkremotely": "2026-12-10T20:07:27.701955+00:00"
   },
   "pending": [],
   "recent": [
@@ -1754,7 +1754,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech": "2026-12-07T19:07:28.256091+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management": "2026-12-06T19:07:27.203513+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer": "2026-12-10T19:07:26.753649+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer": "2026-12-03T19:07:27.768695+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault": "2026-12-07T06:07:26.945563+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences": "2026-12-07T19:07:28.256091+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-cards": "2026-12-07T19:07:28.256091+00:00",
@@ -1775,7 +1774,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-ads-agent-infra": "2026-12-09T19:07:26.982832+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion": "2026-12-10T19:07:26.753649+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering": "2026-12-04T19:07:26.861245+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering": "2026-12-03T19:07:27.768695+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering": "2026-12-07T06:07:26.945563+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/samsara-director-gtm-ai-engineering": "2026-12-05T19:07:28.711727+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-argentina": "2026-12-04T06:07:28.357707+00:00",
@@ -1818,7 +1816,6 @@
     "citadel|logistics data analyst": "2026-12-04T11:07:28.885180+00:00",
     "dropbox|senior atlassian cloud engineer jira service management": "2026-12-06T19:07:27.203513+00:00",
     "dropbox|senior backend product software engineer": "2026-12-10T19:07:26.753649+00:00",
-    "fivetran|principal software engineer": "2026-12-03T19:07:27.768695+00:00",
     "foundry for good|ai engineer ffg ai fellowship part time founding cohort": "2026-12-08T17:07:29.056230+00:00",
     "foundry for good|software engineer software developer": "2026-12-07T08:54:02.567819+00:00",
     "keeper security|senior frontend software engineer web vault": "2026-12-07T06:07:26.945563+00:00",
@@ -1847,7 +1844,6 @@
     "pinterest|staff software engineer ads agent infra": "2026-12-09T19:07:26.982832+00:00",
     "pinterest|staff software engineer app promotion": "2026-12-10T19:07:26.753649+00:00",
     "reddit|front end software engineer consumer engineering": "2026-12-04T19:07:26.861245+00:00",
-    "reddit|senior android software engineer consumer engineering": "2026-12-03T19:07:27.768695+00:00",
     "reddit|senior frontend software engineer consumer engineering": "2026-12-07T06:07:26.945563+00:00",
     "samsara|director gtm ai engineering": "2026-12-05T19:07:28.711727+00:00",
     "sezzle|junior software engineer argentina": "2026-12-04T06:07:28.357707+00:00",
