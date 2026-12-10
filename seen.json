@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 618,
-    "jsearch": 617,
-    "linkedin": 618
+    "indeed": 619,
+    "jsearch": 618,
+    "linkedin": 619
   },
   "last_fetch": {
     "himalayas": "2026-12-10T18:07:27.241889+00:00",
@@ -15,11 +15,45 @@
     "jobicy": "2026-12-10T18:07:27.241889+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-10T18:07:27.241889+00:00",
-    "weworkremotely": "2026-12-10T18:07:27.241889+00:00"
+    "remoteok": "2026-12-10T19:07:26.753649+00:00",
+    "weworkremotely": "2026-12-10T19:07:26.753649+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer",
+      "title": "Senior Backend Product Software Engineer",
+      "company": "Dropbox",
+      "location": "Anywhere in the World",
+      "pay": null,
+      "posted_at": "2026-12-10T18:32:28+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "source": "We Work Remotely",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Headquarters: Remote - Poland Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will…"
+    },
+    {
+      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion",
+      "title": "Staff Software Engineer, App Promotion",
+      "company": "Pinterest",
+      "location": "Anywhere in the World",
+      "pay": null,
+      "posted_at": "2026-12-10T18:31:24+00:00",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "source": "We Work Remotely",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Headquarters: San Francisco, CA, US; Seattle, WA, US; Remote, CA, WA, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new…"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/tensorpass/jobs/ai-engineer",
       "title": "AI Engineer",
@@ -1689,40 +1723,6 @@
       "level": null,
       "tags": [],
       "summary": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300…"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert",
-      "title": "Data Science Evaluator - Expert",
-      "company": "Mercor",
-      "location": "Philippines, Albania, Algeria (+104 others)",
-      "pay": "USD 100–150/hr",
-      "posted_at": "2026-12-01T03:29:43+00:00",
-      "url": "https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Contract",
-      "work_setup": "Remote",
-      "level": "Senior",
-      "tags": [],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs."
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml",
-      "title": "Staff Software Engineer, AI/ML",
-      "company": "Maven Clinic",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-11-30T18:33:31+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300…"
     }
   ],
   "seen": {
@@ -1753,6 +1753,7 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-payments": "2026-12-04T19:07:26.861245+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech": "2026-12-07T19:07:28.256091+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management": "2026-12-06T19:07:27.203513+00:00",
+    "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer": "2026-12-10T19:07:26.753649+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer": "2026-12-03T19:07:27.768695+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault": "2026-12-07T06:07:26.945563+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences": "2026-12-07T19:07:28.256091+00:00",
@@ -1772,6 +1773,7 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform": "2026-12-05T19:07:28.711727+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-security-software-engineer-detection-response": "2026-12-09T19:07:26.982832+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-ads-agent-infra": "2026-12-09T19:07:26.982832+00:00",
+    "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion": "2026-12-10T19:07:26.753649+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering": "2026-12-04T19:07:26.861245+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering": "2026-12-03T19:07:27.768695+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering": "2026-12-07T06:07:26.945563+00:00",
@@ -1815,6 +1817,7 @@
     "anthropic|senior software engineer legal tech": "2026-12-07T19:07:28.256091+00:00",
     "citadel|logistics data analyst": "2026-12-04T11:07:28.885180+00:00",
     "dropbox|senior atlassian cloud engineer jira service management": "2026-12-06T19:07:27.203513+00:00",
+    "dropbox|senior backend product software engineer": "2026-12-10T19:07:26.753649+00:00",
     "fivetran|principal software engineer": "2026-12-03T19:07:27.768695+00:00",
     "foundry for good|ai engineer ffg ai fellowship part time founding cohort": "2026-12-08T17:07:29.056230+00:00",
     "foundry for good|software engineer software developer": "2026-12-07T08:54:02.567819+00:00",
@@ -1842,6 +1845,7 @@
     "pinterest|sr staff software engineer notifications growth platform": "2026-12-05T19:07:28.711727+00:00",
     "pinterest|staff security software engineer detection response": "2026-12-09T19:07:26.982832+00:00",
     "pinterest|staff software engineer ads agent infra": "2026-12-09T19:07:26.982832+00:00",
+    "pinterest|staff software engineer app promotion": "2026-12-10T19:07:26.753649+00:00",
     "reddit|front end software engineer consumer engineering": "2026-12-04T19:07:26.861245+00:00",
     "reddit|senior android software engineer consumer engineering": "2026-12-03T19:07:27.768695+00:00",
     "reddit|senior frontend software engineer consumer engineering": "2026-12-07T06:07:26.945563+00:00",
