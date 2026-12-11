@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 648,
-    "jsearch": 647,
-    "linkedin": 648
+    "indeed": 649,
+    "jsearch": 648,
+    "linkedin": 649
   },
   "last_fetch": {
     "himalayas": "2026-12-11T21:07:28.168109+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-11T22:07:27.173728+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-11T22:07:27.173728+00:00",
-    "weworkremotely": "2026-12-11T22:07:27.173728+00:00"
+    "remoteok": "2026-12-11T23:07:28.202721+00:00",
+    "weworkremotely": "2026-12-11T23:07:28.202721+00:00"
   },
   "pending": [],
   "recent": [
@@ -1728,7 +1728,6 @@
   "seen": {
     "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineer-web-marketing-4311641571": "2026-12-05T02:07:26.030585+00:00",
     "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph": "2026-12-07T23:07:26.550842+00:00",
-    "himalayas:https://himalayas.app/companies/supportninja/jobs/data-analyst": "2026-12-04T23:07:27.710106+00:00",
     "himalayas:https://himalayas.app/companies/tensorpass/jobs/ai-engineer": "2026-12-10T03:07:25.604612+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955": "2026-12-05T23:07:28.121550+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902": "2026-12-05T02:07:26.030585+00:00",
@@ -1833,7 +1832,6 @@
     "sezzle|senior software engineer security platform": "2026-12-09T06:07:29.472271+00:00",
     "sezzle|senior software engineer with accounting experience": "2026-12-09T19:07:26.982832+00:00",
     "sezzle|senior software engineer with accounting experience argentina": "2026-12-09T19:07:26.982832+00:00",
-    "supportninja|data analyst": "2026-12-04T23:07:27.710106+00:00",
     "tailscale|security software engineer": "2026-12-09T19:07:26.982832+00:00",
     "tensorpass|ai engineer": "2026-12-10T03:07:25.604612+00:00",
     "twilio|architect software engineering": "2026-12-08T06:07:25.902485+00:00",
