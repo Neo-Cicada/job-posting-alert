@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 646,
-    "jsearch": 645,
-    "linkedin": 646
+    "indeed": 647,
+    "jsearch": 646,
+    "linkedin": 647
   },
   "last_fetch": {
-    "himalayas": "2026-12-11T18:07:29.727437+00:00",
+    "himalayas": "2026-12-11T21:07:28.168109+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-11T20:07:28.267666+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-11T20:07:28.267666+00:00",
-    "weworkremotely": "2026-12-11T20:07:28.267666+00:00"
+    "remoteok": "2026-12-11T21:07:28.168109+00:00",
+    "weworkremotely": "2026-12-11T21:07:28.168109+00:00"
   },
   "pending": [],
   "recent": [
@@ -1732,7 +1732,6 @@
     "himalayas:https://himalayas.app/companies/tensorpass/jobs/ai-engineer": "2026-12-10T03:07:25.604612+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955": "2026-12-05T23:07:28.121550+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902": "2026-12-05T02:07:26.030585+00:00",
-    "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241": "2026-12-04T20:07:34.252219+00:00",
     "jobicy:167731": "2026-12-06T13:07:34.808923+00:00",
     "jobicy:167820": "2026-12-07T08:54:02.567819+00:00",
     "jobicy:168071": "2026-12-08T17:07:29.056230+00:00",
@@ -1846,7 +1845,6 @@
     "upstart|senior software engineer marketplace optimization": "2026-12-09T19:07:26.982832+00:00",
     "upstart|senior software engineer privacy": "2026-12-09T19:07:26.982832+00:00",
     "xperteez technology|senior software engineer remote contract": "2026-12-05T23:07:28.121550+00:00",
-    "xperteez technology|sr full stack software engineer remote contract": "2026-12-04T20:07:34.252219+00:00",
     "zoominfo technologies llc|principal software engineer applied ai": "2026-12-05T06:07:27.477096+00:00"
   }
 }
