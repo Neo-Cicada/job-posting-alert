@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 641,
-    "jsearch": 640,
-    "linkedin": 641
+    "indeed": 642,
+    "jsearch": 641,
+    "linkedin": 642
   },
   "last_fetch": {
     "himalayas": "2026-12-11T15:07:28.578812+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-11T14:07:30.253761+00:00",
+    "jobicy": "2026-12-11T16:07:32.978549+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-11T15:43:15.673322+00:00",
-    "weworkremotely": "2026-12-11T15:43:15.673322+00:00"
+    "remoteok": "2026-12-11T16:07:32.978549+00:00",
+    "weworkremotely": "2026-12-11T16:07:32.978549+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "jobicy:168504",
+      "title": "Software Engineer",
+      "company": "Carrot",
+      "location": "Anywhere",
+      "pay": "USD 98,000–120,000/yr",
+      "posted_at": "2026-12-11T12:45:46+00:00",
+      "url": "https://jobicy.com/jobs/168504-software-engineer-19",
+      "source": "Jobicy",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each…"
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer",
       "title": "Senior Backend Product Software Engineer",
@@ -1706,23 +1723,6 @@
       "level": null,
       "tags": [],
       "summary": "Mercury is building a complete finance stack for startups. We work hard to create the easiest and safest banking experience possible to simplify entrepreneurs' and business owners' financial lives.…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering",
-      "title": "Staff Software Engineer, Backend Engineering",
-      "company": "Maven Clinic",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-12-01T06:02:12+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300…"
     }
   ],
   "seen": {
@@ -1736,6 +1736,7 @@
     "jobicy:167731": "2026-12-06T13:07:34.808923+00:00",
     "jobicy:167820": "2026-12-07T08:54:02.567819+00:00",
     "jobicy:168071": "2026-12-08T17:07:29.056230+00:00",
+    "jobicy:168504": "2026-12-11T16:07:32.978549+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering": "2026-12-08T06:07:25.902485+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-capacity-modeling": "2026-12-08T19:00:01.394507+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-code-standards": "2026-12-08T19:00:01.394507+00:00",
@@ -1799,6 +1800,7 @@
     "affirm|manager software engineering marketplace performance": "2026-12-09T19:07:26.982832+00:00",
     "airbnb|senior software engineer payments": "2026-12-04T19:07:26.861245+00:00",
     "anthropic|senior software engineer legal tech": "2026-12-07T19:07:28.256091+00:00",
+    "carrot|software engineer": "2026-12-11T16:07:32.978549+00:00",
     "dropbox|senior atlassian cloud engineer jira service management": "2026-12-06T19:07:27.203513+00:00",
     "dropbox|senior backend product software engineer": "2026-12-10T19:07:26.753649+00:00",
     "foundry for good|ai engineer ffg ai fellowship part time founding cohort": "2026-12-08T17:07:29.056230+00:00",
