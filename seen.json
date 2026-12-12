@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 652,
-    "jsearch": 651,
-    "linkedin": 652
+    "indeed": 653,
+    "jsearch": 652,
+    "linkedin": 653
   },
   "last_fetch": {
-    "himalayas": "2026-12-12T00:07:26.905831+00:00",
+    "himalayas": "2026-12-12T03:07:28.226324+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-12T02:07:27.845615+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-12T02:07:27.845615+00:00",
-    "weworkremotely": "2026-12-12T02:07:27.845615+00:00"
+    "remoteok": "2026-12-12T03:07:28.226324+00:00",
+    "weworkremotely": "2026-12-12T03:07:28.226324+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/helpware/jobs/senior-ai-software-engineer",
+      "title": "Senior AI Software Engineer",
+      "company": "Helpware",
+      "location": "Philippines, Mexico, Poland (+2 others)",
+      "pay": null,
+      "posted_at": "2026-12-11T23:48:49+00:00",
+      "url": "https://himalayas.app/companies/helpware/jobs/senior-ai-software-engineer?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Part-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "The Operating System for Law. A sovereign intelligence layer for legal work."
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
       "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
@@ -1706,26 +1723,10 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs."
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web",
-      "title": "Software Engineer, Profile & Community, Web",
-      "company": "Airbnb",
-      "location": "Anywhere in the World, United States of America",
-      "pay": null,
-      "posted_at": "2026-12-01T06:02:37+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every…"
     }
   ],
   "seen": {
+    "himalayas:https://himalayas.app/companies/helpware/jobs/senior-ai-software-engineer": "2026-12-12T03:07:28.226324+00:00",
     "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph": "2026-12-07T23:07:26.550842+00:00",
     "himalayas:https://himalayas.app/companies/tensorpass/jobs/ai-engineer": "2026-12-10T03:07:25.604612+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955": "2026-12-05T23:07:28.121550+00:00",
@@ -1798,6 +1799,7 @@
     "foundry for good|ai engineer ffg ai fellowship part time founding cohort": "2026-12-08T17:07:29.056230+00:00",
     "foundry for good|software engineer software developer": "2026-12-07T08:54:02.567819+00:00",
     "gitlab|fullstack engineer typescript ai engineering duo client sdk": "2026-12-11T19:07:27.565973+00:00",
+    "helpware|senior ai software engineer": "2026-12-12T03:07:28.226324+00:00",
     "keeper security|senior frontend software engineer web vault": "2026-12-07T06:07:26.945563+00:00",
     "mercury|senior software engineer ai experiences": "2026-12-07T19:07:28.256091+00:00",
     "mercury|senior software engineer cards": "2026-12-07T19:07:28.256091+00:00",
