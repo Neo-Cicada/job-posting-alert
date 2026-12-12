@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 665,
-    "jsearch": 664,
-    "linkedin": 665
+    "indeed": 666,
+    "jsearch": 665,
+    "linkedin": 666
   },
   "last_fetch": {
-    "himalayas": "2026-12-12T12:07:27.551057+00:00",
+    "himalayas": "2026-12-12T15:07:26.249408+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-12T14:07:26.973667+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-12T14:07:26.973667+00:00",
-    "weworkremotely": "2026-12-12T14:07:26.973667+00:00"
+    "remoteok": "2026-12-12T15:07:26.249408+00:00",
+    "weworkremotely": "2026-12-12T15:07:26.249408+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/cloudpso-inc/jobs/sr-cloud-engineer-remote-philippines",
+      "title": "Sr. Cloud Engineer (Remote – Philippines)",
+      "company": "CloudPSO Inc",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-12-12T11:55:32+00:00",
+      "url": "https://himalayas.app/companies/cloudpso-inc/jobs/sr-cloud-engineer-remote-philippines?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "This is a remote position. We are seeking an experienced Cloud Engineer to design, implement, maintain, and optimize enterprise-class virtualization, compute, storage, backup, and disaster recovery…"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/helpware/jobs/senior-ai-software-engineer",
       "title": "Senior AI Software Engineer",
@@ -1706,26 +1723,10 @@
       "level": null,
       "tags": [],
       "summary": "Clover is reinventing health insurance by working to keep people healthier. We value diversity — in backgrounds and in experiences. Healthcare is a universal concern, and we need people from all…"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/data-analyst-insights-specialist-700183871",
-      "title": "Data Analyst - Insights Specialist",
-      "company": "Mercor",
-      "location": "Philippines, Albania, Algeria (+104 others)",
-      "pay": "USD 80–160/hr",
-      "posted_at": "2026-12-01T10:42:12+00:00",
-      "url": "https://himalayas.app/companies/mercor/jobs/data-analyst-insights-specialist-700183871?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Contract",
-      "work_setup": "Remote",
-      "level": "Mid-level",
-      "tags": [],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs."
     }
   ],
   "seen": {
+    "himalayas:https://himalayas.app/companies/cloudpso-inc/jobs/sr-cloud-engineer-remote-philippines": "2026-12-12T15:07:26.249408+00:00",
     "himalayas:https://himalayas.app/companies/helpware/jobs/senior-ai-software-engineer": "2026-12-12T03:07:28.226324+00:00",
     "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph": "2026-12-07T23:07:26.550842+00:00",
     "himalayas:https://himalayas.app/companies/tensorpass/jobs/ai-engineer": "2026-12-10T03:07:25.604612+00:00",
@@ -1790,6 +1791,7 @@
     "affirm|manager software engineering marketplace performance": "2026-12-09T19:07:26.982832+00:00",
     "anthropic|senior software engineer legal tech": "2026-12-07T19:07:28.256091+00:00",
     "carrot|software engineer": "2026-12-11T16:07:32.978549+00:00",
+    "cloudpso inc|sr cloud engineer remote philippines": "2026-12-12T15:07:26.249408+00:00",
     "dropbox|senior atlassian cloud engineer jira service management": "2026-12-06T19:07:27.203513+00:00",
     "dropbox|senior backend product software engineer": "2026-12-10T19:07:26.753649+00:00",
     "foundry for good|ai engineer ffg ai fellowship part time founding cohort": "2026-12-08T17:07:29.056230+00:00",
