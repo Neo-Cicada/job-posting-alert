@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 671,
-    "jsearch": 670,
-    "linkedin": 671
+    "indeed": 672,
+    "jsearch": 671,
+    "linkedin": 672
   },
   "last_fetch": {
-    "himalayas": "2026-12-12T18:07:29.033247+00:00",
+    "himalayas": "2026-12-12T21:07:37.180738+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-12T20:07:24.100075+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-12T20:07:24.100075+00:00",
-    "weworkremotely": "2026-12-12T20:07:24.100075+00:00"
+    "remoteok": "2026-12-12T21:07:37.180738+00:00",
+    "weworkremotely": "2026-12-12T21:07:37.180738+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/8x8/jobs/net-senior-software-engineer",
+      "title": ".Net Senior Software Engineer",
+      "company": "8x8",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-12-12T18:45:47+00:00",
+      "url": "https://himalayas.app/companies/8x8/jobs/net-senior-software-engineer?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "8x8 connects our customers and teams globally, empowering CX leaders with performance and insights to make smarter decisions, delight customers, and drive lasting business impact."
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge",
       "title": "Staff Software Engineer, Edge",
@@ -1706,26 +1723,10 @@
       "level": "Senior",
       "tags": [],
       "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs."
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/originpro-expert-data-analyst",
-      "title": "OriginPro Expert - Data Analyst",
-      "company": "Mercor",
-      "location": "Philippines, Albania, Algeria (+104 others)",
-      "pay": "USD 45–55/hr",
-      "posted_at": "2026-12-01T23:52:05+00:00",
-      "url": "https://himalayas.app/companies/mercor/jobs/originpro-expert-data-analyst?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Contract",
-      "work_setup": "Remote",
-      "level": "Mid-level",
-      "tags": [],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs."
     }
   ],
   "seen": {
+    "himalayas:https://himalayas.app/companies/8x8/jobs/net-senior-software-engineer": "2026-12-12T21:07:37.180738+00:00",
     "himalayas:https://himalayas.app/companies/cloudpso-inc/jobs/sr-cloud-engineer-remote-philippines": "2026-12-12T15:07:26.249408+00:00",
     "himalayas:https://himalayas.app/companies/helpware/jobs/senior-ai-software-engineer": "2026-12-12T03:07:28.226324+00:00",
     "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph": "2026-12-07T23:07:26.550842+00:00",
@@ -1783,6 +1784,7 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-privacy": "2026-12-09T19:07:26.982832+00:00"
   },
   "sent_posts": {
+    "8x8|net senior software engineer": "2026-12-12T21:07:37.180738+00:00",
     "affirm|manager software engineering": "2026-12-08T06:07:25.902485+00:00",
     "affirm|manager software engineering capacity modeling": "2026-12-08T19:00:01.394507+00:00",
     "affirm|manager software engineering code standards": "2026-12-08T19:00:01.394507+00:00",
