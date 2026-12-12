@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 651,
-    "jsearch": 650,
-    "linkedin": 651
+    "indeed": 652,
+    "jsearch": 651,
+    "linkedin": 652
   },
   "last_fetch": {
     "himalayas": "2026-12-12T00:07:26.905831+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-12T00:07:26.905831+00:00",
+    "jobicy": "2026-12-12T02:07:27.845615+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-12T01:07:27.862679+00:00",
-    "weworkremotely": "2026-12-12T01:07:27.862679+00:00"
+    "remoteok": "2026-12-12T02:07:27.845615+00:00",
+    "weworkremotely": "2026-12-12T02:07:27.845615+00:00"
   },
   "pending": [],
   "recent": [
@@ -1726,11 +1726,9 @@
     }
   ],
   "seen": {
-    "himalayas:https://himalayas.app/companies/micro1/jobs/software-engineer-web-marketing-4311641571": "2026-12-05T02:07:26.030585+00:00",
     "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph": "2026-12-07T23:07:26.550842+00:00",
     "himalayas:https://himalayas.app/companies/tensorpass/jobs/ai-engineer": "2026-12-10T03:07:25.604612+00:00",
     "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955": "2026-12-05T23:07:28.121550+00:00",
-    "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902": "2026-12-05T02:07:26.030585+00:00",
     "jobicy:167731": "2026-12-06T13:07:34.808923+00:00",
     "jobicy:167820": "2026-12-07T08:54:02.567819+00:00",
     "jobicy:168071": "2026-12-08T17:07:29.056230+00:00",
@@ -1808,7 +1806,6 @@
     "mercury|senior software engineer treasury": "2026-12-08T19:00:01.394507+00:00",
     "mercury|software engineer ai experiences": "2026-12-09T06:07:29.472271+00:00",
     "mercury|software engineer product": "2026-12-09T19:07:26.982832+00:00",
-    "micro1|software engineer web marketing": "2026-12-05T02:07:26.030585+00:00",
     "motive|data analyst ii": "2026-12-06T13:07:34.808923+00:00",
     "okta|senior software engineer core service interfaces": "2026-12-11T19:07:27.565973+00:00",
     "outsourced pro global|paid media and marketing data analyst ph": "2026-12-07T23:07:26.550842+00:00",
