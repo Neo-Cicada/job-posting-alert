@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 674,
-    "jsearch": 673,
-    "linkedin": 674
+    "indeed": 675,
+    "jsearch": 674,
+    "linkedin": 675
   },
   "last_fetch": {
-    "himalayas": "2026-12-12T21:07:37.180738+00:00",
+    "himalayas": "2026-12-13T00:07:28.643527+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-12T22:07:26.860000+00:00",
+    "jobicy": "2026-12-13T00:07:28.643527+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-12T23:07:24.186526+00:00",
-    "weworkremotely": "2026-12-12T23:07:24.186526+00:00"
+    "remoteok": "2026-12-13T00:07:28.643527+00:00",
+    "weworkremotely": "2026-12-13T00:07:28.643527+00:00"
   },
   "pending": [],
   "recent": [
@@ -1731,7 +1731,6 @@
     "himalayas:https://himalayas.app/companies/helpware/jobs/senior-ai-software-engineer": "2026-12-12T03:07:28.226324+00:00",
     "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph": "2026-12-07T23:07:26.550842+00:00",
     "himalayas:https://himalayas.app/companies/tensorpass/jobs/ai-engineer": "2026-12-10T03:07:25.604612+00:00",
-    "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955": "2026-12-05T23:07:28.121550+00:00",
     "jobicy:167731": "2026-12-06T13:07:34.808923+00:00",
     "jobicy:167820": "2026-12-07T08:54:02.567819+00:00",
     "jobicy:168071": "2026-12-08T17:07:29.056230+00:00",
@@ -1837,7 +1836,6 @@
     "upstart|senior software engineer lifecycle": "2026-12-09T06:07:29.472271+00:00",
     "upstart|senior software engineer machine learning platform": "2026-12-09T06:07:29.472271+00:00",
     "upstart|senior software engineer marketplace optimization": "2026-12-09T19:07:26.982832+00:00",
-    "upstart|senior software engineer privacy": "2026-12-09T19:07:26.982832+00:00",
-    "xperteez technology|senior software engineer remote contract": "2026-12-05T23:07:28.121550+00:00"
+    "upstart|senior software engineer privacy": "2026-12-09T19:07:26.982832+00:00"
   }
 }
