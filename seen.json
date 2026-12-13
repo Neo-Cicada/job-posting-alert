@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 695,
-    "jsearch": 694,
-    "linkedin": 695
+    "indeed": 696,
+    "jsearch": 695,
+    "linkedin": 696
   },
   "last_fetch": {
     "himalayas": "2026-12-13T18:07:25.690783+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-13T18:07:25.690783+00:00",
+    "jobicy": "2026-12-13T20:07:25.248206+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-13T19:07:26.119873+00:00",
-    "weworkremotely": "2026-12-13T19:07:26.119873+00:00"
+    "remoteok": "2026-12-13T20:07:25.248206+00:00",
+    "weworkremotely": "2026-12-13T20:07:25.248206+00:00"
   },
   "pending": [],
   "recent": [
@@ -1747,7 +1747,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech": "2026-12-07T19:07:28.256091+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment": "2026-12-13T19:07:26.119873+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement": "2026-12-13T19:07:26.119873+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-jira-service-management": "2026-12-06T19:07:27.203513+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer": "2026-12-10T19:07:26.753649+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk": "2026-12-11T19:07:27.565973+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault": "2026-12-07T06:07:26.945563+00:00",
@@ -1806,7 +1805,6 @@
     "clera|ai engineer core product": "2026-12-13T06:07:30.630858+00:00",
     "cloudpso inc|sr cloud engineer remote philippines": "2026-12-12T15:07:26.249408+00:00",
     "dropbox|senior atlassian cloud engineer confluence ai enablement": "2026-12-13T19:07:26.119873+00:00",
-    "dropbox|senior atlassian cloud engineer jira service management": "2026-12-06T19:07:27.203513+00:00",
     "dropbox|senior backend product software engineer": "2026-12-10T19:07:26.753649+00:00",
     "expedock|software engineer": "2026-12-13T12:07:28.314546+00:00",
     "foundry for good|ai engineer ffg ai fellowship part time founding cohort": "2026-12-08T17:07:29.056230+00:00",
