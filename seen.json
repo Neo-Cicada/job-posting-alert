@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 690,
-    "jsearch": 689,
-    "linkedin": 690
+    "indeed": 691,
+    "jsearch": 690,
+    "linkedin": 691
   },
   "last_fetch": {
-    "himalayas": "2026-12-13T12:07:28.314546+00:00",
+    "himalayas": "2026-12-13T15:07:25.944714+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-13T14:07:27.395029+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-13T14:07:27.395029+00:00",
-    "weworkremotely": "2026-12-13T14:07:27.395029+00:00"
+    "remoteok": "2026-12-13T15:07:25.944714+00:00",
+    "weworkremotely": "2026-12-13T15:07:25.944714+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/branders/jobs/senior-full-stack-software-engineer",
+      "title": "Senior Full Stack Software Engineer",
+      "company": "Branders",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-12-13T14:00:20+00:00",
+      "url": "https://himalayas.app/companies/branders/jobs/senior-full-stack-software-engineer?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "Job Summary: The Senior Full-Stack Software Engineer is responsible for designing, developing, and maintaining high-quality, scalable software systems that support business growth."
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/expedock/jobs/software-engineer",
       "title": "Software Engineer",
@@ -1706,27 +1723,11 @@
       "level": null,
       "tags": [],
       "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d",
-      "title": "Senior Software Engineer (R&D)",
-      "company": "Clover Health",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-12-02T06:03:51+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Headquarters: Remote - USA At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&D organization operates with high autonomy…"
     }
   ],
   "seen": {
     "himalayas:https://himalayas.app/companies/8x8/jobs/net-senior-software-engineer": "2026-12-12T21:07:37.180738+00:00",
+    "himalayas:https://himalayas.app/companies/branders/jobs/senior-full-stack-software-engineer": "2026-12-13T15:07:25.944714+00:00",
     "himalayas:https://himalayas.app/companies/clera/jobs/ai-engineer-core-product": "2026-12-13T06:07:30.630858+00:00",
     "himalayas:https://himalayas.app/companies/cloudpso-inc/jobs/sr-cloud-engineer-remote-philippines": "2026-12-12T15:07:26.249408+00:00",
     "himalayas:https://himalayas.app/companies/expedock/jobs/software-engineer": "2026-12-13T12:07:28.314546+00:00",
@@ -1793,6 +1794,7 @@
     "affirm|manager software engineering marketing and privacy engineering": "2026-12-09T19:07:26.982832+00:00",
     "affirm|manager software engineering marketplace performance": "2026-12-09T19:07:26.982832+00:00",
     "anthropic|senior software engineer legal tech": "2026-12-07T19:07:28.256091+00:00",
+    "branders|senior full stack software engineer": "2026-12-13T15:07:25.944714+00:00",
     "carrot|software engineer": "2026-12-11T16:07:32.978549+00:00",
     "clera|ai engineer core product": "2026-12-13T06:07:30.630858+00:00",
     "cloudpso inc|sr cloud engineer remote philippines": "2026-12-12T15:07:26.249408+00:00",
