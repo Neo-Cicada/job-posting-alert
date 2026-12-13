@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 689,
-    "jsearch": 688,
-    "linkedin": 689
+    "indeed": 690,
+    "jsearch": 689,
+    "linkedin": 690
   },
   "last_fetch": {
     "himalayas": "2026-12-13T12:07:28.314546+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-13T12:07:28.314546+00:00",
+    "jobicy": "2026-12-13T14:07:27.395029+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-13T13:07:26.278667+00:00",
-    "weworkremotely": "2026-12-13T13:07:26.278667+00:00"
+    "remoteok": "2026-12-13T14:07:27.395029+00:00",
+    "weworkremotely": "2026-12-13T14:07:27.395029+00:00"
   },
   "pending": [],
   "recent": [
@@ -36,6 +36,23 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "About Expedock We built one platform that pairs human expertise and AI to handle real-world work."
+    },
+    {
+      "id": "jobicy:168723",
+      "title": "Software Engineer - Spark (APAC)",
+      "company": "Supabase",
+      "location": "APAC",
+      "pay": null,
+      "posted_at": "2026-12-13T10:37:21+00:00",
+      "url": "https://jobicy.com/jobs/168723-software-engineer-spark-apac",
+      "source": "Jobicy",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/clera/jobs/ai-engineer-core-product",
@@ -1706,23 +1723,6 @@
       "level": null,
       "tags": [],
       "summary": "Headquarters: Remote - USA At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&D organization operates with high autonomy…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure",
-      "title": "Principal Software Engineer, Infrastructure",
-      "company": "Reddit",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-12-02T06:03:42+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit…"
     }
   ],
   "seen": {
@@ -1733,10 +1733,10 @@
     "himalayas:https://himalayas.app/companies/helpware/jobs/senior-ai-software-engineer": "2026-12-12T03:07:28.226324+00:00",
     "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph": "2026-12-07T23:07:26.550842+00:00",
     "himalayas:https://himalayas.app/companies/tensorpass/jobs/ai-engineer": "2026-12-10T03:07:25.604612+00:00",
-    "jobicy:167731": "2026-12-06T13:07:34.808923+00:00",
     "jobicy:167820": "2026-12-07T08:54:02.567819+00:00",
     "jobicy:168071": "2026-12-08T17:07:29.056230+00:00",
     "jobicy:168504": "2026-12-11T16:07:32.978549+00:00",
+    "jobicy:168723": "2026-12-13T14:07:27.395029+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering": "2026-12-08T06:07:25.902485+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-capacity-modeling": "2026-12-08T19:00:01.394507+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-code-standards": "2026-12-08T19:00:01.394507+00:00",
@@ -1811,7 +1811,6 @@
     "mercury|senior software engineer treasury": "2026-12-08T19:00:01.394507+00:00",
     "mercury|software engineer ai experiences": "2026-12-09T06:07:29.472271+00:00",
     "mercury|software engineer product": "2026-12-09T19:07:26.982832+00:00",
-    "motive|data analyst ii": "2026-12-06T13:07:34.808923+00:00",
     "okta|senior software engineer core service interfaces": "2026-12-11T19:07:27.565973+00:00",
     "okta|staff software engineer ts sci": "2026-12-12T19:07:34.989920+00:00",
     "outsourced pro global|paid media and marketing data analyst ph": "2026-12-07T23:07:26.550842+00:00",
@@ -1831,6 +1830,7 @@
     "sezzle|senior software engineer security platform": "2026-12-09T06:07:29.472271+00:00",
     "sezzle|senior software engineer with accounting experience": "2026-12-09T19:07:26.982832+00:00",
     "sezzle|senior software engineer with accounting experience argentina": "2026-12-09T19:07:26.982832+00:00",
+    "supabase|software engineer spark apac": "2026-12-13T14:07:27.395029+00:00",
     "tailscale|security software engineer": "2026-12-09T19:07:26.982832+00:00",
     "tensorpass|ai engineer": "2026-12-10T03:07:25.604612+00:00",
     "twilio|architect software engineering": "2026-12-08T06:07:25.902485+00:00",
