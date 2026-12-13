@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 687,
-    "jsearch": 686,
-    "linkedin": 687
+    "indeed": 688,
+    "jsearch": 687,
+    "linkedin": 688
   },
   "last_fetch": {
-    "himalayas": "2026-12-13T09:07:24.884154+00:00",
+    "himalayas": "2026-12-13T12:07:28.314546+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-13T10:07:28.371997+00:00",
+    "jobicy": "2026-12-13T12:07:28.314546+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-13T11:07:25.805620+00:00",
-    "weworkremotely": "2026-12-13T11:07:25.805620+00:00"
+    "remoteok": "2026-12-13T12:07:28.314546+00:00",
+    "weworkremotely": "2026-12-13T12:07:28.314546+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/expedock/jobs/software-engineer",
+      "title": "Software Engineer",
+      "company": "Expedock",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-12-13T11:57:28+00:00",
+      "url": "https://himalayas.app/companies/expedock/jobs/software-engineer?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
+      "tags": [],
+      "summary": "About Expedock We built one platform that pairs human expertise and AI to handle real-world work."
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/clera/jobs/ai-engineer-core-product",
       "title": "AI Engineer, Core Product",
@@ -1706,29 +1723,13 @@
       "level": null,
       "tags": [],
       "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible",
-      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
-      "company": "Smartsheet",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-12-02T06:02:44+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams…"
     }
   ],
   "seen": {
     "himalayas:https://himalayas.app/companies/8x8/jobs/net-senior-software-engineer": "2026-12-12T21:07:37.180738+00:00",
     "himalayas:https://himalayas.app/companies/clera/jobs/ai-engineer-core-product": "2026-12-13T06:07:30.630858+00:00",
     "himalayas:https://himalayas.app/companies/cloudpso-inc/jobs/sr-cloud-engineer-remote-philippines": "2026-12-12T15:07:26.249408+00:00",
+    "himalayas:https://himalayas.app/companies/expedock/jobs/software-engineer": "2026-12-13T12:07:28.314546+00:00",
     "himalayas:https://himalayas.app/companies/helpware/jobs/senior-ai-software-engineer": "2026-12-12T03:07:28.226324+00:00",
     "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph": "2026-12-07T23:07:26.550842+00:00",
     "himalayas:https://himalayas.app/companies/tensorpass/jobs/ai-engineer": "2026-12-10T03:07:25.604612+00:00",
@@ -1797,6 +1798,7 @@
     "cloudpso inc|sr cloud engineer remote philippines": "2026-12-12T15:07:26.249408+00:00",
     "dropbox|senior atlassian cloud engineer jira service management": "2026-12-06T19:07:27.203513+00:00",
     "dropbox|senior backend product software engineer": "2026-12-10T19:07:26.753649+00:00",
+    "expedock|software engineer": "2026-12-13T12:07:28.314546+00:00",
     "foundry for good|ai engineer ffg ai fellowship part time founding cohort": "2026-12-08T17:07:29.056230+00:00",
     "foundry for good|software engineer software developer": "2026-12-07T08:54:02.567819+00:00",
     "gitlab|fullstack engineer typescript ai engineering duo client sdk": "2026-12-11T19:07:27.565973+00:00",
