@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 681,
-    "jsearch": 680,
-    "linkedin": 681
+    "indeed": 682,
+    "jsearch": 681,
+    "linkedin": 682
   },
   "last_fetch": {
-    "himalayas": "2026-12-13T03:07:35.440360+00:00",
+    "himalayas": "2026-12-13T06:07:30.630858+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-13T04:07:27.121570+00:00",
+    "jobicy": "2026-12-13T06:07:30.630858+00:00",
     "jsearch": "2026-11-16T16:07:27.038633+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-13T05:07:25.329109+00:00",
-    "weworkremotely": "2026-12-13T05:07:25.329109+00:00"
+    "remoteok": "2026-12-13T06:07:30.630858+00:00",
+    "weworkremotely": "2026-12-13T06:07:30.630858+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/clera/jobs/ai-engineer-core-product",
+      "title": "AI Engineer, Core Product",
+      "company": "Clera",
+      "location": "Worldwide",
+      "pay": null,
+      "posted_at": "2026-12-13T00:41:18+00:00",
+      "url": "https://himalayas.app/companies/clera/jobs/ai-engineer-core-product?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
+      "tags": [],
+      "summary": "About the Role Build and operate production AI features for a recruiting marketplace, working across LLM-powered agents, retrieval and ranking, RAG, and evaluation systems."
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/8x8/jobs/net-senior-software-engineer",
       "title": ".Net Senior Software Engineer",
@@ -1706,27 +1723,11 @@
       "level": null,
       "tags": [],
       "summary": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams…"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert-ai-trainer",
-      "title": "Data Science Evaluator - Expert - AI Trainer",
-      "company": "Mercor",
-      "location": "Philippines, Albania, Algeria (+104 others)",
-      "pay": "USD 100–150/hr",
-      "posted_at": "2026-12-02T03:51:07+00:00",
-      "url": "https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert-ai-trainer?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Contract",
-      "work_setup": "Remote",
-      "level": "Senior",
-      "tags": [],
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs."
     }
   ],
   "seen": {
     "himalayas:https://himalayas.app/companies/8x8/jobs/net-senior-software-engineer": "2026-12-12T21:07:37.180738+00:00",
+    "himalayas:https://himalayas.app/companies/clera/jobs/ai-engineer-core-product": "2026-12-13T06:07:30.630858+00:00",
     "himalayas:https://himalayas.app/companies/cloudpso-inc/jobs/sr-cloud-engineer-remote-philippines": "2026-12-12T15:07:26.249408+00:00",
     "himalayas:https://himalayas.app/companies/helpware/jobs/senior-ai-software-engineer": "2026-12-12T03:07:28.226324+00:00",
     "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph": "2026-12-07T23:07:26.550842+00:00",
@@ -1792,6 +1793,7 @@
     "affirm|manager software engineering marketplace performance": "2026-12-09T19:07:26.982832+00:00",
     "anthropic|senior software engineer legal tech": "2026-12-07T19:07:28.256091+00:00",
     "carrot|software engineer": "2026-12-11T16:07:32.978549+00:00",
+    "clera|ai engineer core product": "2026-12-13T06:07:30.630858+00:00",
     "cloudpso inc|sr cloud engineer remote philippines": "2026-12-12T15:07:26.249408+00:00",
     "dropbox|senior atlassian cloud engineer jira service management": "2026-12-06T19:07:27.203513+00:00",
     "dropbox|senior backend product software engineer": "2026-12-10T19:07:26.753649+00:00",
