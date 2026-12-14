@@ -5,17 +5,17 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 710,
-    "linkedin": 710
+    "indeed": 711,
+    "linkedin": 711
   },
   "last_fetch": {
     "himalayas": "2026-12-14T09:07:29.283776+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-14T08:07:27.813871+00:00",
-    "jsearch": "2026-12-14T09:07:29.283776+00:00",
+    "jobicy": "2026-12-14T10:07:27.968188+00:00",
+    "jsearch": "2026-12-14T10:07:27.968188+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-14T09:07:29.283776+00:00",
-    "weworkremotely": "2026-12-14T09:07:29.283776+00:00"
+    "remoteok": "2026-12-14T10:07:27.968188+00:00",
+    "weworkremotely": "2026-12-14T10:07:27.968188+00:00"
   },
   "pending": [],
   "recent": [
@@ -137,6 +137,23 @@
       "level": null,
       "tags": [],
       "summary": "Our Clients is seeking a Full-Stack Developer in Makati City to build scalable digital solutions from front-end user experiences through back-end logic. You will develop responsive interfaces…"
+    },
+    {
+      "id": "jsearch:d4gYpPtP1mc-4wyTAAAAAA==",
+      "title": "Senior Software Engineer – Vue/Java Cloud, Hybrid",
+      "company": "Esgaia",
+      "location": "Manila, Metro Manila",
+      "pay": null,
+      "posted_at": "2026-12-14T00:00:00+00:00",
+      "url": "https://www.jobleads.com/ph/job/senior-software-engineer-vue-java-cloud-hybrid--manila--e74fad2b152c03f54047dd8d83339e742",
+      "source": "JobLeads via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "Glass Lewis in Manila, Philippines seeks a Senior Software Engineer to design, develop and maintain fast, scalable web applications. The role emphasizes Vue-based front-end work, Java/Spring Boot…"
     },
     {
       "id": "linkedin:4500917697",
@@ -1703,23 +1720,6 @@
         "marketing"
       ],
       "summary": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-data-science-manager-ii-search-quality-intelligence",
-      "title": "Data Science Manager II, Search Quality & Intelligence",
-      "company": "Pinterest",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-12-04T06:03:12+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-data-science-manager-ii-search-quality-intelligence",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on…"
     }
   ],
   "seen": {
@@ -1741,6 +1741,7 @@
     "jsearch:4onBbsHny6HwkUAUAAAAAA==": "2026-12-14T05:07:26.392712+00:00",
     "jsearch:7IdCV_FDS0K6-QUrAAAAAA==": "2026-12-14T07:07:39.161390+00:00",
     "jsearch:MezQgUgHRQsDnpF3AAAAAA==": "2026-12-14T02:07:25.152286+00:00",
+    "jsearch:d4gYpPtP1mc-4wyTAAAAAA==": "2026-12-14T10:07:27.968188+00:00",
     "jsearch:i2y2Lr3hr0Gk6nuzAAAAAA==": "2026-12-14T07:07:39.161390+00:00",
     "jsearch:jFJ3k4j6tPjNpQPcAAAAAA==": "2026-12-14T06:07:27.890465+00:00",
     "jsearch:kgkvKCzAZEy_W0nCAAAAAA==": "2026-12-14T02:07:25.152286+00:00",
@@ -1817,6 +1818,7 @@
     "dropbox|senior atlassian cloud engineer confluence ai enablement": "2026-12-13T19:07:26.119873+00:00",
     "dropbox|senior backend product software engineer": "2026-12-10T19:07:26.753649+00:00",
     "eclaro|software engineer level iii power platform developer": "2026-12-14T08:07:27.813871+00:00",
+    "esgaia|senior software engineer vue java cloud hybrid": "2026-12-14T10:07:27.968188+00:00",
     "etonhouse bhutan|senior software engineer ai platform": "2026-12-14T03:07:26.032218+00:00",
     "expedock|software engineer": "2026-12-13T12:07:28.314546+00:00",
     "external jobs|senior software engineer operations foundations": "2026-12-14T06:07:27.890465+00:00",
