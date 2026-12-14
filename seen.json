@@ -5,17 +5,17 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 713,
-    "linkedin": 713
+    "indeed": 714,
+    "linkedin": 714
   },
   "last_fetch": {
     "himalayas": "2026-12-14T12:07:28.223879+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-14T12:07:28.223879+00:00",
-    "jsearch": "2026-12-14T12:07:28.223879+00:00",
+    "jsearch": "2026-12-14T13:07:27.328033+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-14T12:07:28.223879+00:00",
-    "weworkremotely": "2026-12-14T12:07:28.223879+00:00"
+    "remoteok": "2026-12-14T13:07:27.328033+00:00",
+    "weworkremotely": "2026-12-14T13:07:27.328033+00:00"
   },
   "pending": [],
   "recent": [
@@ -120,6 +120,23 @@
       "level": null,
       "tags": [],
       "summary": "Work with an Australian client and contribute to building reliable, scalable, and innovative software solutions! We are looking for an experienced Solutions Developer to join the development team of…"
+    },
+    {
+      "id": "indeed:3c932c6e457ea8cd",
+      "title": "Staff Data Analyst",
+      "company": "Adahi Tech",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-12-14T03:00:00+00:00",
+      "url": "https://ph.indeed.com/viewjob?jk=3c932c6e457ea8cd",
+      "source": "Indeed via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "Job title: Staff Data Analyst (Remote, PH - Day Shift) Details line: Remote · Philippine business hours · ₱60,000 - ₱100,000/mo Someone hands you a vague business question. You work out what it…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/etonhouse-bhutan/jobs/senior-software-engineer-ai-platform",
@@ -1701,23 +1718,6 @@
       "level": null,
       "tags": [],
       "summary": "Headquarters: San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-colombia",
-      "title": "Junior Software Engineer (Colombia)",
-      "company": "Sezzle",
-      "location": "Anywhere in the World, Colombia",
-      "pay": null,
-      "posted_at": "2026-12-04T18:32:29+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-colombia?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "The salary range for this role is $1,500 - $2,700 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience…"
     }
   ],
   "seen": {
@@ -1731,6 +1731,7 @@
     "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph": "2026-12-07T23:07:26.550842+00:00",
     "himalayas:https://himalayas.app/companies/tensorpass/jobs/ai-engineer": "2026-12-10T03:07:25.604612+00:00",
     "himalayas:https://himalayas.app/companies/wrs-health/jobs/ai-engineer-1311888267": "2026-12-13T21:07:28.168857+00:00",
+    "indeed:3c932c6e457ea8cd": "2026-12-14T13:07:27.328033+00:00",
     "indeed:d9f13aabe63c37a7": "2026-12-14T11:07:26.000166+00:00",
     "jobicy:168071": "2026-12-08T17:07:29.056230+00:00",
     "jobicy:168504": "2026-12-11T16:07:32.978549+00:00",
@@ -1804,6 +1805,7 @@
   },
   "sent_posts": {
     "8x8|net senior software engineer": "2026-12-12T21:07:37.180738+00:00",
+    "adahi tech|staff data analyst": "2026-12-14T13:07:27.328033+00:00",
     "aeven|senior ai engineer python": "2026-12-14T02:07:25.152286+00:00",
     "affirm|manager software engineering": "2026-12-08T06:07:25.902485+00:00",
     "affirm|manager software engineering capacity modeling": "2026-12-08T19:00:01.394507+00:00",
