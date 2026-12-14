@@ -5,17 +5,17 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 718,
-    "linkedin": 718
+    "indeed": 719,
+    "linkedin": 719
   },
   "last_fetch": {
     "himalayas": "2026-12-14T15:07:26.930824+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-14T16:07:26.336706+00:00",
-    "jsearch": "2026-12-14T16:07:26.336706+00:00",
+    "jsearch": "2026-12-14T17:07:26.829985+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-14T16:07:26.336706+00:00",
-    "weworkremotely": "2026-12-14T16:07:26.336706+00:00"
+    "remoteok": "2026-12-14T17:07:26.829985+00:00",
+    "weworkremotely": "2026-12-14T17:07:26.829985+00:00"
   },
   "pending": [],
   "recent": [
@@ -197,7 +197,7 @@
       "pay": null,
       "posted_at": "2026-12-14T01:00:00+00:00",
       "url": "https://jobs.smartrecruiters.com/SGS/744000166835225-data-analyst-admin-clerk-exp-with-hr-profiling-recruitment-sales-data-entry-or-invoicing-",
-      "source": "Smart Recruiters Jobs via JSearch",
+      "source": "SmartRecruiters Job Search via JSearch",
       "remote": false,
       "always_allowed": false,
       "job_type": null,
