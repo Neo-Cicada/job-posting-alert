@@ -5,17 +5,17 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 707,
-    "linkedin": 707
+    "indeed": 708,
+    "linkedin": 708
   },
   "last_fetch": {
     "himalayas": "2026-12-14T06:07:27.890465+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-14T06:07:27.890465+00:00",
-    "jsearch": "2026-12-14T06:07:27.890465+00:00",
+    "jsearch": "2026-12-14T07:07:39.161390+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-14T06:07:27.890465+00:00",
-    "weworkremotely": "2026-12-14T06:07:27.890465+00:00"
+    "remoteok": "2026-12-14T07:07:39.161390+00:00",
+    "weworkremotely": "2026-12-14T07:07:39.161390+00:00"
   },
   "pending": [],
   "recent": [
@@ -35,6 +35,40 @@
       "level": null,
       "tags": [],
       "summary": "About Wolt At Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we're building the…"
+    },
+    {
+      "id": "jsearch:7IdCV_FDS0K6-QUrAAAAAA==",
+      "title": "Software Engineer - Expenses Team",
+      "company": "External Jobs",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-12-14T06:00:00+00:00",
+      "url": "https://directhire.com.ph/jobs/software-engineer-expenses-team-b3254f",
+      "source": "Direct Hire Jobs Philippines via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "Join BLP and help make the world's business processes autonomous! Our agentic platform helps finance and operations teams worldwide remove manual work from their core business processes, so work runs…"
+    },
+    {
+      "id": "jsearch:i2y2Lr3hr0Gk6nuzAAAAAA==",
+      "title": "Java Full Stack Software Engineer | AU Client (Remote)",
+      "company": "STAFF X",
+      "location": "Metro Manila",
+      "pay": null,
+      "posted_at": "2026-12-14T03:00:00+00:00",
+      "url": "https://ph.jobstreet.com/job/96454468",
+      "source": "Jobstreet via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "Work with an Australian client and contribute to building reliable, scalable, and innovative software solutions! We are looking for an experienced Solutions Developer to join the development team of…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/etonhouse-bhutan/jobs/senior-software-engineer-ai-platform",
@@ -1686,40 +1720,6 @@
       "level": null,
       "tags": [],
       "summary": "The salary range for this role is $1,500 - $2,700 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-data-science-manager-ii-content",
-      "title": "Data Science Manager II, Content",
-      "company": "Pinterest",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-12-04T06:03:06+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-data-science-manager-ii-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-argentina",
-      "title": "Junior Software Engineer (Argentina)",
-      "company": "Sezzle",
-      "location": "Anywhere in the World, Argentina",
-      "pay": null,
-      "posted_at": "2026-12-04T06:03:03+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-argentina",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "The salary range for this role is $1,500 - $2,700 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience…"
     }
   ],
   "seen": {
@@ -1740,7 +1740,9 @@
     "jsearch:0TrCRclp97XgvDp3AAAAAA==": "2026-12-14T06:07:27.890465+00:00",
     "jsearch:16p3ptzyw1OZAcm1AAAAAA==": "2026-12-14T02:07:25.152286+00:00",
     "jsearch:4onBbsHny6HwkUAUAAAAAA==": "2026-12-14T05:07:26.392712+00:00",
+    "jsearch:7IdCV_FDS0K6-QUrAAAAAA==": "2026-12-14T07:07:39.161390+00:00",
     "jsearch:MezQgUgHRQsDnpF3AAAAAA==": "2026-12-14T02:07:25.152286+00:00",
+    "jsearch:i2y2Lr3hr0Gk6nuzAAAAAA==": "2026-12-14T07:07:39.161390+00:00",
     "jsearch:jFJ3k4j6tPjNpQPcAAAAAA==": "2026-12-14T06:07:27.890465+00:00",
     "jsearch:kgkvKCzAZEy_W0nCAAAAAA==": "2026-12-14T02:07:25.152286+00:00",
     "linkedin:4500595551": "2026-12-14T02:07:25.152286+00:00",
@@ -1817,6 +1819,7 @@
     "etonhouse bhutan|senior software engineer ai platform": "2026-12-14T03:07:26.032218+00:00",
     "expedock|software engineer": "2026-12-13T12:07:28.314546+00:00",
     "external jobs|senior software engineer operations foundations": "2026-12-14T06:07:27.890465+00:00",
+    "external jobs|software engineer expenses team": "2026-12-14T07:07:39.161390+00:00",
     "foundry for good|ai engineer ffg ai fellowship part time founding cohort": "2026-12-08T17:07:29.056230+00:00",
     "foundry for good|software engineer software developer": "2026-12-07T08:54:02.567819+00:00",
     "gitlab|fullstack engineer typescript ai engineering duo client sdk": "2026-12-11T19:07:27.565973+00:00",
@@ -1852,6 +1855,7 @@
     "sezzle|senior software engineer security platform": "2026-12-09T06:07:29.472271+00:00",
     "sezzle|senior software engineer with accounting experience": "2026-12-09T19:07:26.982832+00:00",
     "sezzle|senior software engineer with accounting experience argentina": "2026-12-09T19:07:26.982832+00:00",
+    "staff x|java full stack software engineer au client remote": "2026-12-14T07:07:39.161390+00:00",
     "supabase|software engineer spark apac": "2026-12-13T14:07:27.395029+00:00",
     "tailscale|security software engineer": "2026-12-09T19:07:26.982832+00:00",
     "tensorpass|ai engineer": "2026-12-10T03:07:25.604612+00:00",
