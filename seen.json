@@ -5,20 +5,37 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 703,
-    "linkedin": 703
+    "indeed": 704,
+    "linkedin": 704
   },
   "last_fetch": {
-    "himalayas": "2026-12-14T00:07:27.265724+00:00",
+    "himalayas": "2026-12-14T03:07:26.032218+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-14T02:07:25.152286+00:00",
-    "jsearch": "2026-12-14T02:07:25.152286+00:00",
+    "jsearch": "2026-12-14T03:07:26.032218+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-14T02:07:25.152286+00:00",
-    "weworkremotely": "2026-12-14T02:07:25.152286+00:00"
+    "remoteok": "2026-12-14T03:07:26.032218+00:00",
+    "weworkremotely": "2026-12-14T03:07:26.032218+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/etonhouse-bhutan/jobs/senior-software-engineer-ai-platform",
+      "title": "Senior Software Engineer - AI Platform",
+      "company": "EtonHouse Bhutan",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-12-14T02:19:51+00:00",
+      "url": "https://himalayas.app/companies/etonhouse-bhutan/jobs/senior-software-engineer-ai-platform?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "Position 2 Senior Software Engineer — AI Platform Role Focus You will build and support our AI Planner platform — a full-stack product spanning frontend, backend, database, and AI integrations."
+    },
     {
       "id": "linkedin:4500917697",
       "title": "Software Engineer Intern - Talent Scout Program (December 2026 Onboarding)",
@@ -1703,23 +1720,6 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "Software Engineer (AI Training) About the Role What if the code you write could directly shape how the next generation of AI understands and generates software?"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering",
-      "title": "Senior Android Software Engineer, Consumer Engineering",
-      "company": "Reddit",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-12-03T18:33:07+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit…"
     }
   ],
   "seen": {
@@ -1727,6 +1727,7 @@
     "himalayas:https://himalayas.app/companies/branders/jobs/senior-full-stack-software-engineer": "2026-12-13T15:07:25.944714+00:00",
     "himalayas:https://himalayas.app/companies/clera/jobs/ai-engineer-core-product": "2026-12-13T06:07:30.630858+00:00",
     "himalayas:https://himalayas.app/companies/cloudpso-inc/jobs/sr-cloud-engineer-remote-philippines": "2026-12-12T15:07:26.249408+00:00",
+    "himalayas:https://himalayas.app/companies/etonhouse-bhutan/jobs/senior-software-engineer-ai-platform": "2026-12-14T03:07:26.032218+00:00",
     "himalayas:https://himalayas.app/companies/expedock/jobs/software-engineer": "2026-12-13T12:07:28.314546+00:00",
     "himalayas:https://himalayas.app/companies/helpware/jobs/senior-ai-software-engineer": "2026-12-12T03:07:28.226324+00:00",
     "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph": "2026-12-07T23:07:26.550842+00:00",
@@ -1812,6 +1813,7 @@
     "cloudpso inc|sr cloud engineer remote philippines": "2026-12-12T15:07:26.249408+00:00",
     "dropbox|senior atlassian cloud engineer confluence ai enablement": "2026-12-13T19:07:26.119873+00:00",
     "dropbox|senior backend product software engineer": "2026-12-10T19:07:26.753649+00:00",
+    "etonhouse bhutan|senior software engineer ai platform": "2026-12-14T03:07:26.032218+00:00",
     "expedock|software engineer": "2026-12-13T12:07:28.314546+00:00",
     "foundry for good|ai engineer ffg ai fellowship part time founding cohort": "2026-12-08T17:07:29.056230+00:00",
     "foundry for good|software engineer software developer": "2026-12-07T08:54:02.567819+00:00",
