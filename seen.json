@@ -5,17 +5,17 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 705,
-    "linkedin": 705
+    "indeed": 706,
+    "linkedin": 706
   },
   "last_fetch": {
     "himalayas": "2026-12-14T03:07:26.032218+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-14T04:07:26.146897+00:00",
-    "jsearch": "2026-12-14T04:07:26.146897+00:00",
+    "jsearch": "2026-12-14T05:07:26.392712+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-14T04:07:26.146897+00:00",
-    "weworkremotely": "2026-12-14T04:07:26.146897+00:00"
+    "remoteok": "2026-12-14T05:07:26.392712+00:00",
+    "weworkremotely": "2026-12-14T05:07:26.392712+00:00"
   },
   "pending": [],
   "recent": [
@@ -35,6 +35,23 @@
       "level": "Senior",
       "tags": [],
       "summary": "Position 2 Senior Software Engineer — AI Platform Role Focus You will build and support our AI Planner platform — a full-stack product spanning frontend, backend, database, and AI integrations."
+    },
+    {
+      "id": "jsearch:4onBbsHny6HwkUAUAAAAAA==",
+      "title": "Mandarin Software Engineer – Logistics Product (On-site)",
+      "company": "J-K Netwok Services",
+      "location": "Taguig, Metro Manila",
+      "pay": null,
+      "posted_at": "2026-12-14T00:00:00+00:00",
+      "url": "https://www.jobleads.com/ph/job/mandarin-software-engineer-logistics-product-on-site--taguig--e00f13e7133c11894819ae83a68c93f73",
+      "source": "JobLeads via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "J-K Netwok Services in Taguig City is seeking a Mandarin Software Programmer to join our logistics-focused tech team. The role requires strong Mandarin and English skills, with opportunities to work…"
     },
     {
       "id": "linkedin:4500917697",
@@ -1703,23 +1720,6 @@
       "level": "Senior",
       "tags": [],
       "summary": "Job Title: Senior Software Engineer Job Type: Contractor (~15 hrs a week) Location: Remote (Globally) Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems."
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/alignerr/jobs/software-engineer",
-      "title": "Software Engineer",
-      "company": "Alignerr",
-      "location": "Philippines, Australia, Brazil (+25 others)",
-      "pay": null,
-      "posted_at": "2026-12-03T19:12:58+00:00",
-      "url": "https://himalayas.app/companies/alignerr/jobs/software-engineer?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Contract",
-      "work_setup": "Remote",
-      "level": "Mid-level",
-      "tags": [],
-      "summary": "Software Engineer (AI Training) About the Role What if the code you write could directly shape how the next generation of AI understands and generates software?"
     }
   ],
   "seen": {
@@ -1738,6 +1738,7 @@
     "jobicy:168504": "2026-12-11T16:07:32.978549+00:00",
     "jobicy:168723": "2026-12-13T14:07:27.395029+00:00",
     "jsearch:16p3ptzyw1OZAcm1AAAAAA==": "2026-12-14T02:07:25.152286+00:00",
+    "jsearch:4onBbsHny6HwkUAUAAAAAA==": "2026-12-14T05:07:26.392712+00:00",
     "jsearch:MezQgUgHRQsDnpF3AAAAAA==": "2026-12-14T02:07:25.152286+00:00",
     "jsearch:kgkvKCzAZEy_W0nCAAAAAA==": "2026-12-14T02:07:25.152286+00:00",
     "linkedin:4500595551": "2026-12-14T02:07:25.152286+00:00",
@@ -1819,6 +1820,7 @@
     "foundry for good|software engineer software developer": "2026-12-07T08:54:02.567819+00:00",
     "gitlab|fullstack engineer typescript ai engineering duo client sdk": "2026-12-11T19:07:27.565973+00:00",
     "helpware|senior ai software engineer": "2026-12-12T03:07:28.226324+00:00",
+    "j k netwok services|mandarin software engineer logistics product on site": "2026-12-14T05:07:26.392712+00:00",
     "keeper security|senior frontend software engineer web vault": "2026-12-07T06:07:26.945563+00:00",
     "mercury|senior software engineer ai experiences": "2026-12-07T19:07:28.256091+00:00",
     "mercury|senior software engineer cards": "2026-12-07T19:07:28.256091+00:00",
