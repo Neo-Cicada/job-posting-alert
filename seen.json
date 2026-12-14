@@ -5,17 +5,17 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 709,
-    "linkedin": 709
+    "indeed": 710,
+    "linkedin": 710
   },
   "last_fetch": {
-    "himalayas": "2026-12-14T06:07:27.890465+00:00",
+    "himalayas": "2026-12-14T09:07:29.283776+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-14T08:07:27.813871+00:00",
-    "jsearch": "2026-12-14T08:07:27.813871+00:00",
+    "jsearch": "2026-12-14T09:07:29.283776+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-14T08:07:27.813871+00:00",
-    "weworkremotely": "2026-12-14T08:07:27.813871+00:00"
+    "remoteok": "2026-12-14T09:07:29.283776+00:00",
+    "weworkremotely": "2026-12-14T09:07:29.283776+00:00"
   },
   "pending": [],
   "recent": [
@@ -1733,7 +1733,6 @@
     "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph": "2026-12-07T23:07:26.550842+00:00",
     "himalayas:https://himalayas.app/companies/tensorpass/jobs/ai-engineer": "2026-12-10T03:07:25.604612+00:00",
     "himalayas:https://himalayas.app/companies/wrs-health/jobs/ai-engineer-1311888267": "2026-12-13T21:07:28.168857+00:00",
-    "jobicy:167820": "2026-12-07T08:54:02.567819+00:00",
     "jobicy:168071": "2026-12-08T17:07:29.056230+00:00",
     "jobicy:168504": "2026-12-11T16:07:32.978549+00:00",
     "jobicy:168723": "2026-12-13T14:07:27.395029+00:00",
@@ -1823,7 +1822,6 @@
     "external jobs|senior software engineer operations foundations": "2026-12-14T06:07:27.890465+00:00",
     "external jobs|software engineer expenses team": "2026-12-14T07:07:39.161390+00:00",
     "foundry for good|ai engineer ffg ai fellowship part time founding cohort": "2026-12-08T17:07:29.056230+00:00",
-    "foundry for good|software engineer software developer": "2026-12-07T08:54:02.567819+00:00",
     "gitlab|fullstack engineer typescript ai engineering duo client sdk": "2026-12-11T19:07:27.565973+00:00",
     "helpware|senior ai software engineer": "2026-12-12T03:07:28.226324+00:00",
     "j k netwok services|mandarin software engineer logistics product on site": "2026-12-14T05:07:26.392712+00:00",
