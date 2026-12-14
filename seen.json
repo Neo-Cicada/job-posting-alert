@@ -5,17 +5,17 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 708,
-    "linkedin": 708
+    "indeed": 709,
+    "linkedin": 709
   },
   "last_fetch": {
     "himalayas": "2026-12-14T06:07:27.890465+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-14T06:07:27.890465+00:00",
-    "jsearch": "2026-12-14T07:07:39.161390+00:00",
+    "jobicy": "2026-12-14T08:07:27.813871+00:00",
+    "jsearch": "2026-12-14T08:07:27.813871+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-14T07:07:39.161390+00:00",
-    "weworkremotely": "2026-12-14T07:07:39.161390+00:00"
+    "remoteok": "2026-12-14T08:07:27.813871+00:00",
+    "weworkremotely": "2026-12-14T08:07:27.813871+00:00"
   },
   "pending": [],
   "recent": [
@@ -86,6 +86,23 @@
       "level": "Senior",
       "tags": [],
       "summary": "Position 2 Senior Software Engineer — AI Platform Role Focus You will build and support our AI Planner platform — a full-stack product spanning frontend, backend, database, and AI integrations."
+    },
+    {
+      "id": "linkedin:4501911281",
+      "title": "Software Engineer – Level III (Power Platform Developer)",
+      "company": "ECLARO",
+      "location": "Taguig, Metro Manila",
+      "pay": null,
+      "posted_at": "2026-12-14T02:00:00+00:00",
+      "url": "https://ph.linkedin.com/jobs/view/software-engineer-%E2%80%93-level-iii-power-platform-developer-at-eclaro-4501911281",
+      "source": "LinkedIn Philippines via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "Role: Software Engineer - Level III (Power Platform Developer)Tasks / Responsibilities • Design, develop, and maintain business applications using Microsoft Power Platform. • Collaborate with…"
     },
     {
       "id": "jsearch:4onBbsHny6HwkUAUAAAAAA==",
@@ -1703,23 +1720,6 @@
       "level": null,
       "tags": [],
       "summary": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-brazil",
-      "title": "Junior Software Engineer (Brazil)",
-      "company": "Sezzle",
-      "location": "Anywhere in the World, Brazil",
-      "pay": null,
-      "posted_at": "2026-12-04T06:03:12+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "The salary range for this role is $1,500 - $2,700 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience…"
     }
   ],
   "seen": {
@@ -1747,6 +1747,7 @@
     "jsearch:kgkvKCzAZEy_W0nCAAAAAA==": "2026-12-14T02:07:25.152286+00:00",
     "linkedin:4500595551": "2026-12-14T02:07:25.152286+00:00",
     "linkedin:4500917697": "2026-12-14T02:07:25.152286+00:00",
+    "linkedin:4501911281": "2026-12-14T08:07:27.813871+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering": "2026-12-08T06:07:25.902485+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-capacity-modeling": "2026-12-08T19:00:01.394507+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-code-standards": "2026-12-08T19:00:01.394507+00:00",
@@ -1816,6 +1817,7 @@
     "cloudpso inc|sr cloud engineer remote philippines": "2026-12-12T15:07:26.249408+00:00",
     "dropbox|senior atlassian cloud engineer confluence ai enablement": "2026-12-13T19:07:26.119873+00:00",
     "dropbox|senior backend product software engineer": "2026-12-10T19:07:26.753649+00:00",
+    "eclaro|software engineer level iii power platform developer": "2026-12-14T08:07:27.813871+00:00",
     "etonhouse bhutan|senior software engineer ai platform": "2026-12-14T03:07:26.032218+00:00",
     "expedock|software engineer": "2026-12-13T12:07:28.314546+00:00",
     "external jobs|senior software engineer operations foundations": "2026-12-14T06:07:27.890465+00:00",
