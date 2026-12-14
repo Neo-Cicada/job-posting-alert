@@ -5,17 +5,17 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 714,
-    "linkedin": 714
+    "indeed": 715,
+    "linkedin": 715
   },
   "last_fetch": {
     "himalayas": "2026-12-14T12:07:28.223879+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-14T12:07:28.223879+00:00",
-    "jsearch": "2026-12-14T13:07:27.328033+00:00",
+    "jobicy": "2026-12-14T14:07:25.905555+00:00",
+    "jsearch": "2026-12-14T14:07:25.905555+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-14T13:07:27.328033+00:00",
-    "weworkremotely": "2026-12-14T13:07:27.328033+00:00"
+    "remoteok": "2026-12-14T14:07:25.905555+00:00",
+    "weworkremotely": "2026-12-14T14:07:25.905555+00:00"
   },
   "pending": [],
   "recent": [
@@ -273,6 +273,40 @@
       "level": null,
       "tags": [],
       "summary": "M365Consult, a startup delivering AI-powered Microsoft 365 solutions, seeks an experienced Microsoft AI Engineer. This fully remote, long‑term role centers on Copilot Studio, Foundry, Power Automate…"
+    },
+    {
+      "id": "jsearch:NSwTebh9w36nuSX_AAAAAA==",
+      "title": "Mandarin Logistics Data Analyst - Audit & Reconciliation",
+      "company": "J-K Netwok Services",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-12-14T00:00:00+00:00",
+      "url": "https://www.jobleads.com/ph/job/mandarin-logistics-data-analyst-audit-reconciliation--philippines--e9aab5072fb1f2e8075135bed409891e4",
+      "source": "JobLeads via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "J-K Netwok Services in Cebu City seeks a Mandarin Logistics Data Associate to audit accounts and support freight operations. You will work with carriers and clients to ensure accurate, timely service…"
+    },
+    {
+      "id": "jsearch:BK5x5S3un-rNzxCrAAAAAA==",
+      "title": "Senior Manager, Software Engineer",
+      "company": "UnitedHealth Group",
+      "location": "Muntinlupa, Metro Manila",
+      "pay": null,
+      "posted_at": "2026-12-13T22:00:00+00:00",
+      "url": "https://ph.jooble.org/jdp/-6614447685055040138",
+      "source": "Jooble via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by…"
     },
     {
       "id": "linkedin:4500917697",
@@ -1684,40 +1718,6 @@
       "level": "Senior",
       "tags": [],
       "summary": "Job Description Full-Stack Software Engineer Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-payments",
-      "title": "Senior Software Engineer, Payments",
-      "company": "Airbnb",
-      "location": "Anywhere in the World, United States of America",
-      "pay": null,
-      "posted_at": "2026-12-04T18:34:06+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-epd-ads",
-      "title": "Sr Software Engineer, EPD Ads",
-      "company": "Pinterest",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-12-04T18:34:01+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Headquarters: San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new…"
     }
   ],
   "seen": {
@@ -1742,8 +1742,10 @@
     "jsearch:16p3ptzyw1OZAcm1AAAAAA==": "2026-12-14T02:07:25.152286+00:00",
     "jsearch:4onBbsHny6HwkUAUAAAAAA==": "2026-12-14T05:07:26.392712+00:00",
     "jsearch:7IdCV_FDS0K6-QUrAAAAAA==": "2026-12-14T07:07:39.161390+00:00",
+    "jsearch:BK5x5S3un-rNzxCrAAAAAA==": "2026-12-14T14:07:25.905555+00:00",
     "jsearch:CaBRYsJV--feImIxAAAAAA==": "2026-12-14T11:07:26.000166+00:00",
     "jsearch:MezQgUgHRQsDnpF3AAAAAA==": "2026-12-14T02:07:25.152286+00:00",
+    "jsearch:NSwTebh9w36nuSX_AAAAAA==": "2026-12-14T14:07:25.905555+00:00",
     "jsearch:d4gYpPtP1mc-4wyTAAAAAA==": "2026-12-14T10:07:27.968188+00:00",
     "jsearch:dedvUIhMZU50bBQpAAAAAA==": "2026-12-14T12:07:28.223879+00:00",
     "jsearch:i2y2Lr3hr0Gk6nuzAAAAAA==": "2026-12-14T07:07:39.161390+00:00",
@@ -1832,6 +1834,7 @@
     "foundry for good|ai engineer ffg ai fellowship part time founding cohort": "2026-12-08T17:07:29.056230+00:00",
     "gitlab|fullstack engineer typescript ai engineering duo client sdk": "2026-12-11T19:07:27.565973+00:00",
     "helpware|senior ai software engineer": "2026-12-12T03:07:28.226324+00:00",
+    "j k netwok services|mandarin logistics data analyst audit reconciliation": "2026-12-14T14:07:25.905555+00:00",
     "j k netwok services|mandarin software engineer logistics product on site": "2026-12-14T05:07:26.392712+00:00",
     "m365consult|microsoft ai engineer copilot power automate remote": "2026-12-14T11:07:26.000166+00:00",
     "mercury|senior software engineer ai experiences": "2026-12-07T19:07:28.256091+00:00",
@@ -1872,6 +1875,7 @@
     "tailscale|security software engineer": "2026-12-09T19:07:26.982832+00:00",
     "tensorpass|ai engineer": "2026-12-10T03:07:25.604612+00:00",
     "twilio|architect software engineering": "2026-12-08T06:07:25.902485+00:00",
+    "unitedhealth group|senior manager software engineer": "2026-12-14T14:07:25.905555+00:00",
     "upgrade|senior principal backend software engineer decisioning": "2026-12-08T19:00:01.394507+00:00",
     "upstart|senior software engineer home lending": "2026-12-07T19:07:28.256091+00:00",
     "upstart|senior software engineer identity": "2026-12-07T19:07:28.256091+00:00",
