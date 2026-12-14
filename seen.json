@@ -5,17 +5,17 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 711,
-    "linkedin": 711
+    "indeed": 712,
+    "linkedin": 712
   },
   "last_fetch": {
     "himalayas": "2026-12-14T09:07:29.283776+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-14T10:07:27.968188+00:00",
-    "jsearch": "2026-12-14T10:07:27.968188+00:00",
+    "jsearch": "2026-12-14T11:07:26.000166+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-14T10:07:27.968188+00:00",
-    "weworkremotely": "2026-12-14T10:07:27.968188+00:00"
+    "remoteok": "2026-12-14T11:07:26.000166+00:00",
+    "weworkremotely": "2026-12-14T11:07:26.000166+00:00"
   },
   "pending": [],
   "recent": [
@@ -52,6 +52,23 @@
       "level": null,
       "tags": [],
       "summary": "Join BLP and help make the world's business processes autonomous! Our agentic platform helps finance and operations teams worldwide remove manual work from their core business processes, so work runs…"
+    },
+    {
+      "id": "indeed:d9f13aabe63c37a7",
+      "title": "APPLIED AI ENGINEER L2",
+      "company": "Wipro Limited",
+      "location": "Manila, Metro Manila",
+      "pay": null,
+      "posted_at": "2026-12-14T06:00:00+00:00",
+      "url": "https://ph.indeed.com/viewjob?jk=d9f13aabe63c37a7",
+      "source": "Indeed via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "Job Title: APPLIED AI ENGINEER L2 City: Manila State/Province: Manila Posting Start Date: 12/14/26 Wipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services and consulting…"
     },
     {
       "id": "jsearch:i2y2Lr3hr0Gk6nuzAAAAAA==",
@@ -154,6 +171,40 @@
       "level": null,
       "tags": [],
       "summary": "Glass Lewis in Manila, Philippines seeks a Senior Software Engineer to design, develop and maintain fast, scalable web applications. The role emphasizes Vue-based front-end work, Java/Spring Boot…"
+    },
+    {
+      "id": "jsearch:x86SSGOEvUozZSfAAAAAAA==",
+      "title": "Senior Manager, AI Engineer, Philippines",
+      "company": "WPP Media",
+      "location": "Manila, Metro Manila",
+      "pay": null,
+      "posted_at": "2026-12-14T00:00:00+00:00",
+      "url": "https://www.jobleads.com/ph/job/senior-manager-ai-engineer-philippines--manila--ed5caf15e926aee5ee1a0f12c7938316b",
+      "source": "JobLeads via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "WPP Media Limited is seeking an experienced AI Engineer to lead the development and deployment of practical AI solutions across influencer intelligence, creator workflows, and social commerce. You…"
+    },
+    {
+      "id": "jsearch:CaBRYsJV--feImIxAAAAAA==",
+      "title": "Microsoft AI Engineer: Copilot & Power Automate (Remote)",
+      "company": "M365Consult",
+      "location": "Manila, Metro Manila",
+      "pay": null,
+      "posted_at": "2026-12-14T00:00:00+00:00",
+      "url": "https://www.jobleads.com/ph/job/microsoft-ai-engineer-copilot-power-automate-remote--manila--e9fa2b23d22647ce026306c47b4f4bf36",
+      "source": "JobLeads via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "M365Consult, a startup delivering AI-powered Microsoft 365 solutions, seeks an experienced Microsoft AI Engineer. This fully remote, long‑term role centers on Copilot Studio, Foundry, Power Automate…"
     },
     {
       "id": "linkedin:4500917697",
@@ -1667,59 +1718,6 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "Work Setup:Remote - Philippines Equipment: Schedule: Type of Contract:Full-time Job Summary:Our Team is looking for an analyst to keep its daily and weekly reporting accurate and support its email…"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/citadel/jobs/logistics-data-analyst",
-      "title": "Logistics Data Analyst",
-      "company": "CITADEL",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-12-04T10:21:08+00:00",
-      "url": "https://himalayas.app/companies/citadel/jobs/logistics-data-analyst?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": "Mid-level",
-      "tags": [],
-      "summary": "Job Overview: The Logistics Data Analyst collects, consolidates, validates, and analyzes logistics data to provide accurate and timely information for operational and business decision-making."
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/spreetail-inc/jobs/senior-data-analyst-transportation",
-      "title": "Senior Data Analyst, Transportation",
-      "company": "Spreetail Inc.",
-      "location": "Philippines, India, Pakistan",
-      "pay": null,
-      "posted_at": "2026-12-04T08:26:18+00:00",
-      "url": "https://himalayas.app/companies/spreetail-inc/jobs/senior-data-analyst-transportation?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Contract",
-      "work_setup": "Remote",
-      "level": "Senior",
-      "tags": [],
-      "summary": "Spreetail propels brands to increase their ecommerce market share across the globe while improving their operational costs."
-    },
-    {
-      "id": "remoteok:1138556",
-      "title": "Software Engineer, Developer Relations",
-      "company": "Vultr",
-      "location": "Asia",
-      "pay": null,
-      "posted_at": "2026-12-04T08:00:06+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
-      "source": "Remote OK",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [
-        "marketing"
-      ],
-      "summary": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud…"
     }
   ],
   "seen": {
@@ -1733,6 +1731,7 @@
     "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/paid-media-and-marketing-data-analyst-ph": "2026-12-07T23:07:26.550842+00:00",
     "himalayas:https://himalayas.app/companies/tensorpass/jobs/ai-engineer": "2026-12-10T03:07:25.604612+00:00",
     "himalayas:https://himalayas.app/companies/wrs-health/jobs/ai-engineer-1311888267": "2026-12-13T21:07:28.168857+00:00",
+    "indeed:d9f13aabe63c37a7": "2026-12-14T11:07:26.000166+00:00",
     "jobicy:168071": "2026-12-08T17:07:29.056230+00:00",
     "jobicy:168504": "2026-12-11T16:07:32.978549+00:00",
     "jobicy:168723": "2026-12-13T14:07:27.395029+00:00",
@@ -1740,11 +1739,13 @@
     "jsearch:16p3ptzyw1OZAcm1AAAAAA==": "2026-12-14T02:07:25.152286+00:00",
     "jsearch:4onBbsHny6HwkUAUAAAAAA==": "2026-12-14T05:07:26.392712+00:00",
     "jsearch:7IdCV_FDS0K6-QUrAAAAAA==": "2026-12-14T07:07:39.161390+00:00",
+    "jsearch:CaBRYsJV--feImIxAAAAAA==": "2026-12-14T11:07:26.000166+00:00",
     "jsearch:MezQgUgHRQsDnpF3AAAAAA==": "2026-12-14T02:07:25.152286+00:00",
     "jsearch:d4gYpPtP1mc-4wyTAAAAAA==": "2026-12-14T10:07:27.968188+00:00",
     "jsearch:i2y2Lr3hr0Gk6nuzAAAAAA==": "2026-12-14T07:07:39.161390+00:00",
     "jsearch:jFJ3k4j6tPjNpQPcAAAAAA==": "2026-12-14T06:07:27.890465+00:00",
     "jsearch:kgkvKCzAZEy_W0nCAAAAAA==": "2026-12-14T02:07:25.152286+00:00",
+    "jsearch:x86SSGOEvUozZSfAAAAAAA==": "2026-12-14T11:07:26.000166+00:00",
     "linkedin:4500595551": "2026-12-14T02:07:25.152286+00:00",
     "linkedin:4500917697": "2026-12-14T02:07:25.152286+00:00",
     "linkedin:4501911281": "2026-12-14T08:07:27.813871+00:00",
@@ -1827,6 +1828,7 @@
     "gitlab|fullstack engineer typescript ai engineering duo client sdk": "2026-12-11T19:07:27.565973+00:00",
     "helpware|senior ai software engineer": "2026-12-12T03:07:28.226324+00:00",
     "j k netwok services|mandarin software engineer logistics product on site": "2026-12-14T05:07:26.392712+00:00",
+    "m365consult|microsoft ai engineer copilot power automate remote": "2026-12-14T11:07:26.000166+00:00",
     "mercury|senior software engineer ai experiences": "2026-12-07T19:07:28.256091+00:00",
     "mercury|senior software engineer cards": "2026-12-07T19:07:28.256091+00:00",
     "mercury|senior software engineer investments": "2026-12-08T06:07:25.902485+00:00",
@@ -1871,6 +1873,8 @@
     "upstart|senior software engineer privacy": "2026-12-09T19:07:26.982832+00:00",
     "upstart|software engineer delivery": "2026-12-13T19:07:26.119873+00:00",
     "upstart|software engineer developer platform": "2026-12-13T19:07:26.119873+00:00",
+    "wipro limited|applied ai engineer l2": "2026-12-14T11:07:26.000166+00:00",
+    "wpp media|senior manager ai engineer philippines": "2026-12-14T11:07:26.000166+00:00",
     "wrs health|ai engineer": "2026-12-13T21:07:28.168857+00:00"
   }
 }
