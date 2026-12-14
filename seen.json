@@ -5,20 +5,37 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 717,
-    "linkedin": 717
+    "indeed": 718,
+    "linkedin": 718
   },
   "last_fetch": {
     "himalayas": "2026-12-14T15:07:26.930824+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
-    "jobicy": "2026-12-14T14:07:25.905555+00:00",
-    "jsearch": "2026-12-14T15:07:26.930824+00:00",
+    "jobicy": "2026-12-14T16:07:26.336706+00:00",
+    "jsearch": "2026-12-14T16:07:26.336706+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-14T15:07:26.930824+00:00",
-    "weworkremotely": "2026-12-14T15:07:26.930824+00:00"
+    "remoteok": "2026-12-14T16:07:26.336706+00:00",
+    "weworkremotely": "2026-12-14T16:07:26.336706+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "jsearch:T3jqj0_0Yc2TDM6SAAAAAA==",
+      "title": "Integration Software Engineer",
+      "company": "Aumtrend Ph Inc",
+      "location": "Makati City, Metro Manila",
+      "pay": null,
+      "posted_at": "2026-12-14T11:00:00+00:00",
+      "url": "https://www.foundit.com.ph/job/integration-software-engineer-aumtrend-ph-inc-makati-city-70275435",
+      "source": "Foundit via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "Integration Software Engineer Makati | Hybrid Dayshift We are seeking an experienced Integration Software Engineer to build and maintain integrations between GEP SMART and SAP S/4HANA.…"
+    },
     {
       "id": "jobicy:168891",
       "title": "Software Engineer - AI Tooling Infrastructure",
@@ -180,7 +197,7 @@
       "pay": null,
       "posted_at": "2026-12-14T01:00:00+00:00",
       "url": "https://jobs.smartrecruiters.com/SGS/744000166835225-data-analyst-admin-clerk-exp-with-hr-profiling-recruitment-sales-data-entry-or-invoicing-",
-      "source": "SmartRecruiters Job Search via JSearch",
+      "source": "Smart Recruiters Jobs via JSearch",
       "remote": false,
       "always_allowed": false,
       "job_type": null,
@@ -1701,23 +1718,6 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "Job Title: Software Engineer, Web & Marketing Job Type: Full-time Location: Remote, Worldwide The Role We’re looking for a Software Engineer to own and scale micro1’s marketing web infrastructure…"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241",
-      "title": "Sr. Full-Stack Software Engineer | Remote - Contract",
-      "company": "Xperteez Technology",
-      "location": "Worldwide",
-      "pay": "USD 50–100/hr",
-      "posted_at": "2026-12-04T19:10:02+00:00",
-      "url": "https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Contract",
-      "work_setup": "Remote",
-      "level": "Senior",
-      "tags": [],
-      "summary": "Job Description Full-Stack Software Engineer Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if…"
     }
   ],
   "seen": {
@@ -1746,6 +1746,7 @@
     "jsearch:CaBRYsJV--feImIxAAAAAA==": "2026-12-14T11:07:26.000166+00:00",
     "jsearch:MezQgUgHRQsDnpF3AAAAAA==": "2026-12-14T02:07:25.152286+00:00",
     "jsearch:NSwTebh9w36nuSX_AAAAAA==": "2026-12-14T14:07:25.905555+00:00",
+    "jsearch:T3jqj0_0Yc2TDM6SAAAAAA==": "2026-12-14T16:07:26.336706+00:00",
     "jsearch:d4gYpPtP1mc-4wyTAAAAAA==": "2026-12-14T10:07:27.968188+00:00",
     "jsearch:dedvUIhMZU50bBQpAAAAAA==": "2026-12-14T12:07:28.223879+00:00",
     "jsearch:i2y2Lr3hr0Gk6nuzAAAAAA==": "2026-12-14T07:07:39.161390+00:00",
@@ -1818,6 +1819,7 @@
     "allcard technologies corporation|front end software engineer": "2026-12-14T02:07:25.152286+00:00",
     "anthropic|senior software engineer legal tech": "2026-12-07T19:07:28.256091+00:00",
     "anthropic|staff software engineer deployment": "2026-12-13T19:07:26.119873+00:00",
+    "aumtrend ph inc|integration software engineer": "2026-12-14T16:07:26.336706+00:00",
     "branders|senior full stack software engineer": "2026-12-13T15:07:25.944714+00:00",
     "carrot|software engineer": "2026-12-11T16:07:32.978549+00:00",
     "chatgenie ph techstars 23|software engineer intern talent scout program december 2026 onboarding": "2026-12-14T02:07:25.152286+00:00",
