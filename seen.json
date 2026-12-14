@@ -5,17 +5,17 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 715,
-    "linkedin": 715
+    "indeed": 716,
+    "linkedin": 716
   },
   "last_fetch": {
     "himalayas": "2026-12-14T12:07:28.223879+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-14T14:07:25.905555+00:00",
-    "jsearch": "2026-12-14T14:07:25.905555+00:00",
+    "jsearch": "2026-12-14T14:51:24.876741+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-14T14:07:25.905555+00:00",
-    "weworkremotely": "2026-12-14T14:07:25.905555+00:00"
+    "remoteok": "2026-12-14T14:51:24.876741+00:00",
+    "weworkremotely": "2026-12-14T14:51:24.876741+00:00"
   },
   "pending": [],
   "recent": [
@@ -54,23 +54,6 @@
       "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime…"
     },
     {
-      "id": "jsearch:0TrCRclp97XgvDp3AAAAAA==",
-      "title": "Senior Software Engineer, Operations Foundations",
-      "company": "External Jobs",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T06:00:00+00:00",
-      "url": "https://directhire.com.ph/jobs/senior-software-engineer-operations-foundations-8b13d2",
-      "source": "Direct Hire Jobs Philippines via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "About Wolt At Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we're building the…"
-    },
-    {
       "id": "jsearch:7IdCV_FDS0K6-QUrAAAAAA==",
       "title": "Software Engineer - Expenses Team",
       "company": "External Jobs",
@@ -103,6 +86,23 @@
       "level": null,
       "tags": [],
       "summary": "Job Title: APPLIED AI ENGINEER L2 City: Manila State/Province: Manila Posting Start Date: 12/14/26 Wipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services and consulting…"
+    },
+    {
+      "id": "jsearch:0TrCRclp97XgvDp3AAAAAA==",
+      "title": "Senior Software Engineer, Operations Foundations",
+      "company": "External Jobs",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-12-14T05:00:00+00:00",
+      "url": "https://directhire.com.ph/jobs/senior-software-engineer-operations-foundations-8b13d2",
+      "source": "Direct Hire Jobs Philippines via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "About Wolt At Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we're building the…"
     },
     {
       "id": "jsearch:i2y2Lr3hr0Gk6nuzAAAAAA==",
@@ -161,7 +161,7 @@
       "company": "ECLARO",
       "location": "Taguig, Metro Manila",
       "pay": null,
-      "posted_at": "2026-12-14T02:00:00+00:00",
+      "posted_at": "2026-12-14T01:00:00+00:00",
       "url": "https://ph.linkedin.com/jobs/view/software-engineer-%E2%80%93-level-iii-power-platform-developer-at-eclaro-4501911281",
       "source": "LinkedIn Philippines via JSearch",
       "remote": false,
@@ -178,7 +178,7 @@
       "company": "SGS",
       "location": "Philippines",
       "pay": null,
-      "posted_at": "2026-12-14T01:00:00+00:00",
+      "posted_at": "2026-12-14T00:00:00+00:00",
       "url": "https://jobs.smartrecruiters.com/SGS/744000166835225-data-analyst-admin-clerk-exp-with-hr-profiling-recruitment-sales-data-entry-or-invoicing-",
       "source": "SmartRecruiters Job Search via JSearch",
       "remote": false,
@@ -222,23 +222,6 @@
       "level": null,
       "tags": [],
       "summary": "Our Clients is seeking a Full-Stack Developer in Makati City to build scalable digital solutions from front-end user experiences through back-end logic. You will develop responsive interfaces…"
-    },
-    {
-      "id": "jsearch:d4gYpPtP1mc-4wyTAAAAAA==",
-      "title": "Senior Software Engineer – Vue/Java Cloud, Hybrid",
-      "company": "Esgaia",
-      "location": "Manila, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-12-14T00:00:00+00:00",
-      "url": "https://www.jobleads.com/ph/job/senior-software-engineer-vue-java-cloud-hybrid--manila--e74fad2b152c03f54047dd8d83339e742",
-      "source": "JobLeads via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Glass Lewis in Manila, Philippines seeks a Senior Software Engineer to design, develop and maintain fast, scalable web applications. The role emphasizes Vue-based front-end work, Java/Spring Boot…"
     },
     {
       "id": "jsearch:x86SSGOEvUozZSfAAAAAAA==",
@@ -290,6 +273,23 @@
       "level": null,
       "tags": [],
       "summary": "J-K Netwok Services in Cebu City seeks a Mandarin Logistics Data Associate to audit accounts and support freight operations. You will work with carriers and clients to ensure accurate, timely service…"
+    },
+    {
+      "id": "jsearch:d4gYpPtP1mc-4wyTAAAAAA==",
+      "title": "Senior Software Engineer – Vue/Java Cloud, Hybrid",
+      "company": "Esgaia",
+      "location": "Manila, Metro Manila",
+      "pay": null,
+      "posted_at": "2026-12-13T23:00:00+00:00",
+      "url": "https://www.jobleads.com/ph/job/senior-software-engineer-vue-java-cloud-hybrid--manila--e74fad2b152c03f54047dd8d83339e742",
+      "source": "JobLeads via JSearch",
+      "remote": false,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": null,
+      "level": null,
+      "tags": [],
+      "summary": "Glass Lewis in Manila, Philippines seeks a Senior Software Engineer to design, develop and maintain fast, scalable web applications. The role emphasizes Vue-based front-end work, Java/Spring Boot…"
     },
     {
       "id": "jsearch:BK5x5S3un-rNzxCrAAAAAA==",
