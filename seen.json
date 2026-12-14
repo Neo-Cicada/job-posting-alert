@@ -5,17 +5,17 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 716,
-    "linkedin": 716
+    "indeed": 717,
+    "linkedin": 717
   },
   "last_fetch": {
-    "himalayas": "2026-12-14T12:07:28.223879+00:00",
+    "himalayas": "2026-12-14T15:07:26.930824+00:00",
     "indeed": "2026-11-16T15:07:28.773796+00:00",
     "jobicy": "2026-12-14T14:07:25.905555+00:00",
-    "jsearch": "2026-12-14T14:51:24.876741+00:00",
+    "jsearch": "2026-12-14T15:07:26.930824+00:00",
     "linkedin": "2026-11-16T15:07:28.773796+00:00",
-    "remoteok": "2026-12-14T14:51:24.876741+00:00",
-    "weworkremotely": "2026-12-14T14:51:24.876741+00:00"
+    "remoteok": "2026-12-14T15:07:26.930824+00:00",
+    "weworkremotely": "2026-12-14T15:07:26.930824+00:00"
   },
   "pending": [],
   "recent": [
@@ -93,7 +93,7 @@
       "company": "External Jobs",
       "location": "Philippines",
       "pay": null,
-      "posted_at": "2026-12-14T05:00:00+00:00",
+      "posted_at": "2026-12-14T06:00:00+00:00",
       "url": "https://directhire.com.ph/jobs/senior-software-engineer-operations-foundations-8b13d2",
       "source": "Direct Hire Jobs Philippines via JSearch",
       "remote": false,
@@ -161,7 +161,7 @@
       "company": "ECLARO",
       "location": "Taguig, Metro Manila",
       "pay": null,
-      "posted_at": "2026-12-14T01:00:00+00:00",
+      "posted_at": "2026-12-14T02:00:00+00:00",
       "url": "https://ph.linkedin.com/jobs/view/software-engineer-%E2%80%93-level-iii-power-platform-developer-at-eclaro-4501911281",
       "source": "LinkedIn Philippines via JSearch",
       "remote": false,
@@ -178,7 +178,7 @@
       "company": "SGS",
       "location": "Philippines",
       "pay": null,
-      "posted_at": "2026-12-14T00:00:00+00:00",
+      "posted_at": "2026-12-14T01:00:00+00:00",
       "url": "https://jobs.smartrecruiters.com/SGS/744000166835225-data-analyst-admin-clerk-exp-with-hr-profiling-recruitment-sales-data-entry-or-invoicing-",
       "source": "SmartRecruiters Job Search via JSearch",
       "remote": false,
@@ -280,7 +280,7 @@
       "company": "Esgaia",
       "location": "Manila, Metro Manila",
       "pay": null,
-      "posted_at": "2026-12-13T23:00:00+00:00",
+      "posted_at": "2026-12-14T00:00:00+00:00",
       "url": "https://www.jobleads.com/ph/job/senior-software-engineer-vue-java-cloud-hybrid--manila--e74fad2b152c03f54047dd8d83339e742",
       "source": "JobLeads via JSearch",
       "remote": false,
