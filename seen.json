@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 27,
-    "jsearch": 43,
-    "linkedin": 26
+    "indeed": 28,
+    "jsearch": 44,
+    "linkedin": 27
   },
   "last_fetch": {
-    "himalayas": "2026-12-17T00:07:32.181956+00:00",
+    "himalayas": "2026-12-17T03:07:25.936962+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-17T02:07:26.075478+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-17T02:07:26.075478+00:00",
-    "weworkremotely": "2026-12-17T02:07:26.075478+00:00"
+    "remoteok": "2026-12-17T03:07:25.936962+00:00",
+    "weworkremotely": "2026-12-17T03:07:25.936962+00:00"
   },
   "pending": [],
   "recent": [
@@ -1820,7 +1820,6 @@
     "himalayas:https://himalayas.app/companies/expedock/jobs/software-engineer": "2026-12-13T12:07:28.314546+00:00",
     "himalayas:https://himalayas.app/companies/helpware/jobs/senior-ai-software-engineer": "2026-12-12T03:07:28.226324+00:00",
     "himalayas:https://himalayas.app/companies/offshore-247-pty-ltd/jobs/ai-engineer-langgraph-and-rag": "2026-12-14T21:07:29.781021+00:00",
-    "himalayas:https://himalayas.app/companies/tensorpass/jobs/ai-engineer": "2026-12-10T03:07:25.604612+00:00",
     "himalayas:https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482": "2026-12-16T09:07:25.693602+00:00",
     "himalayas:https://himalayas.app/companies/wrs-health/jobs/ai-engineer-1311888267": "2026-12-13T21:07:28.168857+00:00",
     "indeed:18f79a872f4692bc": "2026-12-15T12:07:24.965923+00:00",
@@ -2022,7 +2021,6 @@
     "supabase|software engineer spark apac": "2026-12-13T14:07:27.395029+00:00",
     "supabase|software engineer turso": "2026-12-14T12:07:28.223879+00:00",
     "tenext ai|junior software engineer": "2026-12-15T02:07:25.828399+00:00",
-    "tensorpass|ai engineer": "2026-12-10T03:07:25.604612+00:00",
     "the decision lab|remote ml data science engineer llm pipelines": "2026-12-15T08:07:27.876419+00:00",
     "the japan research institute limited philippine branch|senior software engineer java": "2026-12-15T02:07:25.828399+00:00",
     "ubiquity|data analyst people technology": "2026-12-14T20:07:27.276682+00:00",
