@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 46,
-    "jsearch": 62,
-    "linkedin": 45
+    "indeed": 47,
+    "jsearch": 63,
+    "linkedin": 46
   },
   "last_fetch": {
     "himalayas": "2026-12-17T18:07:30.052090+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-17T18:07:30.052090+00:00",
+    "jobicy": "2026-12-17T20:07:32.987397+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-17T19:07:24.370179+00:00",
-    "weworkremotely": "2026-12-17T19:07:24.370179+00:00"
+    "remoteok": "2026-12-17T20:07:32.987397+00:00",
+    "weworkremotely": "2026-12-17T20:07:32.987397+00:00"
   },
   "pending": [],
   "recent": [
@@ -1914,11 +1914,9 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment": "2026-12-13T19:07:26.119873+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1": "2026-12-16T19:07:36.479097+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement": "2026-12-13T19:07:26.119873+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer": "2026-12-10T19:07:26.753649+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk": "2026-12-11T19:07:27.565973+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces": "2026-12-11T19:07:27.565973+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci": "2026-12-12T19:07:34.989920+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion": "2026-12-10T19:07:26.753649+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage": "2026-12-12T19:07:34.989920+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge": "2026-12-12T19:07:34.989920+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering": "2026-12-13T19:07:26.119873+00:00",
@@ -1959,7 +1957,6 @@
     "csi interfusion|software engineer": "2026-12-14T18:07:55.598647+00:00",
     "cxc philippines|senior software engineer": "2026-12-14T18:07:55.598647+00:00",
     "dropbox|senior atlassian cloud engineer confluence ai enablement": "2026-12-13T19:07:26.119873+00:00",
-    "dropbox|senior backend product software engineer": "2026-12-10T19:07:26.753649+00:00",
     "dsalta|ai engineer": "2026-12-14T18:07:55.598647+00:00",
     "eclaro|senior cloud engineer": "2026-12-15T19:07:27.660992+00:00",
     "eclaro|software engineer i": "2026-12-15T16:07:31.328782+00:00",
@@ -2000,7 +1997,6 @@
     "peoples credit network finance co inc|data analyst specialist": "2026-12-14T18:07:55.598647+00:00",
     "philippine batteries incorporated|data science and ai capability manager": "2026-12-14T18:07:55.598647+00:00",
     "pilmico foods corporation|cost data analyst": "2026-12-15T17:07:28.087641+00:00",
-    "pinterest|staff software engineer app promotion": "2026-12-10T19:07:26.753649+00:00",
     "pinterest|staff software engineer big data storage": "2026-12-12T19:07:34.989920+00:00",
     "pinterest|staff software engineer edge": "2026-12-12T19:07:34.989920+00:00",
     "pinterest|staff software engineer infrastructure data engineering": "2026-12-13T19:07:26.119873+00:00",
