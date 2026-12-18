@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 57,
-    "jsearch": 73,
-    "linkedin": 56
+    "indeed": 58,
+    "jsearch": 74,
+    "linkedin": 57
   },
   "last_fetch": {
     "himalayas": "2026-12-18T03:07:25.481586+00:00",
@@ -15,11 +15,30 @@
     "jobicy": "2026-12-18T04:07:32.512861+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-18T05:07:31.826410+00:00",
-    "weworkremotely": "2026-12-18T05:07:31.826410+00:00"
+    "remoteok": "2026-12-18T05:51:53.028285+00:00",
+    "weworkremotely": "2026-12-18T05:51:53.028285+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "remoteok:1139082",
+      "title": "Senior Software Engineer (UI/UX)",
+      "company": "FinStrat Management",
+      "location": "Asia",
+      "pay": null,
+      "posted_at": "2026-12-17T05:20:06+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
+      "source": "Remote OK",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "design"
+      ],
+      "summary": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing…"
+    },
     {
       "id": "weworkremotely:https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1",
       "title": "Senior Software Engineer",
@@ -1791,23 +1810,6 @@
       "level": null,
       "tags": [],
       "summary": "• Bachelor’s degree in Information Technology (BSIT) or any related computer course. • React Hooks • Vite • Javascript • HTML • CSS • SASS • REST API • JSON • Yarn • VS Code • Git Preferred but not…"
-    },
-    {
-      "id": "jsearch:kgkvKCzAZEy_W0nCAAAAAA==",
-      "title": "AI Engineer | LangGraph and RAG",
-      "company": "Offshore 247 Outsourcing OPC",
-      "location": "Manila, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-12-13T06:00:00+00:00",
-      "url": "https://ph.jobstreet.com/job/96444885",
-      "source": "Jobstreet via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "₱150,000 to ₱160,000 per month | Full-time permanent | 100% work from home | 7:00 AM to 4:00 PM PHT You have put a LangGraph agent into a live product and kept it working for real users. Now build…"
     }
   ],
   "seen": {
