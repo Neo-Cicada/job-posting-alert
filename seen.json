@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 72,
-    "jsearch": 88,
-    "linkedin": 71
+    "indeed": 73,
+    "jsearch": 89,
+    "linkedin": 72
   },
   "last_fetch": {
     "himalayas": "2026-12-18T18:07:33.572248+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-18T18:07:33.572248+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-18T18:07:33.572248+00:00",
-    "weworkremotely": "2026-12-18T18:07:33.572248+00:00"
+    "remoteok": "2026-12-18T19:07:33.742044+00:00",
+    "weworkremotely": "2026-12-18T19:07:33.742044+00:00"
   },
   "pending": [],
   "recent": [
@@ -1915,8 +1915,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment": "2026-12-13T19:07:26.119873+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1": "2026-12-16T19:07:36.479097+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement": "2026-12-13T19:07:26.119873+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk": "2026-12-11T19:07:27.565973+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces": "2026-12-11T19:07:27.565973+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci": "2026-12-12T19:07:34.989920+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage": "2026-12-12T19:07:34.989920+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge": "2026-12-12T19:07:34.989920+00:00",
@@ -1967,7 +1965,6 @@
     "expedock|software engineer": "2026-12-13T12:07:28.314546+00:00",
     "external jobs|senior software engineer operations foundations": "2026-12-14T06:07:27.890465+00:00",
     "external jobs|software engineer expenses team": "2026-12-14T07:07:39.161390+00:00",
-    "gitlab|fullstack engineer typescript ai engineering duo client sdk": "2026-12-11T19:07:27.565973+00:00",
     "global payments inc|senior java full stack software engineer": "2026-12-14T18:07:55.598647+00:00",
     "haring manok|data analyst": "2026-12-15T10:07:29.160314+00:00",
     "helpware|senior ai software engineer": "2026-12-12T03:07:28.226324+00:00",
@@ -1988,7 +1985,6 @@
     "officium bpo|marketing ai engineer": "2026-12-15T10:07:29.160314+00:00",
     "offshore 247 outsourcing opc|ai engineer langgraph and rag": "2026-12-14T02:07:25.152286+00:00",
     "offshore 247 pty ltd|ai engineer langgraph and rag": "2026-12-14T21:07:29.781021+00:00",
-    "okta|senior software engineer core service interfaces": "2026-12-11T19:07:27.565973+00:00",
     "okta|staff software engineer ts sci": "2026-12-12T19:07:34.989920+00:00",
     "our clients|end to end software engineer hybrid night shift": "2026-12-14T06:07:27.890465+00:00",
     "our clients|hr master data analyst": "2026-12-16T01:07:27.656805+00:00",
