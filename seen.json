@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 69,
-    "jsearch": 85,
-    "linkedin": 68
+    "indeed": 70,
+    "jsearch": 86,
+    "linkedin": 69
   },
   "last_fetch": {
     "himalayas": "2026-12-18T15:07:33.780129+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-18T14:07:34.024029+00:00",
+    "jobicy": "2026-12-18T16:07:37.043480+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-18T15:07:33.780129+00:00",
-    "weworkremotely": "2026-12-18T15:07:33.780129+00:00"
+    "remoteok": "2026-12-18T16:07:37.043480+00:00",
+    "weworkremotely": "2026-12-18T16:07:37.043480+00:00"
   },
   "pending": [],
   "recent": [
@@ -1846,7 +1846,6 @@
     "indeed:f0e44aa8cda5e474": "2026-12-15T10:07:29.160314+00:00",
     "indeed:f63580466c1afcce": "2026-12-15T11:07:28.823617+00:00",
     "indeed:fcca21e6f22e7eb9": "2026-12-15T10:07:29.160314+00:00",
-    "jobicy:168504": "2026-12-11T16:07:32.978549+00:00",
     "jobicy:168723": "2026-12-13T14:07:27.395029+00:00",
     "jobicy:168883": "2026-12-14T12:07:28.223879+00:00",
     "jobicy:168891": "2026-12-14T12:07:28.223879+00:00",
@@ -1943,7 +1942,6 @@
     "cai computer aid inc|senior software engineer": "2026-12-15T01:07:25.681939+00:00",
     "calmar land development corporation|corporate planning analyst data analyst lucena": "2026-12-15T04:07:28.017460+00:00",
     "careerteam llc|software engineer remote": "2026-12-16T00:07:25.057605+00:00",
-    "carrot|software engineer": "2026-12-11T16:07:32.978549+00:00",
     "chatgenie ph techstars 23|software engineer intern talent scout program december 2026 onboarding": "2026-12-14T02:07:25.152286+00:00",
     "clera|ai engineer core product": "2026-12-13T06:07:30.630858+00:00",
     "client accelerators|remote data analyst growth strategy insights": "2026-12-15T03:07:25.906924+00:00",
