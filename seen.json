@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 99,
-    "jsearch": 115,
-    "linkedin": 98
+    "indeed": 100,
+    "jsearch": 116,
+    "linkedin": 99
   },
   "last_fetch": {
     "himalayas": "2026-12-19T18:07:33.032499+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-19T19:07:33.581118+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-19T19:07:33.581118+00:00",
-    "weworkremotely": "2026-12-19T19:07:33.581118+00:00"
+    "remoteok": "2026-12-19T20:07:28.927909+00:00",
+    "weworkremotely": "2026-12-19T20:07:28.927909+00:00"
   },
   "pending": [],
   "recent": [
@@ -1920,12 +1920,8 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment": "2026-12-13T19:07:26.119873+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1": "2026-12-16T19:07:36.479097+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement": "2026-12-13T19:07:26.119873+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci": "2026-12-12T19:07:34.989920+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage": "2026-12-12T19:07:34.989920+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge": "2026-12-12T19:07:34.989920+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering": "2026-12-13T19:07:26.119873+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineering-analytics-engineering-core-data-science": "2026-12-13T19:07:26.119873+00:00",
-    "weworkremotely:https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads": "2026-12-12T19:07:34.989920+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery": "2026-12-13T19:07:26.119873+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform": "2026-12-13T19:07:26.119873+00:00"
   },
@@ -1988,7 +1984,6 @@
     "officium bpo|marketing ai engineer": "2026-12-15T10:07:29.160314+00:00",
     "offshore 247 outsourcing opc|ai engineer langgraph and rag": "2026-12-14T02:07:25.152286+00:00",
     "offshore 247 pty ltd|ai engineer langgraph and rag": "2026-12-14T21:07:29.781021+00:00",
-    "okta|staff software engineer ts sci": "2026-12-12T19:07:34.989920+00:00",
     "our clients|end to end software engineer hybrid night shift": "2026-12-14T06:07:27.890465+00:00",
     "our clients|hr master data analyst": "2026-12-16T01:07:27.656805+00:00",
     "outsourcey|senior ai full stack software engineer": "2026-12-14T21:07:29.781021+00:00",
@@ -1996,13 +1991,10 @@
     "peoples credit network finance co inc|data analyst specialist": "2026-12-14T18:07:55.598647+00:00",
     "philippine batteries incorporated|data science and ai capability manager": "2026-12-14T18:07:55.598647+00:00",
     "pilmico foods corporation|cost data analyst": "2026-12-15T17:07:28.087641+00:00",
-    "pinterest|staff software engineer big data storage": "2026-12-12T19:07:34.989920+00:00",
-    "pinterest|staff software engineer edge": "2026-12-12T19:07:34.989920+00:00",
     "pinterest|staff software engineer infrastructure data engineering": "2026-12-13T19:07:26.119873+00:00",
     "pinterest|staff software engineering analytics engineering core data science": "2026-12-13T19:07:26.119873+00:00",
     "private advertiser|ai engineer": "2026-12-15T09:07:29.041486+00:00",
     "pwc acceleration center manila|ai engineer senior manager ac manila": "2026-12-14T18:07:55.598647+00:00",
-    "reddit|senior software engineer ads": "2026-12-12T19:07:34.989920+00:00",
     "regal rexnord corporation|data analyst ii": "2026-12-15T11:07:28.823617+00:00",
     "regal rexnord|data analyst ii": "2026-12-15T10:07:29.160314+00:00",
     "salmon group ltd|data analyst underwriting": "2026-12-14T18:07:55.598647+00:00",
