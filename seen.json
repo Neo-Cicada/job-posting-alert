@@ -5,21 +5,44 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 77,
-    "jsearch": 93,
-    "linkedin": 76
+    "indeed": 78,
+    "jsearch": 94,
+    "linkedin": 77
   },
   "last_fetch": {
-    "himalayas": "2026-12-18T21:07:41.158648+00:00",
+    "himalayas": "2026-12-19T00:07:34.521658+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-18T23:07:28.861754+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-18T23:07:28.861754+00:00",
-    "weworkremotely": "2026-12-18T23:07:28.861754+00:00"
+    "remoteok": "2026-12-19T00:07:34.521658+00:00",
+    "weworkremotely": "2026-12-19T00:07:34.521658+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "remoteok:1139116",
+      "title": "Senior Software Engineer AI Enablement",
+      "company": "NinjaOne",
+      "location": null,
+      "pay": null,
+      "posted_at": "2026-12-18T00:00:40+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+      "source": "Remote OK",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "dev",
+        "design",
+        "customer support",
+        "exec",
+        "senior"
+      ],
+      "summary": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and…"
+    },
     {
       "id": "remoteok:1139082",
       "title": "Senior Software Engineer (UI/UX)",
@@ -1793,23 +1816,6 @@
       "level": null,
       "tags": [],
       "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime…"
-    },
-    {
-      "id": "jsearch:16p3ptzyw1OZAcm1AAAAAA==",
-      "title": "Front End Software Engineer",
-      "company": "ALLCARD TECHNOLOGIES CORPORATION",
-      "location": "Quezon City, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-12-13T09:00:00+00:00",
-      "url": "https://ph.jobstreet.com/job/96445586",
-      "source": "Jobstreet via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "• Bachelor’s degree in Information Technology (BSIT) or any related computer course. • React Hooks • Vite • Javascript • HTML • CSS • SASS • REST API • JSON • Yarn • VS Code • Git Preferred but not…"
     }
   ],
   "seen": {
