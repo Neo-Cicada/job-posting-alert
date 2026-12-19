@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 80,
-    "jsearch": 96,
-    "linkedin": 79
+    "indeed": 81,
+    "jsearch": 97,
+    "linkedin": 80
   },
   "last_fetch": {
-    "himalayas": "2026-12-19T00:07:34.521658+00:00",
+    "himalayas": "2026-12-19T03:07:32.625064+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-19T01:07:32.544783+00:00",
+    "jobicy": "2026-12-19T03:07:32.625064+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-19T02:07:50.167704+00:00",
-    "weworkremotely": "2026-12-19T02:07:50.167704+00:00"
+    "remoteok": "2026-12-19T03:07:32.625064+00:00",
+    "weworkremotely": "2026-12-19T03:07:32.625064+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications",
+      "title": "AI Engineer (LLM Applications)",
+      "company": "Wansom AI",
+      "location": "Worldwide",
+      "pay": null,
+      "posted_at": "2026-12-18T21:41:01+00:00",
+      "url": "https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
+      "tags": [],
+      "summary": "Build and evaluate the retrieval, drafting, and summarization systems behind Wansom AI’s legal research and Briefly’s automated court and regulatory coverage."
+    },
     {
       "id": "remoteok:1139116",
       "title": "Senior Software Engineer AI Enablement",
@@ -1799,23 +1816,6 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "About Expedock We built one platform that pairs human expertise and AI to handle real-world work."
-    },
-    {
-      "id": "jobicy:168723",
-      "title": "Software Engineer - Spark (APAC)",
-      "company": "Supabase",
-      "location": "APAC",
-      "pay": null,
-      "posted_at": "2026-12-13T10:37:21+00:00",
-      "url": "https://jobicy.com/jobs/168723-software-engineer-spark-apac",
-      "source": "Jobicy",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime…"
     }
   ],
   "seen": {
@@ -1826,9 +1826,9 @@
     "himalayas:https://himalayas.app/companies/cloudpso-inc/jobs/sr-cloud-engineer-remote-philippines": "2026-12-12T15:07:26.249408+00:00",
     "himalayas:https://himalayas.app/companies/etonhouse-bhutan/jobs/senior-software-engineer-ai-platform": "2026-12-14T03:07:26.032218+00:00",
     "himalayas:https://himalayas.app/companies/expedock/jobs/software-engineer": "2026-12-13T12:07:28.314546+00:00",
-    "himalayas:https://himalayas.app/companies/helpware/jobs/senior-ai-software-engineer": "2026-12-12T03:07:28.226324+00:00",
     "himalayas:https://himalayas.app/companies/offshore-247-pty-ltd/jobs/ai-engineer-langgraph-and-rag": "2026-12-14T21:07:29.781021+00:00",
     "himalayas:https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482": "2026-12-16T09:07:25.693602+00:00",
+    "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications": "2026-12-19T03:07:32.625064+00:00",
     "himalayas:https://himalayas.app/companies/wrs-health/jobs/ai-engineer-1311888267": "2026-12-13T21:07:28.168857+00:00",
     "indeed:18f79a872f4692bc": "2026-12-15T12:07:24.965923+00:00",
     "indeed:3c932c6e457ea8cd": "2026-12-14T13:07:27.328033+00:00",
@@ -1973,7 +1973,6 @@
     "external jobs|software engineer expenses team": "2026-12-14T07:07:39.161390+00:00",
     "global payments inc|senior java full stack software engineer": "2026-12-14T18:07:55.598647+00:00",
     "haring manok|data analyst": "2026-12-15T10:07:29.160314+00:00",
-    "helpware|senior ai software engineer": "2026-12-12T03:07:28.226324+00:00",
     "ibm|master data analyst spanish bilingual": "2026-12-15T05:07:25.567509+00:00",
     "iss market intelligence|enterprise junior data analyst": "2026-12-14T18:07:55.598647+00:00",
     "j k netwok services|mandarin logistics data analyst audit reconciliation": "2026-12-14T14:07:25.905555+00:00",
@@ -2031,6 +2030,7 @@
     "vertere global solutions inc|data analyst customer insights campaign analytics": "2026-12-15T08:07:27.876419+00:00",
     "vgsi|data analyst": "2026-12-15T01:07:25.681939+00:00",
     "vital kinetcs physical therapy clinic|junior data analyst open to fresh graduates": "2026-12-15T01:07:25.681939+00:00",
+    "wansom ai|ai engineer llm applications": "2026-12-19T03:07:32.625064+00:00",
     "wipro limited|applied ai engineer l2": "2026-12-14T11:07:26.000166+00:00",
     "woofy incorporated|junior data analyst operations": "2026-12-15T09:07:29.041486+00:00",
     "wpp media|senior manager ai engineer philippines": "2026-12-14T11:07:26.000166+00:00",
