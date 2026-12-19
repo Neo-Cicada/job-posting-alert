@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 101,
-    "jsearch": 117,
-    "linkedin": 100
+    "indeed": 102,
+    "jsearch": 118,
+    "linkedin": 101
   },
   "last_fetch": {
     "himalayas": "2026-12-19T21:07:32.534450+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-19T21:07:32.534450+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-19T21:07:32.534450+00:00",
-    "weworkremotely": "2026-12-19T21:07:32.534450+00:00"
+    "remoteok": "2026-12-19T21:39:00.006586+00:00",
+    "weworkremotely": "2026-12-19T21:39:00.006586+00:00"
   },
   "pending": [],
   "recent": [
@@ -1819,7 +1819,6 @@
     }
   ],
   "seen": {
-    "himalayas:https://himalayas.app/companies/8x8/jobs/net-senior-software-engineer": "2026-12-12T21:07:37.180738+00:00",
     "himalayas:https://himalayas.app/companies/branders/jobs/senior-full-stack-software-engineer": "2026-12-13T15:07:25.944714+00:00",
     "himalayas:https://himalayas.app/companies/careerteam-llc/jobs/software-engineer-remote": "2026-12-16T00:07:25.057605+00:00",
     "himalayas:https://himalayas.app/companies/clera/jobs/ai-engineer-core-product": "2026-12-13T06:07:30.630858+00:00",
@@ -1926,7 +1925,6 @@
     "weworkremotely:https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform": "2026-12-13T19:07:26.119873+00:00"
   },
   "sent_posts": {
-    "8x8|net senior software engineer": "2026-12-12T21:07:37.180738+00:00",
     "aboitiz foods|cost data analyst": "2026-12-15T12:07:24.965923+00:00",
     "adahi tech|staff data analyst": "2026-12-14T13:07:27.328033+00:00",
     "adec innovations|data analyst i finance erp": "2026-12-15T08:07:27.876419+00:00",
