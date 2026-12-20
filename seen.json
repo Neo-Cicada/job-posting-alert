@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 120,
-    "jsearch": 136,
-    "linkedin": 119
+    "indeed": 121,
+    "jsearch": 137,
+    "linkedin": 120
   },
   "last_fetch": {
     "himalayas": "2026-12-20T12:07:30.655372+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-20T13:07:29.241482+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-20T13:07:29.241482+00:00",
-    "weworkremotely": "2026-12-20T13:07:29.241482+00:00"
+    "remoteok": "2026-12-20T14:07:32.840291+00:00",
+    "weworkremotely": "2026-12-20T14:07:32.840291+00:00"
   },
   "pending": [],
   "recent": [
@@ -1850,7 +1850,6 @@
     "indeed:f0e44aa8cda5e474": "2026-12-15T10:07:29.160314+00:00",
     "indeed:f63580466c1afcce": "2026-12-15T11:07:28.823617+00:00",
     "indeed:fcca21e6f22e7eb9": "2026-12-15T10:07:29.160314+00:00",
-    "jobicy:168723": "2026-12-13T14:07:27.395029+00:00",
     "jobicy:168883": "2026-12-14T12:07:28.223879+00:00",
     "jobicy:168891": "2026-12-14T12:07:28.223879+00:00",
     "jsearch:0TrCRclp97XgvDp3AAAAAA==": "2026-12-14T06:07:27.890465+00:00",
@@ -2001,7 +2000,6 @@
     "staff x|java full stack software engineer au client remote": "2026-12-14T07:07:39.161390+00:00",
     "stratpoint technologies|cloud engineer build": "2026-12-15T10:07:29.160314+00:00",
     "supabase|software engineer ai tooling infrastructure": "2026-12-14T12:07:28.223879+00:00",
-    "supabase|software engineer spark apac": "2026-12-13T14:07:27.395029+00:00",
     "supabase|software engineer turso": "2026-12-14T12:07:28.223879+00:00",
     "tenext ai|junior software engineer": "2026-12-15T02:07:25.828399+00:00",
     "the decision lab|remote ml data science engineer llm pipelines": "2026-12-15T08:07:27.876419+00:00",
