@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 121,
-    "jsearch": 137,
-    "linkedin": 120
+    "indeed": 122,
+    "jsearch": 138,
+    "linkedin": 121
   },
   "last_fetch": {
-    "himalayas": "2026-12-20T12:07:30.655372+00:00",
+    "himalayas": "2026-12-20T15:17:23.331113+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-20T13:07:29.241482+00:00",
+    "jobicy": "2026-12-20T15:17:23.331113+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-20T14:07:32.840291+00:00",
-    "weworkremotely": "2026-12-20T14:07:32.840291+00:00"
+    "remoteok": "2026-12-20T15:17:23.331113+00:00",
+    "weworkremotely": "2026-12-20T15:17:23.331113+00:00"
   },
   "pending": [],
   "recent": [
@@ -1821,7 +1821,6 @@
     }
   ],
   "seen": {
-    "himalayas:https://himalayas.app/companies/branders/jobs/senior-full-stack-software-engineer": "2026-12-13T15:07:25.944714+00:00",
     "himalayas:https://himalayas.app/companies/careerteam-llc/jobs/software-engineer-remote": "2026-12-16T00:07:25.057605+00:00",
     "himalayas:https://himalayas.app/companies/etonhouse-bhutan/jobs/senior-software-engineer-ai-platform": "2026-12-14T03:07:26.032218+00:00",
     "himalayas:https://himalayas.app/companies/offshore-247-pty-ltd/jobs/ai-engineer-langgraph-and-rag": "2026-12-14T21:07:29.781021+00:00",
@@ -1934,7 +1933,6 @@
     "ascendion engineering private limited|ai engineer": "2026-12-15T03:07:25.906924+00:00",
     "aumtrend ph inc|integration software engineer": "2026-12-14T16:07:26.336706+00:00",
     "bespoke outsource services|ai engineer au client remote part time": "2026-12-15T07:07:27.206809+00:00",
-    "branders|senior full stack software engineer": "2026-12-13T15:07:25.944714+00:00",
     "cai computer aid inc|senior software engineer": "2026-12-15T01:07:25.681939+00:00",
     "calmar land development corporation|corporate planning analyst data analyst lucena": "2026-12-15T04:07:28.017460+00:00",
     "careerteam llc|software engineer remote": "2026-12-16T00:07:25.057605+00:00",
