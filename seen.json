@@ -5,21 +5,40 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 117,
-    "jsearch": 133,
-    "linkedin": 116
+    "indeed": 118,
+    "jsearch": 134,
+    "linkedin": 117
   },
   "last_fetch": {
-    "himalayas": "2026-12-20T09:07:32.631564+00:00",
+    "himalayas": "2026-12-20T12:07:30.655372+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-20T11:07:31.693244+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-20T11:07:31.693244+00:00",
-    "weworkremotely": "2026-12-20T11:07:31.693244+00:00"
+    "remoteok": "2026-12-20T12:07:30.655372+00:00",
+    "weworkremotely": "2026-12-20T12:07:30.655372+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "remoteok:1139280",
+      "title": "Azure Cloud Engineer I",
+      "company": "Rackspace",
+      "location": "Asia",
+      "pay": null,
+      "posted_at": "2026-12-19T11:20:07+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
+      "source": "Remote OK",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "devops"
+      ],
+      "summary": "Job Summary: We are seeking a resource with 2-3 years’ experience, skilled L1 Engineer with good experience in Windows & Linux Server Operations and Microsoft Azure. The candidate will support…"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications",
       "title": "AI Engineer (LLM Applications)",
@@ -1799,30 +1818,12 @@
       "level": "Senior",
       "tags": [],
       "summary": "Job Summary: The Senior Full-Stack Software Engineer is responsible for designing, developing, and maintaining high-quality, scalable software systems that support business growth."
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/expedock/jobs/software-engineer",
-      "title": "Software Engineer",
-      "company": "Expedock",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-12-13T11:57:28+00:00",
-      "url": "https://himalayas.app/companies/expedock/jobs/software-engineer?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": "Mid-level",
-      "tags": [],
-      "summary": "About Expedock We built one platform that pairs human expertise and AI to handle real-world work."
     }
   ],
   "seen": {
     "himalayas:https://himalayas.app/companies/branders/jobs/senior-full-stack-software-engineer": "2026-12-13T15:07:25.944714+00:00",
     "himalayas:https://himalayas.app/companies/careerteam-llc/jobs/software-engineer-remote": "2026-12-16T00:07:25.057605+00:00",
     "himalayas:https://himalayas.app/companies/etonhouse-bhutan/jobs/senior-software-engineer-ai-platform": "2026-12-14T03:07:26.032218+00:00",
-    "himalayas:https://himalayas.app/companies/expedock/jobs/software-engineer": "2026-12-13T12:07:28.314546+00:00",
     "himalayas:https://himalayas.app/companies/offshore-247-pty-ltd/jobs/ai-engineer-langgraph-and-rag": "2026-12-14T21:07:29.781021+00:00",
     "himalayas:https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482": "2026-12-16T09:07:25.693602+00:00",
     "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications": "2026-12-19T03:07:32.625064+00:00",
@@ -1958,7 +1959,6 @@
     "encora management services philippines inc|data analyst adoption analyst": "2026-12-15T03:07:25.906924+00:00",
     "esgaia|senior software engineer vue java cloud hybrid": "2026-12-14T10:07:27.968188+00:00",
     "etonhouse bhutan|senior software engineer ai platform": "2026-12-14T03:07:26.032218+00:00",
-    "expedock|software engineer": "2026-12-13T12:07:28.314546+00:00",
     "external jobs|senior software engineer operations foundations": "2026-12-14T06:07:27.890465+00:00",
     "external jobs|software engineer expenses team": "2026-12-14T07:07:39.161390+00:00",
     "global payments inc|senior java full stack software engineer": "2026-12-14T18:07:55.598647+00:00",
