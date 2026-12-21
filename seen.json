@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 131,
-    "jsearch": 147,
-    "linkedin": 130
+    "indeed": 132,
+    "jsearch": 148,
+    "linkedin": 131
   },
   "last_fetch": {
-    "himalayas": "2026-12-20T21:07:32.916064+00:00",
+    "himalayas": "2026-12-21T00:07:32.258866+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-20T23:07:28.956456+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-20T23:07:28.956456+00:00",
-    "weworkremotely": "2026-12-20T23:07:28.956456+00:00"
+    "remoteok": "2026-12-21T00:07:32.258866+00:00",
+    "weworkremotely": "2026-12-21T00:07:32.258866+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/legalmatch-com/jobs/data-analyst-marketing-9099273462",
+      "title": "Data Analyst - Marketing",
+      "company": "LegalMatch.com",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2026-12-20T19:24:01+00:00",
+      "url": "https://himalayas.app/companies/legalmatch-com/jobs/data-analyst-marketing-9099273462?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
+      "tags": [],
+      "summary": "We are looking for a Data Analyst (Online Marketing) to support data-driven decision-making across digital marketing initiatives."
+    },
     {
       "id": "remoteok:1139280",
       "title": "Azure Cloud Engineer I",
@@ -1801,28 +1818,12 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "Company Overview Voted #1 EHR by PC Mag, WRS Health delivers a fully integrated cloud based EMR and practice management solutions to its clients."
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/branders/jobs/senior-full-stack-software-engineer",
-      "title": "Senior Full Stack Software Engineer",
-      "company": "Branders",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-12-13T14:00:20+00:00",
-      "url": "https://himalayas.app/companies/branders/jobs/senior-full-stack-software-engineer?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": "Senior",
-      "tags": [],
-      "summary": "Job Summary: The Senior Full-Stack Software Engineer is responsible for designing, developing, and maintaining high-quality, scalable software systems that support business growth."
     }
   ],
   "seen": {
     "himalayas:https://himalayas.app/companies/careerteam-llc/jobs/software-engineer-remote": "2026-12-16T00:07:25.057605+00:00",
     "himalayas:https://himalayas.app/companies/etonhouse-bhutan/jobs/senior-software-engineer-ai-platform": "2026-12-14T03:07:26.032218+00:00",
+    "himalayas:https://himalayas.app/companies/legalmatch-com/jobs/data-analyst-marketing-9099273462": "2026-12-21T00:07:32.258866+00:00",
     "himalayas:https://himalayas.app/companies/offshore-247-pty-ltd/jobs/ai-engineer-langgraph-and-rag": "2026-12-14T21:07:29.781021+00:00",
     "himalayas:https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482": "2026-12-16T09:07:25.693602+00:00",
     "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications": "2026-12-19T03:07:32.625064+00:00",
@@ -1959,6 +1960,7 @@
     "john hancock|lead data analyst": "2026-12-15T00:07:27.930594+00:00",
     "jp morgan chase|client data analyst": "2026-12-15T06:07:27.016424+00:00",
     "kredivo group|data analyst collections": "2026-12-15T08:07:27.876419+00:00",
+    "legalmatch com|data analyst marketing": "2026-12-21T00:07:32.258866+00:00",
     "m365consult|microsoft ai engineer copilot power automate remote": "2026-12-14T11:07:26.000166+00:00",
     "macquarie group|financial reporting data analyst": "2026-12-15T09:07:29.041486+00:00",
     "marie france group of companies|data analyst": "2026-12-14T18:07:55.598647+00:00",
