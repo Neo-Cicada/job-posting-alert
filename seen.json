@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 144,
-    "jsearch": 160,
-    "linkedin": 143
+    "indeed": 145,
+    "jsearch": 161,
+    "linkedin": 144
   },
   "last_fetch": {
-    "himalayas": "2026-12-21T09:07:32.443068+00:00",
+    "himalayas": "2026-12-21T12:07:32.303918+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-21T11:07:33.433950+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-21T11:07:33.433950+00:00",
-    "weworkremotely": "2026-12-21T11:07:33.433950+00:00"
+    "remoteok": "2026-12-21T12:07:32.303918+00:00",
+    "weworkremotely": "2026-12-21T12:07:32.303918+00:00"
   },
   "pending": [],
   "recent": [
@@ -1847,8 +1847,6 @@
     "indeed:f0e44aa8cda5e474": "2026-12-15T10:07:29.160314+00:00",
     "indeed:f63580466c1afcce": "2026-12-15T11:07:28.823617+00:00",
     "indeed:fcca21e6f22e7eb9": "2026-12-15T10:07:29.160314+00:00",
-    "jobicy:168883": "2026-12-14T12:07:28.223879+00:00",
-    "jobicy:168891": "2026-12-14T12:07:28.223879+00:00",
     "jsearch:5WrmrWLyyuYMf6TDAAAAAA==": "2026-12-15T07:07:27.206809+00:00",
     "jsearch:9HwJlYhaEQ_yv_5dAAAAAA==": "2026-12-15T00:07:27.930594+00:00",
     "jsearch:BBAu9WWD7zHQYeLQAAAAAA==": "2026-12-14T19:07:27.911445+00:00",
@@ -1860,7 +1858,6 @@
     "jsearch:PtXW_DJAaPQ9ZYj2AAAAAA==": "2026-12-15T08:07:27.876419+00:00",
     "jsearch:T3jqj0_0Yc2TDM6SAAAAAA==": "2026-12-14T16:07:26.336706+00:00",
     "jsearch:YHMQAtgujq0dOmavAAAAAA==": "2026-12-15T09:07:29.041486+00:00",
-    "jsearch:dedvUIhMZU50bBQpAAAAAA==": "2026-12-14T12:07:28.223879+00:00",
     "jsearch:f4-L1taJiYcMxaO8AAAAAA==": "2026-12-15T06:07:27.016424+00:00",
     "jsearch:nz-ndT3Re7JmBf1JAAAAAA==": "2026-12-15T10:07:29.160314+00:00",
     "jsearch:xJJk1Kq58yF_Q-H0AAAAAA==": "2026-12-14T21:07:29.781021+00:00",
@@ -1953,13 +1950,10 @@
     "regal rexnord corporation|data analyst ii": "2026-12-15T11:07:28.823617+00:00",
     "regal rexnord|data analyst ii": "2026-12-15T10:07:29.160314+00:00",
     "salmon group ltd|data analyst underwriting": "2026-12-14T18:07:55.598647+00:00",
-    "sgs|data analyst admin clerk exp with hr profiling recruitment sales data entry or invoicing": "2026-12-14T12:07:28.223879+00:00",
     "shopee|senior data analyst": "2026-12-14T18:07:55.598647+00:00",
     "siteminder|senior software engineer": "2026-12-14T18:07:55.598647+00:00",
     "sm retail|senior data analyst sql powerbi tableau": "2026-12-15T04:07:28.017460+00:00",
     "stratpoint technologies|cloud engineer build": "2026-12-15T10:07:29.160314+00:00",
-    "supabase|software engineer ai tooling infrastructure": "2026-12-14T12:07:28.223879+00:00",
-    "supabase|software engineer turso": "2026-12-14T12:07:28.223879+00:00",
     "tenext ai|junior software engineer": "2026-12-15T02:07:25.828399+00:00",
     "the decision lab|remote ml data science engineer llm pipelines": "2026-12-15T08:07:27.876419+00:00",
     "the japan research institute limited philippine branch|senior software engineer java": "2026-12-15T02:07:25.828399+00:00",
