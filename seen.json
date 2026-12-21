@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 152,
-    "jsearch": 168,
-    "linkedin": 151
+    "indeed": 153,
+    "jsearch": 169,
+    "linkedin": 152
   },
   "last_fetch": {
     "himalayas": "2026-12-21T18:07:33.844565+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-21T19:07:35.124412+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-21T19:07:35.124412+00:00",
-    "weworkremotely": "2026-12-21T19:07:35.124412+00:00"
+    "remoteok": "2026-12-21T20:07:35.303090+00:00",
+    "weworkremotely": "2026-12-21T20:07:35.303090+00:00"
   },
   "pending": [],
   "recent": [
@@ -1863,7 +1863,6 @@
     "linkedin:4500702354": "2026-12-15T10:07:29.160314+00:00",
     "linkedin:4500713150": "2026-12-15T14:23:39.324194+00:00",
     "linkedin:4500940574": "2026-12-14T21:07:29.781021+00:00",
-    "linkedin:4500958998": "2026-12-14T20:07:27.276682+00:00",
     "linkedin:4501410446": "2026-12-15T02:07:25.828399+00:00",
     "linkedin:4501412312": "2026-12-15T02:07:25.828399+00:00",
     "linkedin:4501412496": "2026-12-15T03:07:25.906924+00:00",
@@ -1916,7 +1915,6 @@
     "tenext ai|junior software engineer": "2026-12-15T02:07:25.828399+00:00",
     "the decision lab|remote ml data science engineer llm pipelines": "2026-12-15T08:07:27.876419+00:00",
     "the japan research institute limited philippine branch|senior software engineer java": "2026-12-15T02:07:25.828399+00:00",
-    "ubiquity|data analyst people technology": "2026-12-14T20:07:27.276682+00:00",
     "unilab inc|data analytics data science for pooling": "2026-12-15T13:07:26.657092+00:00",
     "ust|senior software engineer net angular cloud native": "2026-12-14T22:07:27.675984+00:00",
     "vcluster labs|senior software engineer backend": "2026-12-16T09:07:25.693602+00:00",
