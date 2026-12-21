@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 149,
-    "jsearch": 165,
-    "linkedin": 148
+    "indeed": 150,
+    "jsearch": 166,
+    "linkedin": 149
   },
   "last_fetch": {
     "himalayas": "2026-12-21T15:07:31.838878+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-21T15:07:31.838878+00:00",
+    "jobicy": "2026-12-21T17:07:53.728000+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-21T16:07:20.649653+00:00",
-    "weworkremotely": "2026-12-21T16:07:20.649653+00:00"
+    "remoteok": "2026-12-21T17:07:53.728000+00:00",
+    "weworkremotely": "2026-12-21T17:07:53.728000+00:00"
   },
   "pending": [],
   "recent": [
@@ -1853,7 +1853,6 @@
     "jsearch:KCZRBWMp-EOJCcTjAAAAAA==": "2026-12-15T08:07:27.876419+00:00",
     "jsearch:Pe0KsDqXLiI71qrDAAAAAA==": "2026-12-15T03:07:25.906924+00:00",
     "jsearch:PtXW_DJAaPQ9ZYj2AAAAAA==": "2026-12-15T08:07:27.876419+00:00",
-    "jsearch:T3jqj0_0Yc2TDM6SAAAAAA==": "2026-12-14T16:07:26.336706+00:00",
     "jsearch:YHMQAtgujq0dOmavAAAAAA==": "2026-12-15T09:07:29.041486+00:00",
     "jsearch:f4-L1taJiYcMxaO8AAAAAA==": "2026-12-15T06:07:27.016424+00:00",
     "jsearch:nz-ndT3Re7JmBf1JAAAAAA==": "2026-12-15T10:07:29.160314+00:00",
@@ -1899,7 +1898,6 @@
     "adec innovations|data analyst i finance erp": "2026-12-15T08:07:27.876419+00:00",
     "analog devices|financial data analyst": "2026-12-15T18:07:25.243353+00:00",
     "ascendion engineering private limited|ai engineer": "2026-12-15T03:07:25.906924+00:00",
-    "aumtrend ph inc|integration software engineer": "2026-12-14T16:07:26.336706+00:00",
     "bespoke outsource services|ai engineer au client remote part time": "2026-12-15T07:07:27.206809+00:00",
     "cai computer aid inc|senior software engineer": "2026-12-15T01:07:25.681939+00:00",
     "calmar land development corporation|corporate planning analyst data analyst lucena": "2026-12-15T04:07:28.017460+00:00",
