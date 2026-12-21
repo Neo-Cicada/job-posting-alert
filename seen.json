@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 142,
-    "jsearch": 158,
-    "linkedin": 141
+    "indeed": 143,
+    "jsearch": 159,
+    "linkedin": 142
   },
   "last_fetch": {
     "himalayas": "2026-12-21T09:07:32.443068+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-21T09:07:32.443068+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-21T09:07:32.443068+00:00",
-    "weworkremotely": "2026-12-21T09:07:32.443068+00:00"
+    "remoteok": "2026-12-21T10:07:33.064517+00:00",
+    "weworkremotely": "2026-12-21T10:07:33.064517+00:00"
   },
   "pending": [],
   "recent": [
@@ -1862,7 +1862,6 @@
     "jsearch:PtXW_DJAaPQ9ZYj2AAAAAA==": "2026-12-15T08:07:27.876419+00:00",
     "jsearch:T3jqj0_0Yc2TDM6SAAAAAA==": "2026-12-14T16:07:26.336706+00:00",
     "jsearch:YHMQAtgujq0dOmavAAAAAA==": "2026-12-15T09:07:29.041486+00:00",
-    "jsearch:d4gYpPtP1mc-4wyTAAAAAA==": "2026-12-14T10:07:27.968188+00:00",
     "jsearch:dedvUIhMZU50bBQpAAAAAA==": "2026-12-14T12:07:28.223879+00:00",
     "jsearch:f4-L1taJiYcMxaO8AAAAAA==": "2026-12-15T06:07:27.016424+00:00",
     "jsearch:nz-ndT3Re7JmBf1JAAAAAA==": "2026-12-15T10:07:29.160314+00:00",
@@ -1930,7 +1929,6 @@
     "eclaro|senior cloud engineer": "2026-12-15T19:07:27.660992+00:00",
     "eclaro|software engineer i": "2026-12-15T16:07:31.328782+00:00",
     "encora management services philippines inc|data analyst adoption analyst": "2026-12-15T03:07:25.906924+00:00",
-    "esgaia|senior software engineer vue java cloud hybrid": "2026-12-14T10:07:27.968188+00:00",
     "global payments inc|senior java full stack software engineer": "2026-12-14T18:07:55.598647+00:00",
     "haring manok|data analyst": "2026-12-15T10:07:29.160314+00:00",
     "ibm|master data analyst spanish bilingual": "2026-12-15T05:07:25.567509+00:00",
