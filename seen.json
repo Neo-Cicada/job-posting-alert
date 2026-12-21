@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 154,
-    "jsearch": 170,
-    "linkedin": 153
+    "indeed": 155,
+    "jsearch": 171,
+    "linkedin": 154
   },
   "last_fetch": {
     "himalayas": "2026-12-21T21:07:32.418848+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-21T21:07:32.418848+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-21T21:07:32.418848+00:00",
-    "weworkremotely": "2026-12-21T21:07:32.418848+00:00"
+    "remoteok": "2026-12-21T22:07:33.318660+00:00",
+    "weworkremotely": "2026-12-21T22:07:33.318660+00:00"
   },
   "pending": [],
   "recent": [
@@ -1842,7 +1842,6 @@
     "indeed:fcca21e6f22e7eb9": "2026-12-15T10:07:29.160314+00:00",
     "jsearch:5WrmrWLyyuYMf6TDAAAAAA==": "2026-12-15T07:07:27.206809+00:00",
     "jsearch:9HwJlYhaEQ_yv_5dAAAAAA==": "2026-12-15T00:07:27.930594+00:00",
-    "jsearch:I9l5T7_FKQQEvRPMAAAAAA==": "2026-12-14T22:07:27.675984+00:00",
     "jsearch:KCZRBWMp-EOJCcTjAAAAAA==": "2026-12-15T08:07:27.876419+00:00",
     "jsearch:Pe0KsDqXLiI71qrDAAAAAA==": "2026-12-15T03:07:25.906924+00:00",
     "jsearch:PtXW_DJAaPQ9ZYj2AAAAAA==": "2026-12-15T08:07:27.876419+00:00",
@@ -1910,7 +1909,6 @@
     "the decision lab|remote ml data science engineer llm pipelines": "2026-12-15T08:07:27.876419+00:00",
     "the japan research institute limited philippine branch|senior software engineer java": "2026-12-15T02:07:25.828399+00:00",
     "unilab inc|data analytics data science for pooling": "2026-12-15T13:07:26.657092+00:00",
-    "ust|senior software engineer net angular cloud native": "2026-12-14T22:07:27.675984+00:00",
     "vcluster labs|senior software engineer backend": "2026-12-16T09:07:25.693602+00:00",
     "vertere global solutions inc|data analyst customer insights campaign analytics": "2026-12-15T08:07:27.876419+00:00",
     "vgsi|data analyst": "2026-12-15T01:07:25.681939+00:00",
