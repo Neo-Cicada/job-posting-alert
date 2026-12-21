@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 136,
-    "jsearch": 152,
-    "linkedin": 135
+    "indeed": 137,
+    "jsearch": 153,
+    "linkedin": 136
   },
   "last_fetch": {
     "himalayas": "2026-12-21T03:07:32.628916+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-21T03:07:32.628916+00:00",
+    "jobicy": "2026-12-21T05:07:34.979077+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-21T04:07:27.711043+00:00",
-    "weworkremotely": "2026-12-21T04:07:27.711043+00:00"
+    "remoteok": "2026-12-21T05:07:34.979077+00:00",
+    "weworkremotely": "2026-12-21T05:07:34.979077+00:00"
   },
   "pending": [],
   "recent": [
@@ -1851,7 +1851,6 @@
     "jobicy:168883": "2026-12-14T12:07:28.223879+00:00",
     "jobicy:168891": "2026-12-14T12:07:28.223879+00:00",
     "jsearch:0TrCRclp97XgvDp3AAAAAA==": "2026-12-14T06:07:27.890465+00:00",
-    "jsearch:4onBbsHny6HwkUAUAAAAAA==": "2026-12-14T05:07:26.392712+00:00",
     "jsearch:5WrmrWLyyuYMf6TDAAAAAA==": "2026-12-15T07:07:27.206809+00:00",
     "jsearch:7IdCV_FDS0K6-QUrAAAAAA==": "2026-12-14T07:07:39.161390+00:00",
     "jsearch:9HwJlYhaEQ_yv_5dAAAAAA==": "2026-12-15T00:07:27.930594+00:00",
@@ -1946,7 +1945,6 @@
     "iss market intelligence|enterprise junior data analyst": "2026-12-14T18:07:55.598647+00:00",
     "j k netwok services|mandarin logistics data analyst audit reconciliation": "2026-12-14T14:07:25.905555+00:00",
     "j k netwok services|mandarin logistics data analyst salary up to php80 000": "2026-12-14T21:07:29.781021+00:00",
-    "j k netwok services|mandarin software engineer logistics product on site": "2026-12-14T05:07:26.392712+00:00",
     "john hancock|lead data analyst": "2026-12-15T00:07:27.930594+00:00",
     "jp morgan chase|client data analyst": "2026-12-15T06:07:27.016424+00:00",
     "kredivo group|data analyst collections": "2026-12-15T08:07:27.876419+00:00",
