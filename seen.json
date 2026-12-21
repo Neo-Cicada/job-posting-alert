@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 146,
-    "jsearch": 162,
-    "linkedin": 145
+    "indeed": 147,
+    "jsearch": 163,
+    "linkedin": 146
   },
   "last_fetch": {
     "himalayas": "2026-12-21T12:07:32.303918+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-21T13:07:33.032533+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-21T13:07:33.032533+00:00",
-    "weworkremotely": "2026-12-21T13:07:33.032533+00:00"
+    "remoteok": "2026-12-21T14:07:32.381261+00:00",
+    "weworkremotely": "2026-12-21T14:07:32.381261+00:00"
   },
   "pending": [],
   "recent": [
@@ -1849,10 +1849,8 @@
     "jsearch:5WrmrWLyyuYMf6TDAAAAAA==": "2026-12-15T07:07:27.206809+00:00",
     "jsearch:9HwJlYhaEQ_yv_5dAAAAAA==": "2026-12-15T00:07:27.930594+00:00",
     "jsearch:BBAu9WWD7zHQYeLQAAAAAA==": "2026-12-14T19:07:27.911445+00:00",
-    "jsearch:BK5x5S3un-rNzxCrAAAAAA==": "2026-12-14T14:07:25.905555+00:00",
     "jsearch:I9l5T7_FKQQEvRPMAAAAAA==": "2026-12-14T22:07:27.675984+00:00",
     "jsearch:KCZRBWMp-EOJCcTjAAAAAA==": "2026-12-15T08:07:27.876419+00:00",
-    "jsearch:NSwTebh9w36nuSX_AAAAAA==": "2026-12-14T14:07:25.905555+00:00",
     "jsearch:Pe0KsDqXLiI71qrDAAAAAA==": "2026-12-15T03:07:25.906924+00:00",
     "jsearch:PtXW_DJAaPQ9ZYj2AAAAAA==": "2026-12-15T08:07:27.876419+00:00",
     "jsearch:T3jqj0_0Yc2TDM6SAAAAAA==": "2026-12-14T16:07:26.336706+00:00",
@@ -1925,7 +1923,6 @@
     "haring manok|data analyst": "2026-12-15T10:07:29.160314+00:00",
     "ibm|master data analyst spanish bilingual": "2026-12-15T05:07:25.567509+00:00",
     "iss market intelligence|enterprise junior data analyst": "2026-12-14T18:07:55.598647+00:00",
-    "j k netwok services|mandarin logistics data analyst audit reconciliation": "2026-12-14T14:07:25.905555+00:00",
     "j k netwok services|mandarin logistics data analyst salary up to php80 000": "2026-12-14T21:07:29.781021+00:00",
     "john hancock|lead data analyst": "2026-12-15T00:07:27.930594+00:00",
     "jp morgan chase|client data analyst": "2026-12-15T06:07:27.016424+00:00",
@@ -1957,7 +1954,6 @@
     "the japan research institute limited philippine branch|senior software engineer java": "2026-12-15T02:07:25.828399+00:00",
     "ubiquity|data analyst people technology": "2026-12-14T20:07:27.276682+00:00",
     "unilab inc|data analytics data science for pooling": "2026-12-15T13:07:26.657092+00:00",
-    "unitedhealth group|senior manager software engineer": "2026-12-14T14:07:25.905555+00:00",
     "ust|senior software engineer net angular cloud native": "2026-12-14T22:07:27.675984+00:00",
     "vcluster labs|senior software engineer backend": "2026-12-16T09:07:25.693602+00:00",
     "vertere global solutions inc|data analyst customer insights campaign analytics": "2026-12-15T08:07:27.876419+00:00",
