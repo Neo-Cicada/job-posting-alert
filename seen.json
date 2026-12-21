@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 153,
-    "jsearch": 169,
-    "linkedin": 152
+    "indeed": 154,
+    "jsearch": 170,
+    "linkedin": 153
   },
   "last_fetch": {
-    "himalayas": "2026-12-21T18:07:33.844565+00:00",
+    "himalayas": "2026-12-21T21:07:32.418848+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-21T19:07:35.124412+00:00",
+    "jobicy": "2026-12-21T21:07:32.418848+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-21T20:07:35.303090+00:00",
-    "weworkremotely": "2026-12-21T20:07:35.303090+00:00"
+    "remoteok": "2026-12-21T21:07:32.418848+00:00",
+    "weworkremotely": "2026-12-21T21:07:32.418848+00:00"
   },
   "pending": [],
   "recent": [
@@ -1823,7 +1823,6 @@
   "seen": {
     "himalayas:https://himalayas.app/companies/careerteam-llc/jobs/software-engineer-remote": "2026-12-16T00:07:25.057605+00:00",
     "himalayas:https://himalayas.app/companies/legalmatch-com/jobs/data-analyst-marketing-9099273462": "2026-12-21T00:07:32.258866+00:00",
-    "himalayas:https://himalayas.app/companies/offshore-247-pty-ltd/jobs/ai-engineer-langgraph-and-rag": "2026-12-14T21:07:29.781021+00:00",
     "himalayas:https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482": "2026-12-16T09:07:25.693602+00:00",
     "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications": "2026-12-19T03:07:32.625064+00:00",
     "indeed:18f79a872f4692bc": "2026-12-15T12:07:24.965923+00:00",
@@ -1850,7 +1849,6 @@
     "jsearch:YHMQAtgujq0dOmavAAAAAA==": "2026-12-15T09:07:29.041486+00:00",
     "jsearch:f4-L1taJiYcMxaO8AAAAAA==": "2026-12-15T06:07:27.016424+00:00",
     "jsearch:nz-ndT3Re7JmBf1JAAAAAA==": "2026-12-15T10:07:29.160314+00:00",
-    "jsearch:xJJk1Kq58yF_Q-H0AAAAAA==": "2026-12-14T21:07:29.781021+00:00",
     "jsearch:zUCci7MRJqKHCz97AAAAAA==": "2026-12-15T05:07:25.567509+00:00",
     "linkedin:4476858281": "2026-12-15T13:07:26.657092+00:00",
     "linkedin:4484644143": "2026-12-15T18:07:25.243353+00:00",
@@ -1862,7 +1860,6 @@
     "linkedin:4500383241": "2026-12-15T09:07:29.041486+00:00",
     "linkedin:4500702354": "2026-12-15T10:07:29.160314+00:00",
     "linkedin:4500713150": "2026-12-15T14:23:39.324194+00:00",
-    "linkedin:4500940574": "2026-12-14T21:07:29.781021+00:00",
     "linkedin:4501410446": "2026-12-15T02:07:25.828399+00:00",
     "linkedin:4501412312": "2026-12-15T02:07:25.828399+00:00",
     "linkedin:4501412496": "2026-12-15T03:07:25.906924+00:00",
@@ -1894,7 +1891,6 @@
     "encora management services philippines inc|data analyst adoption analyst": "2026-12-15T03:07:25.906924+00:00",
     "haring manok|data analyst": "2026-12-15T10:07:29.160314+00:00",
     "ibm|master data analyst spanish bilingual": "2026-12-15T05:07:25.567509+00:00",
-    "j k netwok services|mandarin logistics data analyst salary up to php80 000": "2026-12-14T21:07:29.781021+00:00",
     "john hancock|lead data analyst": "2026-12-15T00:07:27.930594+00:00",
     "jp morgan chase|client data analyst": "2026-12-15T06:07:27.016424+00:00",
     "kredivo group|data analyst collections": "2026-12-15T08:07:27.876419+00:00",
@@ -1903,9 +1899,7 @@
     "new york global consultants inc nygci|itsm data analyst": "2026-12-15T14:23:39.324194+00:00",
     "nispi|data sciencetist project based": "2026-12-15T03:07:25.906924+00:00",
     "officium bpo|marketing ai engineer": "2026-12-15T10:07:29.160314+00:00",
-    "offshore 247 pty ltd|ai engineer langgraph and rag": "2026-12-14T21:07:29.781021+00:00",
     "our clients|hr master data analyst": "2026-12-16T01:07:27.656805+00:00",
-    "outsourcey|senior ai full stack software engineer": "2026-12-14T21:07:29.781021+00:00",
     "pilmico foods corporation|cost data analyst": "2026-12-15T17:07:28.087641+00:00",
     "private advertiser|ai engineer": "2026-12-15T09:07:29.041486+00:00",
     "regal rexnord corporation|data analyst ii": "2026-12-15T11:07:28.823617+00:00",
