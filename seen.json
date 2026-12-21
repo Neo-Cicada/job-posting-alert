@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 134,
-    "jsearch": 150,
-    "linkedin": 133
+    "indeed": 135,
+    "jsearch": 151,
+    "linkedin": 134
   },
   "last_fetch": {
-    "himalayas": "2026-12-21T00:07:32.258866+00:00",
+    "himalayas": "2026-12-21T03:07:32.628916+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-21T01:07:31.256964+00:00",
+    "jobicy": "2026-12-21T03:07:32.628916+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-21T02:07:30.548561+00:00",
-    "weworkremotely": "2026-12-21T02:07:30.548561+00:00"
+    "remoteok": "2026-12-21T03:07:32.628916+00:00",
+    "weworkremotely": "2026-12-21T03:07:32.628916+00:00"
   },
   "pending": [],
   "recent": [
@@ -1822,7 +1822,6 @@
   ],
   "seen": {
     "himalayas:https://himalayas.app/companies/careerteam-llc/jobs/software-engineer-remote": "2026-12-16T00:07:25.057605+00:00",
-    "himalayas:https://himalayas.app/companies/etonhouse-bhutan/jobs/senior-software-engineer-ai-platform": "2026-12-14T03:07:26.032218+00:00",
     "himalayas:https://himalayas.app/companies/legalmatch-com/jobs/data-analyst-marketing-9099273462": "2026-12-21T00:07:32.258866+00:00",
     "himalayas:https://himalayas.app/companies/offshore-247-pty-ltd/jobs/ai-engineer-langgraph-and-rag": "2026-12-14T21:07:29.781021+00:00",
     "himalayas:https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482": "2026-12-16T09:07:25.693602+00:00",
@@ -1939,7 +1938,6 @@
     "eclaro|software engineer level iii power platform developer": "2026-12-14T08:07:27.813871+00:00",
     "encora management services philippines inc|data analyst adoption analyst": "2026-12-15T03:07:25.906924+00:00",
     "esgaia|senior software engineer vue java cloud hybrid": "2026-12-14T10:07:27.968188+00:00",
-    "etonhouse bhutan|senior software engineer ai platform": "2026-12-14T03:07:26.032218+00:00",
     "external jobs|senior software engineer operations foundations": "2026-12-14T06:07:27.890465+00:00",
     "external jobs|software engineer expenses team": "2026-12-14T07:07:39.161390+00:00",
     "global payments inc|senior java full stack software engineer": "2026-12-14T18:07:55.598647+00:00",
