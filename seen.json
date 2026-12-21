@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 145,
-    "jsearch": 161,
-    "linkedin": 144
+    "indeed": 146,
+    "jsearch": 162,
+    "linkedin": 145
   },
   "last_fetch": {
     "himalayas": "2026-12-21T12:07:32.303918+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-21T11:07:33.433950+00:00",
+    "jobicy": "2026-12-21T13:07:33.032533+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-21T12:07:32.303918+00:00",
-    "weworkremotely": "2026-12-21T12:07:32.303918+00:00"
+    "remoteok": "2026-12-21T13:07:33.032533+00:00",
+    "weworkremotely": "2026-12-21T13:07:33.032533+00:00"
   },
   "pending": [],
   "recent": [
@@ -1827,7 +1827,6 @@
     "himalayas:https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482": "2026-12-16T09:07:25.693602+00:00",
     "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications": "2026-12-19T03:07:32.625064+00:00",
     "indeed:18f79a872f4692bc": "2026-12-15T12:07:24.965923+00:00",
-    "indeed:3c932c6e457ea8cd": "2026-12-14T13:07:27.328033+00:00",
     "indeed:3c9e9359fb87622f": "2026-12-14T18:07:55.598647+00:00",
     "indeed:51cfa4a9b5b0e9fb": "2026-12-15T08:07:27.876419+00:00",
     "indeed:5318b01ba1104e89": "2026-12-15T01:07:25.681939+00:00",
@@ -1899,7 +1898,6 @@
   },
   "sent_posts": {
     "aboitiz foods|cost data analyst": "2026-12-15T12:07:24.965923+00:00",
-    "adahi tech|staff data analyst": "2026-12-14T13:07:27.328033+00:00",
     "adec innovations|data analyst i finance erp": "2026-12-15T08:07:27.876419+00:00",
     "analog devices|financial data analyst": "2026-12-15T18:07:25.243353+00:00",
     "ascendion engineering private limited|ai engineer": "2026-12-15T03:07:25.906924+00:00",
