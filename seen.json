@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 137,
-    "jsearch": 153,
-    "linkedin": 136
+    "indeed": 138,
+    "jsearch": 154,
+    "linkedin": 137
   },
   "last_fetch": {
-    "himalayas": "2026-12-21T03:07:32.628916+00:00",
+    "himalayas": "2026-12-21T06:07:31.878169+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-21T05:07:34.979077+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-21T05:07:34.979077+00:00",
-    "weworkremotely": "2026-12-21T05:07:34.979077+00:00"
+    "remoteok": "2026-12-21T06:07:31.878169+00:00",
+    "weworkremotely": "2026-12-21T06:07:31.878169+00:00"
   },
   "pending": [],
   "recent": [
@@ -1850,7 +1850,6 @@
     "indeed:fcca21e6f22e7eb9": "2026-12-15T10:07:29.160314+00:00",
     "jobicy:168883": "2026-12-14T12:07:28.223879+00:00",
     "jobicy:168891": "2026-12-14T12:07:28.223879+00:00",
-    "jsearch:0TrCRclp97XgvDp3AAAAAA==": "2026-12-14T06:07:27.890465+00:00",
     "jsearch:5WrmrWLyyuYMf6TDAAAAAA==": "2026-12-15T07:07:27.206809+00:00",
     "jsearch:7IdCV_FDS0K6-QUrAAAAAA==": "2026-12-14T07:07:39.161390+00:00",
     "jsearch:9HwJlYhaEQ_yv_5dAAAAAA==": "2026-12-15T00:07:27.930594+00:00",
@@ -1868,7 +1867,6 @@
     "jsearch:dedvUIhMZU50bBQpAAAAAA==": "2026-12-14T12:07:28.223879+00:00",
     "jsearch:f4-L1taJiYcMxaO8AAAAAA==": "2026-12-15T06:07:27.016424+00:00",
     "jsearch:i2y2Lr3hr0Gk6nuzAAAAAA==": "2026-12-14T07:07:39.161390+00:00",
-    "jsearch:jFJ3k4j6tPjNpQPcAAAAAA==": "2026-12-14T06:07:27.890465+00:00",
     "jsearch:nz-ndT3Re7JmBf1JAAAAAA==": "2026-12-15T10:07:29.160314+00:00",
     "jsearch:x86SSGOEvUozZSfAAAAAAA==": "2026-12-14T11:07:26.000166+00:00",
     "jsearch:xJJk1Kq58yF_Q-H0AAAAAA==": "2026-12-14T21:07:29.781021+00:00",
@@ -1937,7 +1935,6 @@
     "eclaro|software engineer level iii power platform developer": "2026-12-14T08:07:27.813871+00:00",
     "encora management services philippines inc|data analyst adoption analyst": "2026-12-15T03:07:25.906924+00:00",
     "esgaia|senior software engineer vue java cloud hybrid": "2026-12-14T10:07:27.968188+00:00",
-    "external jobs|senior software engineer operations foundations": "2026-12-14T06:07:27.890465+00:00",
     "external jobs|software engineer expenses team": "2026-12-14T07:07:39.161390+00:00",
     "global payments inc|senior java full stack software engineer": "2026-12-14T18:07:55.598647+00:00",
     "haring manok|data analyst": "2026-12-15T10:07:29.160314+00:00",
@@ -1957,7 +1954,6 @@
     "nispi|data sciencetist project based": "2026-12-15T03:07:25.906924+00:00",
     "officium bpo|marketing ai engineer": "2026-12-15T10:07:29.160314+00:00",
     "offshore 247 pty ltd|ai engineer langgraph and rag": "2026-12-14T21:07:29.781021+00:00",
-    "our clients|end to end software engineer hybrid night shift": "2026-12-14T06:07:27.890465+00:00",
     "our clients|hr master data analyst": "2026-12-16T01:07:27.656805+00:00",
     "outsourcey|senior ai full stack software engineer": "2026-12-14T21:07:29.781021+00:00",
     "peoples credit network finance co inc|data analyst specialist": "2026-12-14T18:07:55.598647+00:00",
