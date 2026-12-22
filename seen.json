@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 176,
-    "jsearch": 192,
-    "linkedin": 175
+    "indeed": 177,
+    "jsearch": 193,
+    "linkedin": 176
   },
   "last_fetch": {
-    "himalayas": "2026-12-22T15:07:32.460002+00:00",
+    "himalayas": "2026-12-22T18:07:31.077578+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-22T17:07:34.898589+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-22T17:07:34.898589+00:00",
-    "weworkremotely": "2026-12-22T17:07:34.898589+00:00"
+    "remoteok": "2026-12-22T18:07:31.077578+00:00",
+    "weworkremotely": "2026-12-22T18:07:31.077578+00:00"
   },
   "pending": [],
   "recent": [
@@ -1830,13 +1830,10 @@
     "indeed:bd046205c9a037f9": "2026-12-15T20:07:26.918581+00:00",
     "indeed:eba78b51a95e4c57": "2026-12-16T01:07:27.656805+00:00",
     "jobicy:150994": "2026-12-22T07:07:55.545006+00:00",
-    "linkedin:4484644143": "2026-12-15T18:07:25.243353+00:00",
     "linkedin:4486101810": "2026-12-15T19:07:27.660992+00:00",
-    "linkedin:4502710756": "2026-12-15T18:07:25.243353+00:00",
     "weworkremotely:https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1": "2026-12-16T19:07:36.479097+00:00"
   },
   "sent_posts": {
-    "analog devices|financial data analyst": "2026-12-15T18:07:25.243353+00:00",
     "canonical|software engineer secure container images": "2026-12-22T07:07:55.545006+00:00",
     "careerteam llc|software engineer remote": "2026-12-16T00:07:25.057605+00:00",
     "collaboration ai|senior software engineer": "2026-12-16T19:07:36.479097+00:00",
