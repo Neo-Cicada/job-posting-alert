@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 164,
-    "jsearch": 180,
-    "linkedin": 163
+    "indeed": 165,
+    "jsearch": 181,
+    "linkedin": 164
   },
   "last_fetch": {
     "himalayas": "2026-12-22T06:07:33.982530+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-22T05:07:29.739225+00:00",
+    "jobicy": "2026-12-22T07:07:55.545006+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-22T06:07:33.982530+00:00",
-    "weworkremotely": "2026-12-22T06:07:33.982530+00:00"
+    "remoteok": "2026-12-22T07:07:55.545006+00:00",
+    "weworkremotely": "2026-12-22T07:07:55.545006+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "jobicy:150994",
+      "title": "Software Engineer - Secure Container Images",
+      "company": "Canonical",
+      "location": "Anywhere",
+      "pay": null,
+      "posted_at": "2026-12-22T02:36:45+00:00",
+      "url": "https://jobicy.com/jobs/150994-software-engineer-secure-container-images",
+      "source": "Jobicy",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "With more than 10 billion pulls, Canonical's container images are trusted by developers worldwide to build and run software securely and at scale. That trust rests on our commitment to hardened…"
+    },
     {
       "id": "remoteok:1139343",
       "title": "Senior Manager, Software Engineering",
@@ -1803,23 +1820,6 @@
       "level": null,
       "tags": [],
       "summary": "Headquarters: New York, NY, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment",
-      "title": "Staff+ Software Engineer, Deployment",
-      "company": "Anthropic",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-12-13T18:31:35+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI…"
     }
   ],
   "seen": {
@@ -1836,7 +1836,7 @@
     "indeed:f0e44aa8cda5e474": "2026-12-15T10:07:29.160314+00:00",
     "indeed:f63580466c1afcce": "2026-12-15T11:07:28.823617+00:00",
     "indeed:fcca21e6f22e7eb9": "2026-12-15T10:07:29.160314+00:00",
-    "jsearch:5WrmrWLyyuYMf6TDAAAAAA==": "2026-12-15T07:07:27.206809+00:00",
+    "jobicy:150994": "2026-12-22T07:07:55.545006+00:00",
     "jsearch:KCZRBWMp-EOJCcTjAAAAAA==": "2026-12-15T08:07:27.876419+00:00",
     "jsearch:PtXW_DJAaPQ9ZYj2AAAAAA==": "2026-12-15T08:07:27.876419+00:00",
     "jsearch:YHMQAtgujq0dOmavAAAAAA==": "2026-12-15T09:07:29.041486+00:00",
@@ -1860,7 +1860,7 @@
     "aboitiz foods|cost data analyst": "2026-12-15T12:07:24.965923+00:00",
     "adec innovations|data analyst i finance erp": "2026-12-15T08:07:27.876419+00:00",
     "analog devices|financial data analyst": "2026-12-15T18:07:25.243353+00:00",
-    "bespoke outsource services|ai engineer au client remote part time": "2026-12-15T07:07:27.206809+00:00",
+    "canonical|software engineer secure container images": "2026-12-22T07:07:55.545006+00:00",
     "careerteam llc|software engineer remote": "2026-12-16T00:07:25.057605+00:00",
     "collaboration ai|senior software engineer": "2026-12-16T19:07:36.479097+00:00",
     "comrise|junior data analyst": "2026-12-15T08:07:27.876419+00:00",
