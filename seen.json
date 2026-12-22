@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 158,
-    "jsearch": 174,
-    "linkedin": 157
+    "indeed": 159,
+    "jsearch": 175,
+    "linkedin": 158
   },
   "last_fetch": {
     "himalayas": "2026-12-22T00:07:29.924335+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-22T00:58:47.695162+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-22T00:58:47.695162+00:00",
-    "weworkremotely": "2026-12-22T00:58:47.695162+00:00"
+    "remoteok": "2026-12-22T01:07:33.026428+00:00",
+    "weworkremotely": "2026-12-22T01:07:33.026428+00:00"
   },
   "pending": [],
   "recent": [
@@ -1829,12 +1829,9 @@
     "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications": "2026-12-19T03:07:32.625064+00:00",
     "indeed:18f79a872f4692bc": "2026-12-15T12:07:24.965923+00:00",
     "indeed:51cfa4a9b5b0e9fb": "2026-12-15T08:07:27.876419+00:00",
-    "indeed:5318b01ba1104e89": "2026-12-15T01:07:25.681939+00:00",
     "indeed:5d64f0310e787237": "2026-12-15T04:07:28.017460+00:00",
     "indeed:62627500cff6d709": "2026-12-15T03:07:25.906924+00:00",
-    "indeed:98dd5067d8709d59": "2026-12-15T01:07:25.681939+00:00",
     "indeed:a3c9d139c6fc9c72": "2026-12-15T03:07:25.906924+00:00",
-    "indeed:a45dea7589fa0e53": "2026-12-15T01:07:25.681939+00:00",
     "indeed:ac96324626c3157e": "2026-12-15T17:07:28.087641+00:00",
     "indeed:bd046205c9a037f9": "2026-12-15T20:07:26.918581+00:00",
     "indeed:e47791ee9277f360": "2026-12-15T09:07:29.041486+00:00",
@@ -1877,7 +1874,6 @@
     "analog devices|financial data analyst": "2026-12-15T18:07:25.243353+00:00",
     "ascendion engineering private limited|ai engineer": "2026-12-15T03:07:25.906924+00:00",
     "bespoke outsource services|ai engineer au client remote part time": "2026-12-15T07:07:27.206809+00:00",
-    "cai computer aid inc|senior software engineer": "2026-12-15T01:07:25.681939+00:00",
     "calmar land development corporation|corporate planning analyst data analyst lucena": "2026-12-15T04:07:28.017460+00:00",
     "careerteam llc|software engineer remote": "2026-12-16T00:07:25.057605+00:00",
     "client accelerators|remote data analyst growth strategy insights": "2026-12-15T03:07:25.906924+00:00",
@@ -1911,8 +1907,6 @@
     "unilab inc|data analytics data science for pooling": "2026-12-15T13:07:26.657092+00:00",
     "vcluster labs|senior software engineer backend": "2026-12-16T09:07:25.693602+00:00",
     "vertere global solutions inc|data analyst customer insights campaign analytics": "2026-12-15T08:07:27.876419+00:00",
-    "vgsi|data analyst": "2026-12-15T01:07:25.681939+00:00",
-    "vital kinetcs physical therapy clinic|junior data analyst open to fresh graduates": "2026-12-15T01:07:25.681939+00:00",
     "wansom ai|ai engineer llm applications": "2026-12-19T03:07:32.625064+00:00",
     "woofy incorporated|junior data analyst operations": "2026-12-15T09:07:29.041486+00:00",
     "xtendops philippines inc|data analyst on site": "2026-12-15T20:07:26.918581+00:00"
