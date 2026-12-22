@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 170,
-    "jsearch": 186,
-    "linkedin": 169
+    "indeed": 171,
+    "jsearch": 187,
+    "linkedin": 170
   },
   "last_fetch": {
     "himalayas": "2026-12-22T12:07:32.849556+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-22T11:07:32.215920+00:00",
+    "jobicy": "2026-12-22T13:07:32.763907+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-22T12:07:32.849556+00:00",
-    "weworkremotely": "2026-12-22T12:07:32.849556+00:00"
+    "remoteok": "2026-12-22T13:07:32.763907+00:00",
+    "weworkremotely": "2026-12-22T13:07:32.763907+00:00"
   },
   "pending": [],
   "recent": [
@@ -1831,7 +1831,6 @@
     "indeed:bd046205c9a037f9": "2026-12-15T20:07:26.918581+00:00",
     "indeed:eba78b51a95e4c57": "2026-12-16T01:07:27.656805+00:00",
     "jobicy:150994": "2026-12-22T07:07:55.545006+00:00",
-    "linkedin:4476858281": "2026-12-15T13:07:26.657092+00:00",
     "linkedin:4484644143": "2026-12-15T18:07:25.243353+00:00",
     "linkedin:4486101810": "2026-12-15T19:07:27.660992+00:00",
     "linkedin:4494101798": "2026-12-15T16:07:31.328782+00:00",
@@ -1852,7 +1851,6 @@
     "new york global consultants inc nygci|itsm data analyst": "2026-12-15T14:23:39.324194+00:00",
     "our clients|hr master data analyst": "2026-12-16T01:07:27.656805+00:00",
     "pilmico foods corporation|cost data analyst": "2026-12-15T17:07:28.087641+00:00",
-    "unilab inc|data analytics data science for pooling": "2026-12-15T13:07:26.657092+00:00",
     "vcluster labs|senior software engineer backend": "2026-12-16T09:07:25.693602+00:00",
     "wansom ai|ai engineer llm applications": "2026-12-19T03:07:32.625064+00:00",
     "xtendops philippines inc|data analyst on site": "2026-12-15T20:07:26.918581+00:00"
