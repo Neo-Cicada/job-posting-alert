@@ -5,21 +5,40 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 156,
-    "jsearch": 172,
-    "linkedin": 155
+    "indeed": 157,
+    "jsearch": 173,
+    "linkedin": 156
   },
   "last_fetch": {
-    "himalayas": "2026-12-21T21:07:32.418848+00:00",
+    "himalayas": "2026-12-22T00:07:29.924335+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-21T23:07:35.530561+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-21T23:07:35.530561+00:00",
-    "weworkremotely": "2026-12-21T23:07:35.530561+00:00"
+    "remoteok": "2026-12-22T00:07:29.924335+00:00",
+    "weworkremotely": "2026-12-22T00:07:29.924335+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "remoteok:1139343",
+      "title": "Senior Manager, Software Engineering",
+      "company": "Freenome",
+      "location": "Worldwide",
+      "pay": null,
+      "posted_at": "2026-12-21T00:00:10+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
+      "source": "Remote OK",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "programming"
+      ],
+      "summary": "About this opportunity: As a Senior Manager, Software Engineering you will join our team to build and manage a team developing Freenome’s engineering software platform that is part of our diagnostic…"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/legalmatch-com/jobs/data-analyst-marketing-9099273462",
       "title": "Data Analyst - Marketing",
@@ -1801,23 +1820,6 @@
       "level": null,
       "tags": [],
       "summary": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI…"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/wrs-health/jobs/ai-engineer-1311888267",
-      "title": "AI Engineer",
-      "company": "WRS Health",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-12-13T17:47:34+00:00",
-      "url": "https://himalayas.app/companies/wrs-health/jobs/ai-engineer-1311888267?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Contract",
-      "work_setup": "Remote",
-      "level": "Mid-level",
-      "tags": [],
-      "summary": "Company Overview Voted #1 EHR by PC Mag, WRS Health delivers a fully integrated cloud based EMR and practice management solutions to its clients."
     }
   ],
   "seen": {
@@ -1841,7 +1843,6 @@
     "indeed:f63580466c1afcce": "2026-12-15T11:07:28.823617+00:00",
     "indeed:fcca21e6f22e7eb9": "2026-12-15T10:07:29.160314+00:00",
     "jsearch:5WrmrWLyyuYMf6TDAAAAAA==": "2026-12-15T07:07:27.206809+00:00",
-    "jsearch:9HwJlYhaEQ_yv_5dAAAAAA==": "2026-12-15T00:07:27.930594+00:00",
     "jsearch:KCZRBWMp-EOJCcTjAAAAAA==": "2026-12-15T08:07:27.876419+00:00",
     "jsearch:Pe0KsDqXLiI71qrDAAAAAA==": "2026-12-15T03:07:25.906924+00:00",
     "jsearch:PtXW_DJAaPQ9ZYj2AAAAAA==": "2026-12-15T08:07:27.876419+00:00",
@@ -1890,7 +1891,6 @@
     "encora management services philippines inc|data analyst adoption analyst": "2026-12-15T03:07:25.906924+00:00",
     "haring manok|data analyst": "2026-12-15T10:07:29.160314+00:00",
     "ibm|master data analyst spanish bilingual": "2026-12-15T05:07:25.567509+00:00",
-    "john hancock|lead data analyst": "2026-12-15T00:07:27.930594+00:00",
     "jp morgan chase|client data analyst": "2026-12-15T06:07:27.016424+00:00",
     "kredivo group|data analyst collections": "2026-12-15T08:07:27.876419+00:00",
     "legalmatch com|data analyst marketing": "2026-12-21T00:07:32.258866+00:00",
