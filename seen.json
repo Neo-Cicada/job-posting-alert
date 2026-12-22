@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 161,
-    "jsearch": 177,
-    "linkedin": 160
+    "indeed": 162,
+    "jsearch": 178,
+    "linkedin": 161
   },
   "last_fetch": {
     "himalayas": "2026-12-22T03:07:32.232251+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-22T03:07:32.232251+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-22T03:07:32.232251+00:00",
-    "weworkremotely": "2026-12-22T03:07:32.232251+00:00"
+    "remoteok": "2026-12-22T04:07:33.706577+00:00",
+    "weworkremotely": "2026-12-22T04:07:33.706577+00:00"
   },
   "pending": [],
   "recent": [
@@ -1829,7 +1829,6 @@
     "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications": "2026-12-19T03:07:32.625064+00:00",
     "indeed:18f79a872f4692bc": "2026-12-15T12:07:24.965923+00:00",
     "indeed:51cfa4a9b5b0e9fb": "2026-12-15T08:07:27.876419+00:00",
-    "indeed:5d64f0310e787237": "2026-12-15T04:07:28.017460+00:00",
     "indeed:ac96324626c3157e": "2026-12-15T17:07:28.087641+00:00",
     "indeed:bd046205c9a037f9": "2026-12-15T20:07:26.918581+00:00",
     "indeed:e47791ee9277f360": "2026-12-15T09:07:29.041486+00:00",
@@ -1849,12 +1848,10 @@
     "linkedin:4486101810": "2026-12-15T19:07:27.660992+00:00",
     "linkedin:4493615651": "2026-12-15T08:07:27.876419+00:00",
     "linkedin:4494101798": "2026-12-15T16:07:31.328782+00:00",
-    "linkedin:4494300403": "2026-12-15T04:07:28.017460+00:00",
     "linkedin:4494904206": "2026-12-15T14:23:39.324194+00:00",
     "linkedin:4500383241": "2026-12-15T09:07:29.041486+00:00",
     "linkedin:4500702354": "2026-12-15T10:07:29.160314+00:00",
     "linkedin:4500713150": "2026-12-15T14:23:39.324194+00:00",
-    "linkedin:4501422311": "2026-12-15T04:07:28.017460+00:00",
     "linkedin:4501422867": "2026-12-15T06:07:27.016424+00:00",
     "linkedin:4501437434": "2026-12-15T08:07:27.876419+00:00",
     "linkedin:4501487343": "2026-12-15T16:07:31.328782+00:00",
@@ -1867,10 +1864,8 @@
     "adec innovations|data analyst i finance erp": "2026-12-15T08:07:27.876419+00:00",
     "analog devices|financial data analyst": "2026-12-15T18:07:25.243353+00:00",
     "bespoke outsource services|ai engineer au client remote part time": "2026-12-15T07:07:27.206809+00:00",
-    "calmar land development corporation|corporate planning analyst data analyst lucena": "2026-12-15T04:07:28.017460+00:00",
     "careerteam llc|software engineer remote": "2026-12-16T00:07:25.057605+00:00",
     "collaboration ai|senior software engineer": "2026-12-16T19:07:36.479097+00:00",
-    "comrise|ai engineer junior mid level": "2026-12-15T04:07:28.017460+00:00",
     "comrise|junior ai engineer": "2026-12-15T06:07:27.016424+00:00",
     "comrise|junior data analyst": "2026-12-15T08:07:27.876419+00:00",
     "concentrix|amc data analyst consultant": "2026-12-15T12:07:24.965923+00:00",
@@ -1889,7 +1884,6 @@
     "private advertiser|ai engineer": "2026-12-15T09:07:29.041486+00:00",
     "regal rexnord corporation|data analyst ii": "2026-12-15T11:07:28.823617+00:00",
     "regal rexnord|data analyst ii": "2026-12-15T10:07:29.160314+00:00",
-    "sm retail|senior data analyst sql powerbi tableau": "2026-12-15T04:07:28.017460+00:00",
     "stratpoint technologies|cloud engineer build": "2026-12-15T10:07:29.160314+00:00",
     "the decision lab|remote ml data science engineer llm pipelines": "2026-12-15T08:07:27.876419+00:00",
     "unilab inc|data analytics data science for pooling": "2026-12-15T13:07:26.657092+00:00",
