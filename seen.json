@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 159,
-    "jsearch": 175,
-    "linkedin": 158
+    "indeed": 160,
+    "jsearch": 176,
+    "linkedin": 159
   },
   "last_fetch": {
     "himalayas": "2026-12-22T00:07:29.924335+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-22T00:58:47.695162+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-22T01:07:33.026428+00:00",
-    "weworkremotely": "2026-12-22T01:07:33.026428+00:00"
+    "remoteok": "2026-12-22T02:07:46.237657+00:00",
+    "weworkremotely": "2026-12-22T02:07:46.237657+00:00"
   },
   "pending": [],
   "recent": [
@@ -1857,8 +1857,6 @@
     "linkedin:4500383241": "2026-12-15T09:07:29.041486+00:00",
     "linkedin:4500702354": "2026-12-15T10:07:29.160314+00:00",
     "linkedin:4500713150": "2026-12-15T14:23:39.324194+00:00",
-    "linkedin:4501410446": "2026-12-15T02:07:25.828399+00:00",
-    "linkedin:4501412312": "2026-12-15T02:07:25.828399+00:00",
     "linkedin:4501412496": "2026-12-15T03:07:25.906924+00:00",
     "linkedin:4501422311": "2026-12-15T04:07:28.017460+00:00",
     "linkedin:4501422867": "2026-12-15T06:07:27.016424+00:00",
@@ -1901,9 +1899,7 @@
     "regal rexnord|data analyst ii": "2026-12-15T10:07:29.160314+00:00",
     "sm retail|senior data analyst sql powerbi tableau": "2026-12-15T04:07:28.017460+00:00",
     "stratpoint technologies|cloud engineer build": "2026-12-15T10:07:29.160314+00:00",
-    "tenext ai|junior software engineer": "2026-12-15T02:07:25.828399+00:00",
     "the decision lab|remote ml data science engineer llm pipelines": "2026-12-15T08:07:27.876419+00:00",
-    "the japan research institute limited philippine branch|senior software engineer java": "2026-12-15T02:07:25.828399+00:00",
     "unilab inc|data analytics data science for pooling": "2026-12-15T13:07:26.657092+00:00",
     "vcluster labs|senior software engineer backend": "2026-12-16T09:07:25.693602+00:00",
     "vertere global solutions inc|data analyst customer insights campaign analytics": "2026-12-15T08:07:27.876419+00:00",
