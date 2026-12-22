@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 163,
-    "jsearch": 179,
-    "linkedin": 162
+    "indeed": 164,
+    "jsearch": 180,
+    "linkedin": 163
   },
   "last_fetch": {
-    "himalayas": "2026-12-22T03:07:32.232251+00:00",
+    "himalayas": "2026-12-22T06:07:33.982530+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-22T05:07:29.739225+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-22T05:07:29.739225+00:00",
-    "weworkremotely": "2026-12-22T05:07:29.739225+00:00"
+    "remoteok": "2026-12-22T06:07:33.982530+00:00",
+    "weworkremotely": "2026-12-22T06:07:33.982530+00:00"
   },
   "pending": [],
   "recent": [
@@ -1840,7 +1840,6 @@
     "jsearch:KCZRBWMp-EOJCcTjAAAAAA==": "2026-12-15T08:07:27.876419+00:00",
     "jsearch:PtXW_DJAaPQ9ZYj2AAAAAA==": "2026-12-15T08:07:27.876419+00:00",
     "jsearch:YHMQAtgujq0dOmavAAAAAA==": "2026-12-15T09:07:29.041486+00:00",
-    "jsearch:f4-L1taJiYcMxaO8AAAAAA==": "2026-12-15T06:07:27.016424+00:00",
     "jsearch:nz-ndT3Re7JmBf1JAAAAAA==": "2026-12-15T10:07:29.160314+00:00",
     "linkedin:4476858281": "2026-12-15T13:07:26.657092+00:00",
     "linkedin:4484644143": "2026-12-15T18:07:25.243353+00:00",
@@ -1851,7 +1850,6 @@
     "linkedin:4500383241": "2026-12-15T09:07:29.041486+00:00",
     "linkedin:4500702354": "2026-12-15T10:07:29.160314+00:00",
     "linkedin:4500713150": "2026-12-15T14:23:39.324194+00:00",
-    "linkedin:4501422867": "2026-12-15T06:07:27.016424+00:00",
     "linkedin:4501437434": "2026-12-15T08:07:27.876419+00:00",
     "linkedin:4501487343": "2026-12-15T16:07:31.328782+00:00",
     "linkedin:4502655345": "2026-12-15T12:07:24.965923+00:00",
@@ -1865,13 +1863,11 @@
     "bespoke outsource services|ai engineer au client remote part time": "2026-12-15T07:07:27.206809+00:00",
     "careerteam llc|software engineer remote": "2026-12-16T00:07:25.057605+00:00",
     "collaboration ai|senior software engineer": "2026-12-16T19:07:36.479097+00:00",
-    "comrise|junior ai engineer": "2026-12-15T06:07:27.016424+00:00",
     "comrise|junior data analyst": "2026-12-15T08:07:27.876419+00:00",
     "concentrix|amc data analyst consultant": "2026-12-15T12:07:24.965923+00:00",
     "eclaro|senior cloud engineer": "2026-12-15T19:07:27.660992+00:00",
     "eclaro|software engineer i": "2026-12-15T16:07:31.328782+00:00",
     "haring manok|data analyst": "2026-12-15T10:07:29.160314+00:00",
-    "jp morgan chase|client data analyst": "2026-12-15T06:07:27.016424+00:00",
     "kredivo group|data analyst collections": "2026-12-15T08:07:27.876419+00:00",
     "legalmatch com|data analyst marketing": "2026-12-21T00:07:32.258866+00:00",
     "macquarie group|financial reporting data analyst": "2026-12-15T09:07:29.041486+00:00",
