@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 210,
-    "jsearch": 226,
-    "linkedin": 209
+    "indeed": 211,
+    "jsearch": 227,
+    "linkedin": 210
   },
   "last_fetch": {
-    "himalayas": "2026-12-23T21:07:31.528230+00:00",
+    "himalayas": "2026-12-24T00:07:32.762932+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-23T23:07:31.159678+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-23T23:28:41.634823+00:00",
-    "weworkremotely": "2026-12-23T23:28:41.634823+00:00"
+    "remoteok": "2026-12-24T00:07:32.762932+00:00",
+    "weworkremotely": "2026-12-24T00:07:32.762932+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/asg-company/jobs/senior-software-engineer-solutions-architect",
+      "title": "Senior Software Engineer / Solutions Architect",
+      "company": "ASG Company",
+      "location": "Philippines",
+      "pay": "PHP 45,000–72,000/mo",
+      "posted_at": "2026-12-23T16:02:09+00:00",
+      "url": "https://himalayas.app/companies/asg-company/jobs/senior-software-engineer-solutions-architect?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
+      "tags": [],
+      "summary": "Remote, Philippines Salary: 45k - 72k Experience: 3-7 Yrs Degree: Minimum Bachelor/Preferred Masters Shift: • U."
+    },
     {
       "id": "jobicy:170600",
       "title": "Customer Insights Data Analyst (Permanent work from home)",
@@ -1803,32 +1820,17 @@
       "level": null,
       "tags": [],
       "summary": "Headquarters: Remote - US: Select locations Role Description Dropbox is looking for a Senior Atlassian Cloud Engineer to help shape the future of enterprise knowledge and collaboration. As part of…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineering-analytics-engineering-core-data-science",
-      "title": "Staff Software, Engineering – Analytics Engineering, Core Data Science",
-      "company": "Pinterest",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-12-13T18:31:35+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineering-analytics-engineering-core-data-science?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories…"
     }
   ],
   "seen": {
+    "himalayas:https://himalayas.app/companies/asg-company/jobs/senior-software-engineer-solutions-architect": "2026-12-24T00:07:32.762932+00:00",
     "himalayas:https://himalayas.app/companies/legalmatch-com/jobs/data-analyst-marketing-9099273462": "2026-12-21T00:07:32.258866+00:00",
     "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications": "2026-12-19T03:07:32.625064+00:00",
     "jobicy:150994": "2026-12-22T07:07:55.545006+00:00",
     "jobicy:170600": "2026-12-23T07:07:36.148097+00:00"
   },
   "sent_posts": {
+    "asg company|senior software engineer solutions architect": "2026-12-24T00:07:32.762932+00:00",
     "canonical|software engineer secure container images": "2026-12-22T07:07:55.545006+00:00",
     "legalmatch com|data analyst marketing": "2026-12-21T00:07:32.258866+00:00",
     "lightspeed commerce|customer insights data analyst permanent work from home": "2026-12-23T07:07:36.148097+00:00",
