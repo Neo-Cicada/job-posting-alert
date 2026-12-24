@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 235,
-    "jsearch": 251,
-    "linkedin": 234
+    "indeed": 236,
+    "jsearch": 252,
+    "linkedin": 235
   },
   "last_fetch": {
     "himalayas": "2026-12-24T21:07:32.648967+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-24T21:07:32.648967+00:00",
+    "jobicy": "2026-12-24T23:07:32.099635+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-24T22:07:34.390036+00:00",
-    "weworkremotely": "2026-12-24T22:07:34.390036+00:00"
+    "remoteok": "2026-12-24T23:07:32.099635+00:00",
+    "weworkremotely": "2026-12-24T23:07:32.099635+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "jobicy:171269",
+      "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
+      "company": "Canonical",
+      "location": "APAC, EMEA",
+      "pay": null,
+      "posted_at": "2026-12-24T19:12:06+00:00",
+      "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
+      "source": "Jobicy",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise…"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/asg-company/jobs/senior-software-engineer-solutions-architect",
       "title": "Senior Software Engineer / Solutions Architect",
@@ -1805,23 +1822,6 @@
       "level": null,
       "tags": [],
       "summary": "Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by…"
-    },
-    {
-      "id": "linkedin:4500917697",
-      "title": "Software Engineer Intern - Talent Scout Program (December 2026 Onboarding)",
-      "company": "ChatGenie.PH (Techstars `23)",
-      "location": "Pasig, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-12-13T19:00:00+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/software-engineer-intern-talent-scout-program-december-2026-onboarding-at-chatgenie-ph-techstars-23-4500917697",
-      "source": "LinkedIn Philippines via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Software Engineer Intern Full-Stack & Agentic AI Track | Hybrid | 60-Day Talent Scout Program ABOUT CHATGENIE ChatGenie is an enterprise AI company that designs, builds, and deploys Agentic AI…"
     }
   ],
   "seen": {
@@ -1829,10 +1829,12 @@
     "himalayas:https://himalayas.app/companies/legalmatch-com/jobs/data-analyst-marketing-9099273462": "2026-12-21T00:07:32.258866+00:00",
     "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications": "2026-12-19T03:07:32.625064+00:00",
     "jobicy:150994": "2026-12-22T07:07:55.545006+00:00",
-    "jobicy:170600": "2026-12-23T07:07:36.148097+00:00"
+    "jobicy:170600": "2026-12-23T07:07:36.148097+00:00",
+    "jobicy:171269": "2026-12-24T23:07:32.099635+00:00"
   },
   "sent_posts": {
     "asg company|senior software engineer solutions architect": "2026-12-24T00:07:32.762932+00:00",
+    "canonical|c rust graphics and windowing system software engineer mir": "2026-12-24T23:07:32.099635+00:00",
     "canonical|software engineer secure container images": "2026-12-22T07:07:55.545006+00:00",
     "legalmatch com|data analyst marketing": "2026-12-21T00:07:32.258866+00:00",
     "lightspeed commerce|customer insights data analyst permanent work from home": "2026-12-23T07:07:36.148097+00:00",
