@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 213,
-    "jsearch": 229,
-    "linkedin": 212
+    "indeed": 214,
+    "jsearch": 230,
+    "linkedin": 213
   },
   "last_fetch": {
-    "himalayas": "2026-12-24T00:07:32.762932+00:00",
+    "himalayas": "2026-12-24T03:07:32.948291+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-24T01:07:32.730699+00:00",
+    "jobicy": "2026-12-24T03:07:32.948291+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-24T02:07:35.536786+00:00",
-    "weworkremotely": "2026-12-24T02:07:35.536786+00:00"
+    "remoteok": "2026-12-24T03:07:32.948291+00:00",
+    "weworkremotely": "2026-12-24T03:07:32.948291+00:00"
   },
   "pending": [],
   "recent": [
@@ -53,6 +53,42 @@
       "level": "Senior",
       "tags": [],
       "summary": "Hi there! Thanks for stopping by Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! We have bike enthusiasts, foodies, video game…"
+    },
+    {
+      "id": "remoteok:1139447",
+      "title": "Senior Staff Software Engineer (R14418)",
+      "company": "Oportun",
+      "location": "Asia",
+      "pay": null,
+      "posted_at": "2026-12-23T02:40:22+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
+      "source": "Remote OK",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "programming"
+      ],
+      "summary": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities…"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/oakode/jobs/robotics-and-software-engineering-intern-remote-position-fortune-100-brand",
+      "title": "Robotics and Software Engineering Intern (remote position) - Fortune 100 brand",
+      "company": "Oakode",
+      "location": "Worldwide",
+      "pay": null,
+      "posted_at": "2026-12-22T03:06:44+00:00",
+      "url": "https://himalayas.app/companies/oakode/jobs/robotics-and-software-engineering-intern-remote-position-fortune-100-brand?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Internship",
+      "work_setup": "Remote",
+      "level": "Entry-level",
+      "tags": [],
+      "summary": "We, a global brands regional representative firm based in Dubai, are seeking a Robotics and Software Engineering Intern (remote position, international applicants are encouraged to apply) to…"
     },
     {
       "id": "jobicy:150994",
@@ -142,6 +178,23 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "Build and evaluate the retrieval, drafting, and summarization systems behind Wansom AI’s legal research and Briefly’s automated court and regulatory coverage."
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/finstrat-management/jobs/senior-software-engineer-ui-ux",
+      "title": "Senior Software Engineer (UI/UX)",
+      "company": "FinStrat Management",
+      "location": "Philippines, India",
+      "pay": null,
+      "posted_at": "2026-12-18T09:51:03+00:00",
+      "url": "https://himalayas.app/companies/finstrat-management/jobs/senior-software-engineer-ui-ux?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds."
     },
     {
       "id": "remoteok:1139116",
@@ -1769,57 +1822,6 @@
       "level": null,
       "tags": [],
       "summary": "Software Engineer Intern Full-Stack & Agentic AI Track | Hybrid | 60-Day Talent Scout Program ABOUT CHATGENIE ChatGenie is an enterprise AI company that designs, builds, and deploys Agentic AI…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform",
-      "title": "Software Engineer, Developer Platform",
-      "company": "Upstart",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-12-13T18:34:53+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery",
-      "title": "Software Engineer, Delivery",
-      "company": "Upstart",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-12-13T18:34:43+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement",
-      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
-      "company": "Dropbox",
-      "location": "Anywhere in the World",
-      "pay": null,
-      "posted_at": "2026-12-13T18:31:50+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "Headquarters: Remote - US: Select locations Role Description Dropbox is looking for a Senior Atlassian Cloud Engineer to help shape the future of enterprise knowledge and collaboration. As part of…"
     }
   ],
   "seen": {
