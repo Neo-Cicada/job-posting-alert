@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 266,
-    "jsearch": 282,
-    "linkedin": 265
+    "indeed": 267,
+    "jsearch": 283,
+    "linkedin": 266
   },
   "last_fetch": {
     "himalayas": "2026-12-26T03:07:31.902711+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-26T03:07:31.902711+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-26T03:07:31.902711+00:00",
-    "weworkremotely": "2026-12-26T03:07:31.902711+00:00"
+    "remoteok": "2026-12-26T04:07:37.394064+00:00",
+    "weworkremotely": "2026-12-26T04:07:37.394064+00:00"
   },
   "pending": [],
   "recent": [
@@ -1843,7 +1843,6 @@
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation": "2026-12-25T03:07:39.150727+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation": "2026-12-25T03:07:39.150727+00:00",
     "himalayas:https://himalayas.app/companies/legalmatch-com/jobs/data-analyst-marketing-9099273462": "2026-12-21T00:07:32.258866+00:00",
-    "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications": "2026-12-19T03:07:32.625064+00:00",
     "jobicy:150994": "2026-12-22T07:07:55.545006+00:00",
     "jobicy:170600": "2026-12-23T07:07:36.148097+00:00",
     "jobicy:171269": "2026-12-24T23:07:32.099635+00:00"
@@ -1869,7 +1868,6 @@
     "g2i inc|software engineer systems compilers and runtimes ai task creation": "2026-12-25T03:07:39.150727+00:00",
     "g2i inc|software engineer weather and climate ai task creation": "2026-12-25T03:07:39.150727+00:00",
     "legalmatch com|data analyst marketing": "2026-12-21T00:07:32.258866+00:00",
-    "lightspeed commerce|customer insights data analyst permanent work from home": "2026-12-23T07:07:36.148097+00:00",
-    "wansom ai|ai engineer llm applications": "2026-12-19T03:07:32.625064+00:00"
+    "lightspeed commerce|customer insights data analyst permanent work from home": "2026-12-23T07:07:36.148097+00:00"
   }
 }
