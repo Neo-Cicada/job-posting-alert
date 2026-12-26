@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 268,
-    "jsearch": 284,
-    "linkedin": 267
+    "indeed": 269,
+    "jsearch": 285,
+    "linkedin": 268
   },
   "last_fetch": {
-    "himalayas": "2026-12-26T03:07:31.902711+00:00",
+    "himalayas": "2026-12-26T06:07:31.373949+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-26T05:07:41.988798+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-26T05:07:41.988798+00:00",
-    "weworkremotely": "2026-12-26T05:07:41.988798+00:00"
+    "remoteok": "2026-12-26T06:07:31.373949+00:00",
+    "weworkremotely": "2026-12-26T06:07:31.373949+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/searadar/jobs/data-analyst",
+      "title": "Data analyst",
+      "company": "SEARADAR",
+      "location": "Worldwide",
+      "pay": null,
+      "posted_at": "2026-12-26T00:33:32+00:00",
+      "url": "https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
+      "tags": [],
+      "summary": "Tasks: • Research customer data and develop specific business recommendations • Develop analytical tools for clients, such as dashboards, calculators, etc."
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation",
       "title": "Software Engineer, Medical Devices (AI Task Creation)",
@@ -1802,26 +1819,6 @@
       "level": "Mid-Senior level",
       "tags": [],
       "summary": "About the Role Are you a product-focused software engineer who builds complex, scalable applications? Do you actively use AI coding assistants and integrate LLMs into your production builds? We are…"
-    },
-    {
-      "id": "indeed:883c4191dd497af5",
-      "title": "Inventory Data Analyst",
-      "company": "Coffeecreatives Corporation",
-      "location": "Antipolo, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T03:05:40+00:00",
-      "url": "https://ph.indeed.com/job/inventory-data-analyst-883c4191dd497af5",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [
-        "Bachelor's",
-        "Time management"
-      ],
-      "summary": "1. Inventory Data Management Maintain, update, and monitor inventory databases and records. Ensure accurate encoding of inventory transactions, including stock receipts, releases, transfers, and…"
     }
   ],
   "seen": {
@@ -1843,6 +1840,7 @@
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation": "2026-12-25T03:07:39.150727+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation": "2026-12-25T03:07:39.150727+00:00",
     "himalayas:https://himalayas.app/companies/legalmatch-com/jobs/data-analyst-marketing-9099273462": "2026-12-21T00:07:32.258866+00:00",
+    "himalayas:https://himalayas.app/companies/searadar/jobs/data-analyst": "2026-12-26T06:07:31.373949+00:00",
     "jobicy:150994": "2026-12-22T07:07:55.545006+00:00",
     "jobicy:170600": "2026-12-23T07:07:36.148097+00:00",
     "jobicy:171269": "2026-12-24T23:07:32.099635+00:00"
@@ -1868,6 +1866,7 @@
     "g2i inc|software engineer systems compilers and runtimes ai task creation": "2026-12-25T03:07:39.150727+00:00",
     "g2i inc|software engineer weather and climate ai task creation": "2026-12-25T03:07:39.150727+00:00",
     "legalmatch com|data analyst marketing": "2026-12-21T00:07:32.258866+00:00",
-    "lightspeed commerce|customer insights data analyst permanent work from home": "2026-12-23T07:07:36.148097+00:00"
+    "lightspeed commerce|customer insights data analyst permanent work from home": "2026-12-23T07:07:36.148097+00:00",
+    "searadar|data analyst": "2026-12-26T06:07:31.373949+00:00"
   }
 }
