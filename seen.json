@@ -5,21 +5,55 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 281,
-    "jsearch": 297,
-    "linkedin": 280
+    "indeed": 282,
+    "jsearch": 298,
+    "linkedin": 281
   },
   "last_fetch": {
     "himalayas": "2026-12-26T15:07:41.848729+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-26T15:07:41.848729+00:00",
+    "jobicy": "2026-12-26T17:07:32.326916+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-26T16:07:29.417499+00:00",
-    "weworkremotely": "2026-12-26T16:07:29.417499+00:00"
+    "remoteok": "2026-12-26T17:07:32.326916+00:00",
+    "weworkremotely": "2026-12-26T17:07:32.326916+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "jobicy:171844",
+      "title": "Cloud Engineering Manager",
+      "company": "Canonical",
+      "location": "Anywhere",
+      "pay": null,
+      "posted_at": "2026-12-26T13:30:44+00:00",
+      "url": "https://jobicy.com/jobs/171844-cloud-engineering-manager-2",
+      "source": "Jobicy",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise…"
+    },
+    {
+      "id": "jobicy:171832",
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "company": "Canonical",
+      "location": "APAC, EMEA, LATAM, Canada, USA",
+      "pay": null,
+      "posted_at": "2026-12-26T12:36:04+00:00",
+      "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
+      "source": "Jobicy",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise…"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/searadar/jobs/data-analyst",
       "title": "Data analyst",
@@ -1779,46 +1813,6 @@
       "level": null,
       "tags": [],
       "summary": "About Wolt At Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we're building the…"
-    },
-    {
-      "id": "indeed:b9439e0051168292",
-      "title": "Data Analyst Specialist",
-      "company": "Peoples Credit Network Finance Co., Inc.",
-      "location": "Quezon City, Philippines",
-      "pay": "PHP 15,000 - PHP 62,000 a month",
-      "posted_at": "2026-12-14T05:52:09+00:00",
-      "url": "https://ph.indeed.com/job/data-analyst-specialist-b9439e0051168292",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [
-        "Promotion to permanent employee",
-        "Additional leave",
-        "Health insurance",
-        "SQL",
-        "Bachelor's"
-      ],
-      "summary": "1. Data Management and Analysis Collect, consolidate, validate, and analyze data from various departments, branches, and business units. Maintain and organize large databases related to loan…"
-    },
-    {
-      "id": "linkedin:4500940574",
-      "title": "Senior AI & Full-Stack Software Engineer",
-      "company": "Outsourcey",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T04:07:41.529885+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/senior-ai-full-stack-software-engineer-at-outsourcey-4500940574",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Mid-Senior level",
-      "tags": [],
-      "summary": "About the Role Are you a product-focused software engineer who builds complex, scalable applications? Do you actively use AI coding assistants and integrate LLMs into your production builds? We are…"
     }
   ],
   "seen": {
@@ -1843,11 +1837,15 @@
     "himalayas:https://himalayas.app/companies/searadar/jobs/data-analyst": "2026-12-26T06:07:31.373949+00:00",
     "jobicy:150994": "2026-12-22T07:07:55.545006+00:00",
     "jobicy:170600": "2026-12-23T07:07:36.148097+00:00",
-    "jobicy:171269": "2026-12-24T23:07:32.099635+00:00"
+    "jobicy:171269": "2026-12-24T23:07:32.099635+00:00",
+    "jobicy:171832": "2026-12-26T17:07:32.326916+00:00",
+    "jobicy:171844": "2026-12-26T17:07:32.326916+00:00"
   },
   "sent_posts": {
     "asg company|senior software engineer solutions architect": "2026-12-24T00:07:32.762932+00:00",
     "canonical|c rust graphics and windowing system software engineer mir": "2026-12-24T23:07:32.099635+00:00",
+    "canonical|cloud engineering manager": "2026-12-26T17:07:32.326916+00:00",
+    "canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels": "2026-12-26T17:07:32.326916+00:00",
     "canonical|software engineer secure container images": "2026-12-22T07:07:55.545006+00:00",
     "g2i inc|software engineer aerospace ai task creation": "2026-12-25T03:07:39.150727+00:00",
     "g2i inc|software engineer bioinformatics ai task creation": "2026-12-25T12:07:32.732297+00:00",
