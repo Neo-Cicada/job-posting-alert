@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 289,
-    "jsearch": 305,
-    "linkedin": 288
+    "indeed": 290,
+    "jsearch": 306,
+    "linkedin": 289
   },
   "last_fetch": {
-    "himalayas": "2026-12-26T21:07:29.005934+00:00",
+    "himalayas": "2026-12-27T00:07:31.776499+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-26T23:07:35.207604+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-26T23:07:35.207604+00:00",
-    "weworkremotely": "2026-12-26T23:07:35.207604+00:00"
+    "remoteok": "2026-12-27T00:07:31.776499+00:00",
+    "weworkremotely": "2026-12-27T00:07:31.776499+00:00"
   },
   "pending": [],
   "recent": [
@@ -70,6 +70,29 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "Tasks: • Research customer data and develop specific business recommendations • Develop analytical tools for clients, such as dashboards, calculators, etc."
+    },
+    {
+      "id": "remoteok:1139530",
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "location": null,
+      "pay": null,
+      "posted_at": "2026-12-26T00:00:04+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "source": "Remote OK",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "full stack",
+        "dev",
+        "design",
+        "react",
+        "front end"
+      ],
+      "summary": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma…"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation",
@@ -1796,23 +1819,6 @@
       "level": null,
       "tags": [],
       "summary": "Join BLP and help make the world's business processes autonomous! Our agentic platform helps finance and operations teams worldwide remove manual work from their core business processes, so work runs…"
-    },
-    {
-      "id": "jsearch:0TrCRclp97XgvDp3AAAAAA==",
-      "title": "Senior Software Engineer, Operations Foundations",
-      "company": "External Jobs",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T06:00:00+00:00",
-      "url": "https://directhire.com.ph/jobs/senior-software-engineer-operations-foundations-8b13d2",
-      "source": "Direct Hire Jobs Philippines via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "About Wolt At Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we're building the…"
     }
   ],
   "seen": {
