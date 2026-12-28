@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 337,
-    "jsearch": 353,
-    "linkedin": 336
+    "indeed": 338,
+    "jsearch": 354,
+    "linkedin": 337
   },
   "last_fetch": {
     "himalayas": "2026-12-28T18:07:32.084146+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-28T19:07:31.942811+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-28T19:07:31.942811+00:00",
-    "weworkremotely": "2026-12-28T19:07:31.942811+00:00"
+    "remoteok": "2026-12-28T20:07:31.755497+00:00",
+    "weworkremotely": "2026-12-28T20:07:31.755497+00:00"
   },
   "pending": [],
   "recent": [
@@ -1375,23 +1375,6 @@
       "level": null,
       "tags": [],
       "summary": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their…"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/offshore-247-pty-ltd/jobs/ai-engineer-langgraph-and-rag",
-      "title": "AI Engineer | LangGraph and RAG",
-      "company": "Offshore 247 Pty Ltd",
-      "location": "Philippines",
-      "pay": "PHP 150,000–160,000/mo",
-      "posted_at": "2026-12-14T19:09:58+00:00",
-      "url": "https://himalayas.app/companies/offshore-247-pty-ltd/jobs/ai-engineer-langgraph-and-rag?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": "Mid-level",
-      "tags": [],
-      "summary": "This is a remote position. ₱150,000 to ₱160,000 per month | Full-time permanent | 100% work from home | 7:00 AM to 4:00 PM PHT You have put a LangGraph agent into a live product and kept it working…"
     }
   ],
   "seen": {
