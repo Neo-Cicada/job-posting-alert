@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 328,
-    "jsearch": 344,
-    "linkedin": 327
+    "indeed": 329,
+    "jsearch": 345,
+    "linkedin": 328
   },
   "last_fetch": {
     "himalayas": "2026-12-28T09:07:33.979634+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-28T09:07:33.979634+00:00",
+    "jobicy": "2026-12-28T11:07:35.079910+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-28T10:07:29.117674+00:00",
-    "weworkremotely": "2026-12-28T10:07:29.117674+00:00"
+    "remoteok": "2026-12-28T11:07:35.079910+00:00",
+    "weworkremotely": "2026-12-28T11:07:35.079910+00:00"
   },
   "pending": [],
   "recent": [
@@ -1545,40 +1545,6 @@
       "level": null,
       "tags": [],
       "summary": "Stratpoint is looking for Cloud Engineers to build careers in cloud computing and help customers design, build, and operate cloud infrastructure. The role includes client support, resolving technical…"
-    },
-    {
-      "id": "jsearch:T3jqj0_0Yc2TDM6SAAAAAA==",
-      "title": "Integration Software Engineer",
-      "company": "Aumtrend Ph Inc",
-      "location": "Makati City, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-12-14T11:00:00+00:00",
-      "url": "https://www.foundit.com.ph/job/integration-software-engineer-aumtrend-ph-inc-makati-city-70275435",
-      "source": "Foundit via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Integration Software Engineer Makati | Hybrid Dayshift We are seeking an experienced Integration Software Engineer to build and maintain integrations between GEP SMART and SAP S/4HANA.…"
-    },
-    {
-      "id": "linkedin:4500958998",
-      "title": "Data Analyst, People Technology",
-      "company": "Ubiquity",
-      "location": "Manila, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T10:07:40.011709+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/data-analyst-people-technology-at-ubiquity-4500958998",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "At Ubiquity, we live and breathe our mantra: Head, Heart, Hustle. This isn’t just a philosophy—it’s the foundation of who we are and what we do. As a Data Analyst, People Technology, you’ll embody…"
     }
   ],
   "seen": {
