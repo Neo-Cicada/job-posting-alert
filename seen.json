@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 330,
-    "jsearch": 346,
-    "linkedin": 329
+    "indeed": 331,
+    "jsearch": 347,
+    "linkedin": 330
   },
   "last_fetch": {
     "himalayas": "2026-12-28T12:07:29.728682+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-28T11:07:35.079910+00:00",
+    "jobicy": "2026-12-28T13:07:32.647530+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-28T12:07:29.728682+00:00",
-    "weworkremotely": "2026-12-28T12:07:29.728682+00:00"
+    "remoteok": "2026-12-28T13:07:32.647530+00:00",
+    "weworkremotely": "2026-12-28T13:07:32.647530+00:00"
   },
   "pending": [],
   "recent": [
@@ -1460,74 +1460,6 @@
       "level": "Entry level",
       "tags": [],
       "summary": "Overview The Enterprise Junior Data Analyst will be responsible for the day-to-day operations of the team with respect to creating matching priorities for the Data Analyst Team, answering…"
-    },
-    {
-      "id": "linkedin:4449682794",
-      "title": "Senior Java Full Stack Software Engineer",
-      "company": "Global Payments Inc.",
-      "location": "Quezon City, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T13:07:28.878405+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/senior-java-full-stack-software-engineer-at-global-payments-inc-4449682794",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Mid-Senior level",
-      "tags": [],
-      "summary": "Ready to take your career global? Make your mark at one of the biggest names in payments. We’re looking for a Full Stack Software Engineer III to join our ever-evolving Software Engineer - Active…"
-    },
-    {
-      "id": "linkedin:4499969819",
-      "title": "Senior Software Engineer",
-      "company": "SiteMinder",
-      "location": "Manila, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T13:07:28.878405+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/senior-software-engineer-at-siteminder-4499969819",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "At SiteMinder, we believe our success comes from our people. We build diverse, inclusive teams where different voices, backgrounds and perspectives are valued. Our differences drive innovation for…"
-    },
-    {
-      "id": "linkedin:4499965870",
-      "title": "Senior Data Analyst",
-      "company": "Copeland",
-      "location": "Quezon City, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T12:07:55.920614+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/senior-data-analyst-at-copeland-4499965870",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "About Us We are a global climate technologies company engineered for sustainability. We create sustainable and efficient residential, commercial and industrial spaces through HVACR technologies. We…"
-    },
-    {
-      "id": "linkedin:4499975380",
-      "title": "AI Engineer Senior Manager (AC Manila)",
-      "company": "PwC Acceleration Center Manila",
-      "location": "Taguig, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T12:07:39.887167+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/ai-engineer-senior-manager-ac-manila-at-pwc-acceleration-center-manila-4499975380",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "The Opportunity Join our Acceleration Center Manila and help shape the future of business for our diverse client portfolio across geographies and jurisdictions. You’ll work at the heart of global…"
     }
   ],
   "seen": {
