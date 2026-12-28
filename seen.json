@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 327,
-    "jsearch": 343,
-    "linkedin": 326
+    "indeed": 328,
+    "jsearch": 344,
+    "linkedin": 327
   },
   "last_fetch": {
     "himalayas": "2026-12-28T09:07:33.979634+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-28T09:07:33.979634+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-28T09:07:33.979634+00:00",
-    "weworkremotely": "2026-12-28T09:07:33.979634+00:00"
+    "remoteok": "2026-12-28T10:07:29.117674+00:00",
+    "weworkremotely": "2026-12-28T10:07:29.117674+00:00"
   },
   "pending": [],
   "recent": [
@@ -1579,51 +1579,6 @@
       "level": null,
       "tags": [],
       "summary": "At Ubiquity, we live and breathe our mantra: Head, Heart, Hustle. This isn’t just a philosophy—it’s the foundation of who we are and what we do. As a Data Analyst, People Technology, you’ll embody…"
-    },
-    {
-      "id": "indeed:a3990c3182e1b1cc",
-      "title": "Senior Data Analyst",
-      "company": "Copeland",
-      "location": "Quezon City, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T09:32:52+00:00",
-      "url": "https://copeland.wd5.myworkdayjobs.com/en-US/Copeland_External_Careers_Page/job/Quezon-City-Manila-Philippines/Senior-Data-Analyst_JR120182",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [
-        "Sales",
-        "Master's",
-        "Bachelor's",
-        "Time management"
-      ],
-      "summary": "About Us We are a global climate technologies company engineered for sustainability. We create sustainable and efficient residential, commercial and industrial spaces through HVACR technologies. We…"
-    },
-    {
-      "id": "indeed:b06bcaf20547648a",
-      "title": "Senior Software Engineer",
-      "company": "CXC Philippines",
-      "location": "Ortigas, Philippines",
-      "pay": "PHP 80,000 - PHP 140,000 a month",
-      "posted_at": "2026-12-14T09:28:37+00:00",
-      "url": "https://ph.indeed.com/job/senior-software-engineer-b06bcaf20547648a",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Hybrid",
-      "level": null,
-      "tags": [
-        "C#",
-        "Java",
-        "SQL",
-        "Bachelor's",
-        "JavaScript"
-      ],
-      "summary": "We are seeking a Senior Software Engineer to design, develop, and maintain scalable, secure, and high-performing software applications. You will collaborate with Product Owners, Business Analysts, QA…"
     }
   ],
   "seen": {
