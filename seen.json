@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 339,
-    "jsearch": 355,
-    "linkedin": 338
+    "indeed": 340,
+    "jsearch": 356,
+    "linkedin": 339
   },
   "last_fetch": {
     "himalayas": "2026-12-28T21:07:33.671594+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-28T21:07:33.671594+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-28T21:07:33.671594+00:00",
-    "weworkremotely": "2026-12-28T21:07:33.671594+00:00"
+    "remoteok": "2026-12-28T22:07:32.533209+00:00",
+    "weworkremotely": "2026-12-28T22:07:32.533209+00:00"
   },
   "pending": [],
   "recent": [
@@ -1358,23 +1358,6 @@
         "Life insurance"
       ],
       "summary": "Data Analyst Salary offer depending on the level of experience Project Assignment Location: Rodriguez Jr. Avenue, Ugong, Pasig City Full onsite and Dayshift (Monday to Friday) Required Skills: at…"
-    },
-    {
-      "id": "jsearch:zUCci7MRJqKHCz97AAAAAA==",
-      "title": "Master Data Analyst - Spanish Bilingual",
-      "company": "IBM",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T22:00:00+00:00",
-      "url": "https://www.foundit.com.ph/job/master-data-analyst-spanish-bilingual-ibm-philippines-70287956",
-      "source": "Foundit via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their…"
     }
   ],
   "seen": {
