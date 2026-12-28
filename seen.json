@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 329,
-    "jsearch": 345,
-    "linkedin": 328
+    "indeed": 330,
+    "jsearch": 346,
+    "linkedin": 329
   },
   "last_fetch": {
-    "himalayas": "2026-12-28T09:07:33.979634+00:00",
+    "himalayas": "2026-12-28T12:07:29.728682+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-28T11:07:35.079910+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-28T11:07:35.079910+00:00",
-    "weworkremotely": "2026-12-28T11:07:35.079910+00:00"
+    "remoteok": "2026-12-28T12:07:29.728682+00:00",
+    "weworkremotely": "2026-12-28T12:07:29.728682+00:00"
   },
   "pending": [],
   "recent": [
@@ -1528,23 +1528,6 @@
       "level": null,
       "tags": [],
       "summary": "The Opportunity Join our Acceleration Center Manila and help shape the future of business for our diverse client portfolio across geographies and jurisdictions. You’ll work at the heart of global…"
-    },
-    {
-      "id": "jsearch:nz-ndT3Re7JmBf1JAAAAAA==",
-      "title": "Cloud Engineer | Build",
-      "company": "Stratpoint Technologies",
-      "location": "Mandaluyong City, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-12-14T12:00:00+00:00",
-      "url": "https://ph.trabajo.org/job-1943-1f86b1b6a5aa4f949f157d7215c32a9a",
-      "source": "Trabajo.org via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Stratpoint is looking for Cloud Engineers to build careers in cloud computing and help customers design, build, and operate cloud infrastructure. The role includes client support, resolving technical…"
     }
   ],
   "seen": {
