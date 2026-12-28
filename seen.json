@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 326,
-    "jsearch": 342,
-    "linkedin": 325
+    "indeed": 327,
+    "jsearch": 343,
+    "linkedin": 326
   },
   "last_fetch": {
-    "himalayas": "2026-12-28T06:07:30.561402+00:00",
+    "himalayas": "2026-12-28T09:07:33.979634+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-28T07:07:35.183644+00:00",
+    "jobicy": "2026-12-28T09:07:33.979634+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-28T08:07:28.127059+00:00",
-    "weworkremotely": "2026-12-28T08:07:28.127059+00:00"
+    "remoteok": "2026-12-28T09:07:33.979634+00:00",
+    "weworkremotely": "2026-12-28T09:07:33.979634+00:00"
   },
   "pending": [],
   "recent": [
@@ -1624,57 +1624,6 @@
         "JavaScript"
       ],
       "summary": "We are seeking a Senior Software Engineer to design, develop, and maintain scalable, secure, and high-performing software applications. You will collaborate with Product Owners, Business Analysts, QA…"
-    },
-    {
-      "id": "linkedin:4500957881",
-      "title": "Software Engineer",
-      "company": "CSI Interfusion",
-      "location": "Quezon City, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T09:07:30.107760+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/software-engineer-at-csi-interfusion-4500957881",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Entry level",
-      "tags": [],
-      "summary": "Job Responsibilities Participate in the development, maintenance, troubleshooting, and optimization of components related to Microsoft Speech Runtime and Speech Service. Investigate and resolve…"
-    },
-    {
-      "id": "jobicy:168891",
-      "title": "Software Engineer - AI Tooling Infrastructure",
-      "company": "Supabase",
-      "location": "Anywhere",
-      "pay": null,
-      "posted_at": "2026-12-14T08:26:54+00:00",
-      "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure",
-      "source": "Jobicy",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime…"
-    },
-    {
-      "id": "jobicy:168883",
-      "title": "Software Engineer - Turso",
-      "company": "Supabase",
-      "location": "Anywhere",
-      "pay": null,
-      "posted_at": "2026-12-14T08:26:00+00:00",
-      "url": "https://jobicy.com/jobs/168883-software-engineer-turso",
-      "source": "Jobicy",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [],
-      "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime…"
     }
   ],
   "seen": {
