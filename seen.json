@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 332,
-    "jsearch": 348,
-    "linkedin": 331
+    "indeed": 333,
+    "jsearch": 349,
+    "linkedin": 332
   },
   "last_fetch": {
-    "himalayas": "2026-12-28T12:07:29.728682+00:00",
+    "himalayas": "2026-12-28T15:07:29.583823+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-28T13:07:32.647530+00:00",
+    "jobicy": "2026-12-28T15:07:29.583823+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-28T14:07:34.371395+00:00",
-    "weworkremotely": "2026-12-28T14:07:34.371395+00:00"
+    "remoteok": "2026-12-28T15:07:29.583823+00:00",
+    "weworkremotely": "2026-12-28T15:07:29.583823+00:00"
   },
   "pending": [],
   "recent": [
@@ -1426,23 +1426,6 @@
       "level": null,
       "tags": [],
       "summary": "📍 Manila, Philippines | Hybrid Salmon is a technology-driven financial company building a banking and lending platform across Southeast Asia, starting in the Philippines. We combine global fintech…"
-    },
-    {
-      "id": "linkedin:4377230803",
-      "title": "Senior Data Analyst",
-      "company": "Shopee",
-      "location": "Manila, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T14:07:40.890447+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/senior-data-analyst-at-shopee-4377230803",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Mid-Senior level",
-      "tags": [],
-      "summary": "About The Team As an Analyst, you will play a crucial role in supporting the Mall Acquisition, Incubation, and Offsite teams by providing valuable insights and conducting in-depth analyses of…"
     }
   ],
   "seen": {
