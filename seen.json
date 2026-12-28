@@ -5,19 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 322,
-    "jsearch": 338,
-    "linkedin": 321,
-    "remoteok": 1
+    "indeed": 323,
+    "jsearch": 339,
+    "linkedin": 322
   },
   "last_fetch": {
-    "himalayas": "2026-12-28T03:07:30.225169+00:00",
+    "himalayas": "2026-12-28T06:07:30.561402+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-28T05:07:48.962756+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-28T04:07:30.927548+00:00",
-    "weworkremotely": "2026-12-28T05:07:48.962756+00:00"
+    "remoteok": "2026-12-28T06:07:30.561402+00:00",
+    "weworkremotely": "2026-12-28T06:07:30.561402+00:00"
   },
   "pending": [],
   "recent": [
@@ -1803,23 +1802,6 @@
       "level": null,
       "tags": [],
       "summary": "Job Title: APPLIED AI ENGINEER L2 City: Manila State/Province: Manila Posting Start Date: 12/14/26 Wipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services and consulting…"
-    },
-    {
-      "id": "jsearch:7IdCV_FDS0K6-QUrAAAAAA==",
-      "title": "Software Engineer - Expenses Team",
-      "company": "External Jobs",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T06:00:00+00:00",
-      "url": "https://directhire.com.ph/jobs/software-engineer-expenses-team-b3254f",
-      "source": "Direct Hire Jobs Philippines via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Join BLP and help make the world's business processes autonomous! Our agentic platform helps finance and operations teams worldwide remove manual work from their core business processes, so work runs…"
     }
   ],
   "seen": {
