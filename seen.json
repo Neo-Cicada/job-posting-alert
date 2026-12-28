@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 336,
-    "jsearch": 352,
-    "linkedin": 335
+    "indeed": 337,
+    "jsearch": 353,
+    "linkedin": 336
   },
   "last_fetch": {
     "himalayas": "2026-12-28T18:07:32.084146+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-28T17:07:32.544747+00:00",
+    "jobicy": "2026-12-28T19:07:31.942811+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-28T18:07:32.084146+00:00",
-    "weworkremotely": "2026-12-28T18:07:32.084146+00:00"
+    "remoteok": "2026-12-28T19:07:31.942811+00:00",
+    "weworkremotely": "2026-12-28T19:07:31.942811+00:00"
   },
   "pending": [],
   "recent": [
@@ -1392,23 +1392,6 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "This is a remote position. ₱150,000 to ₱160,000 per month | Full-time permanent | 100% work from home | 7:00 AM to 4:00 PM PHT You have put a LangGraph agent into a live product and kept it working…"
-    },
-    {
-      "id": "linkedin:4501258370",
-      "title": "AI Engineer",
-      "company": "DSALTA",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T18:07:33.147269+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/ai-engineer-at-dsalta-4501258370",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Entry level",
-      "tags": [],
-      "summary": "About the job DSALTA is an AI-native compliance platform. We help B2B companies, mostly startups and growing teams, get audit-ready for SOC 2, ISO 27001, HIPAA, GDPR and 40+ other frameworks in days…"
     }
   ],
   "seen": {
