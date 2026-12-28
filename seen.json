@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 323,
-    "jsearch": 339,
-    "linkedin": 322
+    "indeed": 324,
+    "jsearch": 340,
+    "linkedin": 323
   },
   "last_fetch": {
     "himalayas": "2026-12-28T06:07:30.561402+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-28T05:07:48.962756+00:00",
+    "jobicy": "2026-12-28T07:07:35.183644+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-28T06:07:30.561402+00:00",
-    "weworkremotely": "2026-12-28T06:07:30.561402+00:00"
+    "remoteok": "2026-12-28T07:07:35.183644+00:00",
+    "weworkremotely": "2026-12-28T07:07:35.183644+00:00"
   },
   "pending": [],
   "recent": [
@@ -1763,45 +1763,6 @@
       "level": "Entry level",
       "tags": [],
       "summary": "Summary of Role The Data Analyst will be responsible for cleaning compensation data at a micro and macro-level, loading data into local systems, generating validation reports, and providing job match…"
-    },
-    {
-      "id": "indeed:a45dea7589fa0e53",
-      "title": "Senior Software Engineer",
-      "company": "CAI (Computer Aid, Inc.)",
-      "location": "Mandaluyong, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T07:01:52+00:00",
-      "url": "https://careers.cai.io/us/en/job/R9124/Senior-Software-Engineer",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [
-        "CSS",
-        "React",
-        "Bachelor's",
-        "Python"
-      ],
-      "summary": "Senior Software Engineer Req number: R9124 Employment type: Full time Worksite flexibility: Hybrid Who we are CAI is a global services firm with over 9,000 associates worldwide and a yearly revenue…"
-    },
-    {
-      "id": "indeed:d9f13aabe63c37a7",
-      "title": "APPLIED AI ENGINEER L2",
-      "company": "Wipro",
-      "location": "Manila, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T06:27:16+00:00",
-      "url": "https://careers.wipro.com/job/APPLIED-AI-ENGINEER-L2/226424-en_US",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Job Title: APPLIED AI ENGINEER L2 City: Manila State/Province: Manila Posting Start Date: 12/14/26 Wipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services and consulting…"
     }
   ],
   "seen": {
