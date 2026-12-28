@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 324,
-    "jsearch": 340,
-    "linkedin": 323
+    "indeed": 325,
+    "jsearch": 341,
+    "linkedin": 324
   },
   "last_fetch": {
     "himalayas": "2026-12-28T06:07:30.561402+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-28T07:07:35.183644+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-28T07:07:35.183644+00:00",
-    "weworkremotely": "2026-12-28T07:07:35.183644+00:00"
+    "remoteok": "2026-12-28T07:20:24.703581+00:00",
+    "weworkremotely": "2026-12-28T07:20:24.703581+00:00"
   },
   "pending": [],
   "recent": [
@@ -1712,57 +1712,6 @@
         "Bachelor's"
       ],
       "summary": "Job description: Job Summary The Data Analyst collects, validates, and interprets healthcare and operational data to support informed decision-making. The role develops accurate reports and…"
-    },
-    {
-      "id": "linkedin:4500957503",
-      "title": "Data Science and AI Capability Manager",
-      "company": "Philippine Batteries Incorporated",
-      "location": "Bulacan, Central Luzon, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T07:07:43.280131+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/data-science-and-ai-capability-manager-at-philippine-batteries-incorporated-4500957503",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Mid-Senior level",
-      "tags": [],
-      "summary": "Job Description Summary Spearheads the development and implementation of data-driven strategies to optimize manufacturing processes, product quality, supply chain, customer insights, and overall…"
-    },
-    {
-      "id": "linkedin:4500954715",
-      "title": "Data Analyst",
-      "company": "Marie France Group of Companies",
-      "location": "Makati, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T07:07:41.001719+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/data-analyst-at-marie-france-group-of-companies-4500954715",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Mid-Senior level",
-      "tags": [],
-      "summary": "We are looking for a Data Analyst who can turn data into actionable insights to support business decisions across Marketing, Operations, and Management. Key Responsibilities Write SQL queries to…"
-    },
-    {
-      "id": "linkedin:4500961357",
-      "title": "Data Analyst",
-      "company": "Comrise",
-      "location": "Taguig, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-14T07:07:41.001719+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/data-analyst-at-comrise-4500961357",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Contract",
-      "work_setup": null,
-      "level": "Entry level",
-      "tags": [],
-      "summary": "Summary of Role The Data Analyst will be responsible for cleaning compensation data at a micro and macro-level, loading data into local systems, generating validation reports, and providing job match…"
     }
   ],
   "seen": {
