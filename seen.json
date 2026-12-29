@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 350,
-    "jsearch": 366,
-    "linkedin": 349
+    "indeed": 351,
+    "jsearch": 367,
+    "linkedin": 350
   },
   "last_fetch": {
     "himalayas": "2026-12-29T09:07:34.170402+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-29T08:07:27.625246+00:00",
+    "jobicy": "2026-12-29T10:07:32.701142+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-29T09:07:34.170402+00:00",
-    "weworkremotely": "2026-12-29T09:07:34.170402+00:00"
+    "remoteok": "2026-12-29T10:07:32.701142+00:00",
+    "weworkremotely": "2026-12-29T10:07:32.701142+00:00"
   },
   "pending": [],
   "recent": [
@@ -891,43 +891,6 @@
       "level": "Associate",
       "tags": [],
       "summary": "Responsibilities Research, collect, organize and present data in Excel and/or use the company's proprietary software Conduct analysis (e.g. market pay benchmarking analysis) following specific…"
-    },
-    {
-      "id": "indeed:f63580466c1afcce",
-      "title": "Data Analyst II",
-      "company": "Regal Rexnord Corporation",
-      "location": "Manila, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T09:58:56+00:00",
-      "url": "https://regalrexnord.wd1.myworkdayjobs.com/en-US/Careers/job/Pasig-Manila-Philippines/Data-Analyst-II_R26_06740",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [
-        "SQL",
-        "Python"
-      ],
-      "summary": "Work Model: You’ll work in a hybrid model, onsite at your designated Regal Rexnord location, with flexibility to work remotely. ____________________ Position Summary: We are looking for a curious…"
-    },
-    {
-      "id": "indeed:f0e44aa8cda5e474",
-      "title": "Data Analyst",
-      "company": "Haring Manok",
-      "location": "Legazpi, Philippines",
-      "pay": "From PHP 14,400 a month",
-      "posted_at": "2026-12-15T09:25:06+00:00",
-      "url": "https://ph.indeed.com/job/data-analyst-f0e44aa8cda5e474",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Graduate of Animal Science or any allied courses With at least work experience in poultry(broiler/ breeder) Highly analytical With sense of urgency With leadership skills With good communications…"
     }
   ],
   "seen": {
