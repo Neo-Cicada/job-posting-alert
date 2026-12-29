@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 353,
-    "jsearch": 369,
-    "linkedin": 352
+    "indeed": 354,
+    "jsearch": 370,
+    "linkedin": 353
   },
   "last_fetch": {
     "himalayas": "2026-12-29T12:07:31.406897+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-29T12:07:31.406897+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-29T12:07:31.406897+00:00",
-    "weworkremotely": "2026-12-29T12:07:31.406897+00:00"
+    "remoteok": "2026-12-29T13:07:29.863693+00:00",
+    "weworkremotely": "2026-12-29T13:07:29.863693+00:00"
   },
   "pending": [],
   "recent": [
@@ -785,40 +785,6 @@
       "level": "Entry level",
       "tags": [],
       "summary": "Role Description: We are looking for a software or cloud service engineer to develop, optimize, and troubleshoot components for a Leading IT Technology Speech Runtime and Speech Service while…"
-    },
-    {
-      "id": "linkedin:4476858281",
-      "title": "Data Analytics & Data Science (For Pooling)",
-      "company": "Unilab, Inc.",
-      "location": "Mandaluyong, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T12:07:47.886072+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/data-analytics-data-science-for-pooling-at-unilab-inc-4476858281",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Join Unilab's Data Analytics & AI Talent Pool Are you passionate about transforming data into meaningful business insights? At Unilab, we're continuously building our network of data and digital…"
-    },
-    {
-      "id": "linkedin:4502655345",
-      "title": "Cost Data Analyst",
-      "company": "Aboitiz Foods",
-      "location": "Iligan, Northern Mindanao, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T12:07:37.865548+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/cost-data-analyst-at-aboitiz-foods-4502655345",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Company Description Aboitiz Foods is an integrated regional food and agribusiness company dedicated to creating a high-performance culture anchored on our time-honored values of Integrity, Teamwork…"
     }
   ],
   "seen": {
