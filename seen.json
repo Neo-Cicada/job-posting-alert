@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 347,
-    "jsearch": 363,
-    "linkedin": 346
+    "indeed": 348,
+    "jsearch": 364,
+    "linkedin": 347
   },
   "last_fetch": {
     "himalayas": "2026-12-29T06:07:28.604655+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-29T06:07:28.604655+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-29T07:07:31.794078+00:00",
-    "weworkremotely": "2026-12-29T07:07:31.794078+00:00"
+    "remoteok": "2026-12-29T07:38:07.985579+00:00",
+    "weworkremotely": "2026-12-29T07:38:07.985579+00:00"
   },
   "pending": [],
   "recent": [
@@ -993,40 +993,6 @@
         "Company events"
       ],
       "summary": "Job Title: Junior Data Analyst - Operations Department: Operations Location: One Esplanade Building Reports to: Senior Operations Manager Job Summary The Junior Data Analyst will assist in…"
-    },
-    {
-      "id": "linkedin:4493615651",
-      "title": "Data Analyst, Collections",
-      "company": "Kredivo Group",
-      "location": "Manila, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T07:07:45.829057+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/data-analyst-collections-at-kredivo-group-4493615651",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Associate",
-      "tags": [],
-      "summary": "Job Summary The Collection Analyst is responsible for developing, monitoring, and optimizing collection strategies to improve portfolio performance and maximize recoveries. This role partners closely…"
-    },
-    {
-      "id": "linkedin:4501437434",
-      "title": "Junior Data Analyst",
-      "company": "Comrise",
-      "location": "Taguig, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T07:07:45.829057+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/junior-data-analyst-at-comrise-4501437434",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Entry level",
-      "tags": [],
-      "summary": "The Data Analyst will be responsible for cleaning compensation data at a micro and macro-level, loading data into local systems, generating validation reports, and providing job match…"
     }
   ],
   "seen": {
@@ -1048,7 +1014,6 @@
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation": "2026-12-25T03:07:39.150727+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation": "2026-12-25T03:07:39.150727+00:00",
     "himalayas:https://himalayas.app/companies/searadar/jobs/data-analyst": "2026-12-26T06:07:31.373949+00:00",
-    "jobicy:150994": "2026-12-22T07:07:55.545006+00:00",
     "jobicy:170600": "2026-12-23T07:07:36.148097+00:00",
     "jobicy:171269": "2026-12-24T23:07:32.099635+00:00",
     "jobicy:171832": "2026-12-26T17:07:32.326916+00:00",
@@ -1059,7 +1024,6 @@
     "canonical|c rust graphics and windowing system software engineer mir": "2026-12-24T23:07:32.099635+00:00",
     "canonical|cloud engineering manager": "2026-12-26T17:07:32.326916+00:00",
     "canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels": "2026-12-26T17:07:32.326916+00:00",
-    "canonical|software engineer secure container images": "2026-12-22T07:07:55.545006+00:00",
     "g2i inc|software engineer aerospace ai task creation": "2026-12-25T03:07:39.150727+00:00",
     "g2i inc|software engineer bioinformatics ai task creation": "2026-12-25T12:07:32.732297+00:00",
     "g2i inc|software engineer chemistry and materials science ai task creation": "2026-12-25T03:07:39.150727+00:00",
