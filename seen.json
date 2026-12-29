@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 349,
-    "jsearch": 365,
-    "linkedin": 348
+    "indeed": 350,
+    "jsearch": 366,
+    "linkedin": 349
   },
   "last_fetch": {
-    "himalayas": "2026-12-29T06:07:28.604655+00:00",
+    "himalayas": "2026-12-29T09:07:34.170402+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-29T08:07:27.625246+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-29T08:07:27.625246+00:00",
-    "weworkremotely": "2026-12-29T08:07:27.625246+00:00"
+    "remoteok": "2026-12-29T09:07:34.170402+00:00",
+    "weworkremotely": "2026-12-29T09:07:34.170402+00:00"
   },
   "pending": [],
   "recent": [
@@ -928,71 +928,6 @@
       "level": null,
       "tags": [],
       "summary": "Graduate of Animal Science or any allied courses With at least work experience in poultry(broiler/ breeder) Highly analytical With sense of urgency With leadership skills With good communications…"
-    },
-    {
-      "id": "indeed:fcca21e6f22e7eb9",
-      "title": "Marketing AI Engineer",
-      "company": "Officium BPO",
-      "location": "Fort Bonifacio 1201 P00, Philippines",
-      "pay": "PHP 100,000 a month",
-      "posted_at": "2026-12-15T09:01:55+00:00",
-      "url": "https://ph.indeed.com/job/marketing-ai-engineer-fcca21e6f22e7eb9",
-      "source": "Indeed",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [
-        "Bachelor's",
-        "JavaScript",
-        "Company events",
-        "Pay raise",
-        "Python"
-      ],
-      "summary": "Position Description: Marketing AI Engineer (End-to-End Marketing AI Infrastructure) Role Overview We are looking for a hands-on Marketing AI Engineer responsible for designing, building, and…"
-    },
-    {
-      "id": "indeed:ac96324626c3157e",
-      "title": "Cost Data Analyst",
-      "company": "Pilmico Foods Corporation",
-      "location": "Iligan 9200 P10, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T08:42:52+00:00",
-      "url": "https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000167105948-cost-data-analyst",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [
-        "Bachelor's"
-      ],
-      "summary": "Company Description Aboitiz Foods is an integrated regional food and agribusiness company dedicated to creating a high-performance culture anchored on our time-honored values of Integrity, Teamwork…"
-    },
-    {
-      "id": "indeed:e47791ee9277f360",
-      "title": "Junior Data Analyst- Operations",
-      "company": "Woofy Incorporated",
-      "location": "Pasay, Philippines",
-      "pay": "PHP 30,000 - PHP 32,000 a month",
-      "posted_at": "2026-12-15T08:22:09+00:00",
-      "url": "https://ph.indeed.com/job/junior-data-analyst-operations-e47791ee9277f360",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [
-        "Free parking",
-        "Promotion to permanent employee",
-        "Additional leave",
-        "SQL",
-        "Company events"
-      ],
-      "summary": "Job Title: Junior Data Analyst - Operations Department: Operations Location: One Esplanade Building Reports to: Senior Operations Manager Job Summary The Junior Data Analyst will assist in…"
     }
   ],
   "seen": {
