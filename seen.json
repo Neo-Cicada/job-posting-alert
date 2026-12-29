@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 362,
-    "jsearch": 378,
-    "linkedin": 361
+    "indeed": 363,
+    "jsearch": 379,
+    "linkedin": 362
   },
   "last_fetch": {
-    "himalayas": "2026-12-29T18:07:32.167248+00:00",
+    "himalayas": "2026-12-29T21:07:31.281758+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-29T20:07:32.125410+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-29T20:25:17.404471+00:00",
-    "weworkremotely": "2026-12-29T20:25:17.404471+00:00"
+    "remoteok": "2026-12-29T21:07:31.281758+00:00",
+    "weworkremotely": "2026-12-29T21:07:31.281758+00:00"
   },
   "pending": [],
   "recent": [
@@ -640,23 +640,6 @@
       "level": "Senior",
       "tags": [],
       "summary": "As vCluster Labs’ Senior Software Engineer (Backend), you aren’t just writing code; you are defining the future of tenant isolation."
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/careerteam-llc/jobs/software-engineer-remote",
-      "title": "Software Engineer - Remote",
-      "company": "CareerTEAM, LLC",
-      "location": "Philippines",
-      "pay": "PHP 30,000–90,000/mo",
-      "posted_at": "2026-12-15T21:04:03+00:00",
-      "url": "https://himalayas.app/companies/careerteam-llc/jobs/software-engineer-remote?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": "Mid-level",
-      "tags": [],
-      "summary": "Job Title: Software Engineer - Remote Level: Mid-Level Location: Manila, Cebu, Davao (aside from Remote) Work Hours: Night Shift (10PM - 7am PHT) Pay Band: Php 30,000 - 90,000 It’s not just about the…"
     }
   ],
   "seen": {
