@@ -5,10 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 346,
-    "jsearch": 362,
-    "linkedin": 345,
-    "remoteok": 1
+    "indeed": 347,
+    "jsearch": 363,
+    "linkedin": 346
   },
   "last_fetch": {
     "himalayas": "2026-12-29T06:07:28.604655+00:00",
@@ -16,8 +15,8 @@
     "jobicy": "2026-12-29T06:07:28.604655+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-29T02:07:34.048071+00:00",
-    "weworkremotely": "2026-12-29T06:07:28.604655+00:00"
+    "remoteok": "2026-12-29T07:07:31.794078+00:00",
+    "weworkremotely": "2026-12-29T07:07:31.794078+00:00"
   },
   "pending": [],
   "recent": [
@@ -1028,63 +1027,6 @@
       "level": "Entry level",
       "tags": [],
       "summary": "The Data Analyst will be responsible for cleaning compensation data at a micro and macro-level, loading data into local systems, generating validation reports, and providing job match…"
-    },
-    {
-      "id": "indeed:51cfa4a9b5b0e9fb",
-      "title": "Data Analyst I - Finance & ERP",
-      "company": "ADEC Innovations",
-      "location": "Muntinlupa, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T06:23:18+00:00",
-      "url": "https://ph.indeed.com/job/data-analyst-i-finance-erp-51cfa4a9b5b0e9fb",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [
-        "Accounts receivable",
-        "Accounts payable",
-        "Additional leave",
-        "Company Christmas gift",
-        "Health insurance"
-      ],
-      "summary": "The Data Analyst I – Finance & ERP is primarily responsible for the timely and accurate delivery of Financial Reports, Accounts Payable and Accounts Receivable tasks, timely collections via email…"
-    },
-    {
-      "id": "linkedin:4500383241",
-      "title": "Financial Reporting - Data Analyst",
-      "company": "Macquarie Group",
-      "location": "Manila, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T06:07:45.829057+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/financial-reporting-data-analyst-at-macquarie-group-4500383241",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Join our Commodities and Global Markets business and ensure that data is accurately and appropriately maintained for compliance with global regulations and internal policies with regards to…"
-    },
-    {
-      "id": "linkedin:4501422867",
-      "title": "Junior AI Engineer",
-      "company": "Comrise",
-      "location": "Taguig, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T06:07:40.722229+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/junior-ai-engineer-at-comrise-4501422867",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Associate",
-      "tags": [],
-      "summary": "We are looking for a Junior AI Engineer to help design, build and implement AI-powered solutions that address real business needs. Working alongside experienced AI Engineers and the Tech Lead, you…"
     }
   ],
   "seen": {
