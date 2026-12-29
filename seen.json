@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 359,
-    "jsearch": 375,
-    "linkedin": 358
+    "indeed": 360,
+    "jsearch": 376,
+    "linkedin": 359
   },
   "last_fetch": {
     "himalayas": "2026-12-29T18:07:32.167248+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-29T18:07:32.167248+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-29T18:07:32.167248+00:00",
-    "weworkremotely": "2026-12-29T18:07:32.167248+00:00"
+    "remoteok": "2026-12-29T19:07:27.947968+00:00",
+    "weworkremotely": "2026-12-29T19:07:27.947968+00:00"
   },
   "pending": [],
   "recent": [
@@ -657,100 +657,6 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "Job Title: Software Engineer - Remote Level: Mid-Level Location: Manila, Cebu, Davao (aside from Remote) Work Hours: Night Shift (10PM - 7am PHT) Pay Band: Php 30,000 - 90,000 It’s not just about the…"
-    },
-    {
-      "id": "indeed:bd046205c9a037f9",
-      "title": "Data Analyst | On-site",
-      "company": "XtendOps Philippines Inc.",
-      "location": "Cebu City, Philippines",
-      "pay": "From PHP 40,000 a month",
-      "posted_at": "2026-12-15T18:42:12+00:00",
-      "url": "https://ph.indeed.com/job/data-analyst-site-bd046205c9a037f9",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [
-        "Company Christmas gift",
-        "Health insurance",
-        "SQL",
-        "Bachelor's",
-        "Company events"
-      ],
-      "summary": "Job description A Data Analyst in supports operations by transforming complex data into clear insights that drive performance and client satisfaction. The role involves managing large datasets…"
-    },
-    {
-      "id": "indeed:eba78b51a95e4c57",
-      "title": "HR Master Data Analyst",
-      "company": "Our Clients",
-      "location": "Pasay, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T18:29:18+00:00",
-      "url": "https://pm-consulting-5.careers-page.com/jobs/964abed9-be81-4530-8a36-fa5ff27fca21?utm_medium=free_job_board&utm_source=indeed",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [
-        "Master's",
-        "Bachelor's"
-      ],
-      "summary": "Role Overview We are hiring for an HR Master Data Analyst (SAP SuccessFactors) to keep employee and organizational records dependable and up to date across HR platforms. In this role, you will…"
-    },
-    {
-      "id": "linkedin:4502710756",
-      "title": "Cost Data Analyst",
-      "company": "Aboitiz Foods",
-      "location": "Iligan, Northern Mindanao, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T18:07:45.829057+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/cost-data-analyst-at-aboitiz-foods-4502710756",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Associate",
-      "tags": [],
-      "summary": "Company Description Aboitiz Foods is an integrated regional food and agribusiness company dedicated to creating a high-performance culture anchored on our time-honored values of Integrity, Teamwork…"
-    },
-    {
-      "id": "linkedin:4484644143",
-      "title": "Financial Data Analyst",
-      "company": "Analog Devices",
-      "location": "Taguig, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T18:07:45.829057+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/financial-data-analyst-at-analog-devices-4484644143",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "About Analog Devices Analog Devices, Inc. (NASDAQ: ADI) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent Edge. ADI combines…"
-    },
-    {
-      "id": "linkedin:4486101810",
-      "title": "Senior Cloud Engineer",
-      "company": "ECLARO",
-      "location": "Quezon City, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T18:07:43.185954+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/senior-cloud-engineer-at-eclaro-4486101810",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "OTHER",
-      "work_setup": null,
-      "level": "Entry level",
-      "tags": [],
-      "summary": "JOB IDENTIFICATION Position Title : Senior Cloud Engineer REPORTING RELATIONSHIPS Reports To: Brandon Battles Supervises: N/A Interfaces With: N/A DETAILS OF DUTIES AND RESPONSIBILITIES About the…"
     }
   ],
   "seen": {
