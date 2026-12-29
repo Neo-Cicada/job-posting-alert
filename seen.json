@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 342,
-    "jsearch": 358,
-    "linkedin": 341
+    "indeed": 343,
+    "jsearch": 359,
+    "linkedin": 342
   },
   "last_fetch": {
-    "himalayas": "2026-12-28T21:07:33.671594+00:00",
+    "himalayas": "2026-12-29T00:07:33.311153+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-28T22:56:26.404921+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-28T23:07:33.448882+00:00",
-    "weworkremotely": "2026-12-28T23:07:33.448882+00:00"
+    "remoteok": "2026-12-29T00:07:33.311153+00:00",
+    "weworkremotely": "2026-12-29T00:07:33.311153+00:00"
   },
   "pending": [],
   "recent": [
@@ -1285,79 +1285,6 @@
         "Bachelor's"
       ],
       "summary": "Position: Support Officer (Medical Analyst) Qualifications: - Bachelor's degree in Analytics, Data Science, Statistics, Mathematics, or a related discipline; equivalent relevant experience or a…"
-    },
-    {
-      "id": "jsearch:Pe0KsDqXLiI71qrDAAAAAA==",
-      "title": "Remote Data Analyst: Growth & Strategy Insights",
-      "company": "Client Accelerators",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T00:00:00+00:00",
-      "url": "https://www.jobleads.com/ph/job/remote-data-analyst-growth-strategy-insights--philippines--e31fdd03682c79eb91e722337e0cbcc2f",
-      "source": "JobLeads via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Client Accelerators is seeking a data analyst to turn raw data into objective insights that drive revenue growth across Finance, Operations, Sales, Marketing, and Creative. You will deliver…"
-    },
-    {
-      "id": "jsearch:PtXW_DJAaPQ9ZYj2AAAAAA==",
-      "title": "Remote ML & Data Science Engineer: LLM Pipelines",
-      "company": "The Decision Lab",
-      "location": "Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T00:00:00+00:00",
-      "url": "https://www.jobleads.com/ph/job/remote-ml-data-science-engineer-llm-pipelines--philippines--ef096aed3f56bf0e3ad893a00b43d67e9",
-      "source": "JobLeads via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "The Decision Lab is seeking a skilled ML / Data Scientist to build end-to-end AI-native products. You will design and ship ML/LLM pipelines, evaluation systems, and data tooling that power client…"
-    },
-    {
-      "id": "jsearch:KCZRBWMp-EOJCcTjAAAAAA==",
-      "title": "Data Analyst: Customer Insights & Campaign Analytics",
-      "company": "Vertere Global Solutions, Inc.",
-      "location": "Makati City, Metro Manila",
-      "pay": null,
-      "posted_at": "2026-12-15T00:00:00+00:00",
-      "url": "https://www.jobleads.com/ph/job/data-analyst-customer-insights-campaign-analytics--makati--e6e38e21c8b39e53cd5dcd2b3ecc36f1a",
-      "source": "JobLeads via JSearch",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Vertere Global Solutions, Inc. is seeking a Data Analyst to support business and marketing initiatives through data analysis, customer profiling, campaign evaluation, and performance reporting. The…"
-    },
-    {
-      "id": "indeed:98dd5067d8709d59",
-      "title": "Data Analyst",
-      "company": "VGSI",
-      "location": "Pasig, Philippines",
-      "pay": "Up to PHP 80,000 a month",
-      "posted_at": "2026-12-14T23:49:16+00:00",
-      "url": "https://ph.indeed.com/job/data-analyst-98dd5067d8709d59",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [
-        "Promotion to permanent employee",
-        "Health insurance",
-        "Company events",
-        "Life insurance"
-      ],
-      "summary": "Data Analyst Salary offer depending on the level of experience Project Assignment Location: Rodriguez Jr. Avenue, Ugong, Pasig City Full onsite and Dayshift (Monday to Friday) Required Skills: at…"
     }
   ],
   "seen": {
