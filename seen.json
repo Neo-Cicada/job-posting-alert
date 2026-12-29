@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 356,
-    "jsearch": 372,
-    "linkedin": 355
+    "indeed": 357,
+    "jsearch": 373,
+    "linkedin": 356
   },
   "last_fetch": {
     "himalayas": "2026-12-29T15:07:35.070515+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-29T14:07:27.332731+00:00",
+    "jobicy": "2026-12-29T16:07:44.290440+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-29T15:07:35.070515+00:00",
-    "weworkremotely": "2026-12-29T15:07:35.070515+00:00"
+    "remoteok": "2026-12-29T16:07:44.290440+00:00",
+    "weworkremotely": "2026-12-29T16:07:44.290440+00:00"
   },
   "pending": [],
   "recent": [
@@ -751,40 +751,6 @@
       "level": "Entry level",
       "tags": [],
       "summary": "JOB IDENTIFICATION Position Title : Senior Cloud Engineer REPORTING RELATIONSHIPS Reports To: Brandon Battles Supervises: N/A Interfaces With: N/A DETAILS OF DUTIES AND RESPONSIBILITIES About the…"
-    },
-    {
-      "id": "linkedin:4494101798",
-      "title": "Software Engineer I",
-      "company": "ECLARO",
-      "location": "Taguig, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T16:07:28.789218+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/software-engineer-i-at-eclaro-4494101798",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "OTHER",
-      "work_setup": null,
-      "level": "Entry level",
-      "tags": [],
-      "summary": "Role: Software Engineer I We are seeking a highly skilled backend developer to join our team. The ideal candidate will have experience in .NET Core, Azure, microservices, SQL, and AKS. In this role…"
-    },
-    {
-      "id": "linkedin:4501487343",
-      "title": "Software Engineer",
-      "company": "CSI Interfusion",
-      "location": "Quezon City, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T15:07:36.039258+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/software-engineer-at-csi-interfusion-4501487343",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Entry level",
-      "tags": [],
-      "summary": "Role Description: We are looking for a software or cloud service engineer to develop, optimize, and troubleshoot components for a Leading IT Technology Speech Runtime and Speech Service while…"
     }
   ],
   "seen": {
