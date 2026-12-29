@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 352,
-    "jsearch": 368,
-    "linkedin": 351
+    "indeed": 353,
+    "jsearch": 369,
+    "linkedin": 352
   },
   "last_fetch": {
-    "himalayas": "2026-12-29T09:07:34.170402+00:00",
+    "himalayas": "2026-12-29T12:07:31.406897+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-29T10:07:32.701142+00:00",
+    "jobicy": "2026-12-29T12:07:31.406897+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-29T11:07:30.233036+00:00",
-    "weworkremotely": "2026-12-29T11:07:30.233036+00:00"
+    "remoteok": "2026-12-29T12:07:31.406897+00:00",
+    "weworkremotely": "2026-12-29T12:07:31.406897+00:00"
   },
   "pending": [],
   "recent": [
@@ -819,78 +819,6 @@
       "level": null,
       "tags": [],
       "summary": "Company Description Aboitiz Foods is an integrated regional food and agribusiness company dedicated to creating a high-performance culture anchored on our time-honored values of Integrity, Teamwork…"
-    },
-    {
-      "id": "indeed:18f79a872f4692bc",
-      "title": "AMC Data Analyst Consultant",
-      "company": "Concentrix",
-      "location": "Makati, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T11:13:57+00:00",
-      "url": "https://cnx.wd1.myworkdayjobs.com/external_global/job/PHL-Makati-City---Glorietta/AMC-Data-Analyst-Consultant_R1789711?source=Indeed",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [
-        "SQL",
-        "Bachelor's",
-        "Python"
-      ],
-      "summary": "Seeking a senior level Data Analyst with demonstrated problem solving expertise and practical experience designing, analyzing, and supporting both OLTP and OLAP systems. Role Fit & Experience (Screen…"
-    },
-    {
-      "id": "linkedin:4500713150",
-      "title": "ITSM Data Analyst",
-      "company": "New York Global Consultants Inc. (NYGCI)",
-      "location": "Muntinlupa City, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T11:07:45.829057+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/itsm-data-analyst-at-new-york-global-consultants-inc-nygci-4500713150",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Entry level",
-      "tags": [],
-      "summary": "Role: ITSM Data Analyst Location: Alabang Muntinlupa Work Set up: Hybrid/3x week RTO Schedule: Shift / On call Job Description: PRIMARY RESPONSIBILITIES Govern and support ITIL Incident, Service…"
-    },
-    {
-      "id": "linkedin:4500702354",
-      "title": "Data Analyst II",
-      "company": "Regal Rexnord",
-      "location": "Pasig, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T11:07:45.829057+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/data-analyst-ii-at-regal-rexnord-4500702354",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [],
-      "summary": "Work Model: You’ll work in a hybrid model, onsite at your designated Regal Rexnord location, with flexibility to work remotely. ____________________ Position Summary We are looking for a curious…"
-    },
-    {
-      "id": "linkedin:4494904206",
-      "title": "Data Analyst",
-      "company": "Comrise",
-      "location": "Taguig, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T11:07:45.829057+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/data-analyst-at-comrise-4494904206",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Contract",
-      "work_setup": null,
-      "level": "Associate",
-      "tags": [],
-      "summary": "Responsibilities Research, collect, organize and present data in Excel and/or use the company's proprietary software Conduct analysis (e.g. market pay benchmarking analysis) following specific…"
     }
   ],
   "seen": {
