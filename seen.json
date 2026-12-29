@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 343,
-    "jsearch": 359,
-    "linkedin": 342
+    "indeed": 344,
+    "jsearch": 360,
+    "linkedin": 343
   },
   "last_fetch": {
     "himalayas": "2026-12-29T00:07:33.311153+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-28T22:56:26.404921+00:00",
+    "jobicy": "2026-12-29T01:07:30.184558+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-29T00:07:33.311153+00:00",
-    "weworkremotely": "2026-12-29T00:07:33.311153+00:00"
+    "remoteok": "2026-12-29T01:07:30.184558+00:00",
+    "weworkremotely": "2026-12-29T01:07:30.184558+00:00"
   },
   "pending": [],
   "recent": [
@@ -1245,46 +1245,6 @@
       "level": "Mid-Senior level",
       "tags": [],
       "summary": "The Job: The Senior Software Engineer will work on the design, development, and testing of business applications. The ideal candidate will have strong Java development experience, be able to…"
-    },
-    {
-      "id": "indeed:a3c9d139c6fc9c72",
-      "title": "Data Sciencetist | Project based",
-      "company": "NISPI",
-      "location": "Ortigas, Philippines",
-      "pay": "PHP 120,000 - PHP 130,000 a month",
-      "posted_at": "2026-12-15T00:31:20+00:00",
-      "url": "https://ph.indeed.com/job/data-sciencetist-project-based-a3c9d139c6fc9c72",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [
-        "SQL",
-        "Bachelor's",
-        "Python"
-      ],
-      "summary": "Work Arrangement: Hybrid – 3 Days Onsite / 2 Days WFH We are looking for an experienced Data Scientist with a strong background in advanced analytics, statistical modeling, and machine learning to…"
-    },
-    {
-      "id": "indeed:5318b01ba1104e89",
-      "title": "Junior Data Analyst - Open to Fresh Graduates",
-      "company": "Vital Kinetcs (Physical Therapy Clinic)",
-      "location": "Makati, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T00:24:04+00:00",
-      "url": "https://ph.indeed.com/job/junior-data-analyst-open-fresh-graduates-5318b01ba1104e89",
-      "source": "Indeed",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": null,
-      "tags": [
-        "Bachelor's"
-      ],
-      "summary": "Position: Support Officer (Medical Analyst) Qualifications: - Bachelor's degree in Analytics, Data Science, Statistics, Mathematics, or a related discipline; equivalent relevant experience or a…"
     }
   ],
   "seen": {
