@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 363,
-    "jsearch": 379,
-    "linkedin": 362
+    "indeed": 364,
+    "jsearch": 380,
+    "linkedin": 363
   },
   "last_fetch": {
     "himalayas": "2026-12-29T21:07:31.281758+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-29T20:07:32.125410+00:00",
+    "jobicy": "2026-12-29T22:07:31.007192+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-29T21:07:31.281758+00:00",
-    "weworkremotely": "2026-12-29T21:07:31.281758+00:00"
+    "remoteok": "2026-12-29T22:07:31.007192+00:00",
+    "weworkremotely": "2026-12-29T22:07:31.007192+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "jobicy:173223",
+      "title": "Senior Software Engineer",
+      "company": "Convera",
+      "location": "APAC",
+      "pay": null,
+      "posted_at": "2026-12-29T19:06:33+00:00",
+      "url": "https://jobicy.com/jobs/173223-senior-software-engineer",
+      "source": "Jobicy",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "Senior Software Engineer- (Data Engineering, AWS & MLOPs) Core skills: AWS, Snowflake, data ingestion, data transformation, SQL, MLOps and Python Location: Pune, India (Work from home) Role Overview…"
+    },
     {
       "id": "jobicy:171844",
       "title": "Cloud Engineering Manager",
@@ -664,13 +681,15 @@
     "jobicy:170600": "2026-12-23T07:07:36.148097+00:00",
     "jobicy:171269": "2026-12-24T23:07:32.099635+00:00",
     "jobicy:171832": "2026-12-26T17:07:32.326916+00:00",
-    "jobicy:171844": "2026-12-26T17:07:32.326916+00:00"
+    "jobicy:171844": "2026-12-26T17:07:32.326916+00:00",
+    "jobicy:173223": "2026-12-29T22:07:31.007192+00:00"
   },
   "sent_posts": {
     "asg company|senior software engineer solutions architect": "2026-12-24T00:07:32.762932+00:00",
     "canonical|c rust graphics and windowing system software engineer mir": "2026-12-24T23:07:32.099635+00:00",
     "canonical|cloud engineering manager": "2026-12-26T17:07:32.326916+00:00",
     "canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels": "2026-12-26T17:07:32.326916+00:00",
+    "convera|senior software engineer": "2026-12-29T22:07:31.007192+00:00",
     "g2i inc|software engineer aerospace ai task creation": "2026-12-25T03:07:39.150727+00:00",
     "g2i inc|software engineer bioinformatics ai task creation": "2026-12-25T12:07:32.732297+00:00",
     "g2i inc|software engineer chemistry and materials science ai task creation": "2026-12-25T03:07:39.150727+00:00",
