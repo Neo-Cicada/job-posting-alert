@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 344,
-    "jsearch": 360,
-    "linkedin": 343
+    "indeed": 345,
+    "jsearch": 361,
+    "linkedin": 344
   },
   "last_fetch": {
     "himalayas": "2026-12-29T00:07:33.311153+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-29T01:07:30.184558+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-29T01:07:30.184558+00:00",
-    "weworkremotely": "2026-12-29T01:07:30.184558+00:00"
+    "remoteok": "2026-12-29T02:07:34.048071+00:00",
+    "weworkremotely": "2026-12-29T02:07:34.048071+00:00"
   },
   "pending": [],
   "recent": [
@@ -1228,23 +1228,6 @@
         "Fixed term"
       ],
       "summary": "Willing to work full onsite in Makati Role: Adoption Analyst What they do tracks adoption after each release (Usage, errors, help requests) and flags where support is needed. Must have: - Adoption…"
-    },
-    {
-      "id": "linkedin:4501410446",
-      "title": "Senior Software Engineer (Java)",
-      "company": "The Japan Research Institute, Limited, Philippine Branch",
-      "location": "Makati, National Capital Region, Philippines",
-      "pay": null,
-      "posted_at": "2026-12-15T02:07:28.789218+00:00",
-      "url": "https://ph.linkedin.com/jobs/view/senior-software-engineer-java-at-the-japan-research-institute-limited-philippine-branch-4501410446",
-      "source": "LinkedIn",
-      "remote": false,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": null,
-      "level": "Mid-Senior level",
-      "tags": [],
-      "summary": "The Job: The Senior Software Engineer will work on the design, development, and testing of business applications. The ideal candidate will have strong Java development experience, be able to…"
     }
   ],
   "seen": {
