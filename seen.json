@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 373,
-    "jsearch": 389,
-    "linkedin": 372
+    "indeed": 374,
+    "jsearch": 390,
+    "linkedin": 373
   },
   "last_fetch": {
     "himalayas": "2026-12-30T06:07:31.214139+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-30T06:07:31.214139+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-30T07:07:32.687830+00:00",
-    "weworkremotely": "2026-12-30T07:07:32.687830+00:00"
+    "remoteok": "2026-12-30T07:11:15.966983+00:00",
+    "weworkremotely": "2026-12-30T07:11:15.966983+00:00"
   },
   "pending": [],
   "recent": [
@@ -661,7 +661,6 @@
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation": "2026-12-25T03:07:39.150727+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation": "2026-12-25T03:07:39.150727+00:00",
     "himalayas:https://himalayas.app/companies/searadar/jobs/data-analyst": "2026-12-26T06:07:31.373949+00:00",
-    "jobicy:170600": "2026-12-23T07:07:36.148097+00:00",
     "jobicy:171269": "2026-12-24T23:07:32.099635+00:00",
     "jobicy:171832": "2026-12-26T17:07:32.326916+00:00",
     "jobicy:171844": "2026-12-26T17:07:32.326916+00:00",
@@ -689,7 +688,6 @@
     "g2i inc|software engineer robotics and manufacturing ai task creation": "2026-12-25T03:07:39.150727+00:00",
     "g2i inc|software engineer systems compilers and runtimes ai task creation": "2026-12-25T03:07:39.150727+00:00",
     "g2i inc|software engineer weather and climate ai task creation": "2026-12-25T03:07:39.150727+00:00",
-    "lightspeed commerce|customer insights data analyst permanent work from home": "2026-12-23T07:07:36.148097+00:00",
     "searadar|data analyst": "2026-12-26T06:07:31.373949+00:00"
   }
 }
