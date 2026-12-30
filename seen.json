@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 369,
-    "jsearch": 385,
-    "linkedin": 368
+    "indeed": 370,
+    "jsearch": 386,
+    "linkedin": 369
   },
   "last_fetch": {
     "himalayas": "2026-12-30T03:07:39.596457+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-30T02:07:30.575558+00:00",
+    "jobicy": "2026-12-30T04:07:46.835721+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-30T03:07:39.596457+00:00",
-    "weworkremotely": "2026-12-30T03:07:39.596457+00:00"
+    "remoteok": "2026-12-30T04:07:46.835721+00:00",
+    "weworkremotely": "2026-12-30T04:07:46.835721+00:00"
   },
   "pending": [],
   "recent": [
@@ -640,23 +640,6 @@
         "Python"
       ],
       "summary": "Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners…"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482",
-      "title": "Senior Software Engineer (Backend)",
-      "company": "vCluster Labs",
-      "location": "Worldwide",
-      "pay": "EUR 60,000–125,000/yr",
-      "posted_at": "2026-12-16T03:32:16+00:00",
-      "url": "https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": "Senior",
-      "tags": [],
-      "summary": "As vCluster Labs’ Senior Software Engineer (Backend), you aren’t just writing code; you are defining the future of tenant isolation."
     }
   ],
   "seen": {
