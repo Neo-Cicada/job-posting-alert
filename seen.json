@@ -5,9 +5,9 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 385,
-    "jsearch": 401,
-    "linkedin": 384
+    "indeed": 386,
+    "jsearch": 402,
+    "linkedin": 385
   },
   "last_fetch": {
     "himalayas": "2026-12-30T18:07:28.542800+00:00",
@@ -15,8 +15,8 @@
     "jobicy": "2026-12-30T18:07:28.542800+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-30T18:07:28.542800+00:00",
-    "weworkremotely": "2026-12-30T18:07:28.542800+00:00"
+    "remoteok": "2026-12-30T19:07:52.648199+00:00",
+    "weworkremotely": "2026-12-30T19:07:52.648199+00:00"
   },
   "pending": [],
   "recent": [
@@ -657,29 +657,6 @@
         "design"
       ],
       "summary": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing…"
-    },
-    {
-      "id": "weworkremotely:https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1",
-      "title": "Senior Software Engineer",
-      "company": "Collaboration.Ai",
-      "location": "Anywhere in the World, United States of America",
-      "pay": null,
-      "posted_at": "2026-12-16T18:35:56+00:00",
-      "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "source": "We Work Remotely",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [
-        "Docker",
-        "GraphQL",
-        "Java",
-        "PostgreSQL",
-        "Python"
-      ],
-      "summary": "Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners…"
     }
   ],
   "seen": {
