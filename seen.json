@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 382,
-    "jsearch": 398,
-    "linkedin": 381
+    "indeed": 383,
+    "jsearch": 399,
+    "linkedin": 382
   },
   "last_fetch": {
     "himalayas": "2026-12-30T15:07:31.803954+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-30T14:07:31.462376+00:00",
+    "jobicy": "2026-12-30T16:07:32.388217+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-30T15:07:31.803954+00:00",
-    "weworkremotely": "2026-12-30T15:07:31.803954+00:00"
+    "remoteok": "2026-12-30T16:07:32.388217+00:00",
+    "weworkremotely": "2026-12-30T16:07:32.388217+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "jobicy:173461",
+      "title": "Software Engineer II, Risk Engineering",
+      "company": "Flex",
+      "location": "Anywhere",
+      "pay": "USD 120,000–175,000/yr",
+      "posted_at": "2026-12-30T11:17:10+00:00",
+      "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
+      "source": "Jobicy",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around…"
+    },
     {
       "id": "jobicy:173223",
       "title": "Senior Software Engineer",
@@ -36,6 +53,29 @@
       "level": "Senior",
       "tags": [],
       "summary": "Senior Software Engineer- (Data Engineering, AWS & MLOPs) Core skills: AWS, Snowflake, data ingestion, data transformation, SQL, MLOps and Python Location: Pune, India (Work from home) Role Overview…"
+    },
+    {
+      "id": "remoteok:1139578",
+      "title": "Founding Software Engineer",
+      "company": "Neuroscale AI",
+      "location": null,
+      "pay": "$150,000–$200,000/yr",
+      "posted_at": "2026-12-29T16:01:06+00:00",
+      "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "source": "Remote OK",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": null,
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [
+        "dev",
+        "design",
+        "saas",
+        "react",
+        "redis"
+      ],
+      "summary": "About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and…"
     },
     {
       "id": "jobicy:171844",
@@ -664,7 +704,8 @@
     "jobicy:171269": "2026-12-24T23:07:32.099635+00:00",
     "jobicy:171832": "2026-12-26T17:07:32.326916+00:00",
     "jobicy:171844": "2026-12-26T17:07:32.326916+00:00",
-    "jobicy:173223": "2026-12-29T22:07:31.007192+00:00"
+    "jobicy:173223": "2026-12-29T22:07:31.007192+00:00",
+    "jobicy:173461": "2026-12-30T16:07:32.388217+00:00"
   },
   "sent_posts": {
     "asg company|senior software engineer solutions architect": "2026-12-24T00:07:32.762932+00:00",
@@ -672,6 +713,7 @@
     "canonical|cloud engineering manager": "2026-12-26T17:07:32.326916+00:00",
     "canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels": "2026-12-26T17:07:32.326916+00:00",
     "convera|senior software engineer": "2026-12-29T22:07:31.007192+00:00",
+    "flex|software engineer ii risk engineering": "2026-12-30T16:07:32.388217+00:00",
     "g2i inc|software engineer aerospace ai task creation": "2026-12-25T03:07:39.150727+00:00",
     "g2i inc|software engineer bioinformatics ai task creation": "2026-12-25T12:07:32.732297+00:00",
     "g2i inc|software engineer chemistry and materials science ai task creation": "2026-12-25T03:07:39.150727+00:00",
