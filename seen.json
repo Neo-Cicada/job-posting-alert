@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 394,
-    "jsearch": 410,
-    "linkedin": 393
+    "indeed": 395,
+    "jsearch": 411,
+    "linkedin": 394
   },
   "last_fetch": {
-    "himalayas": "2026-12-31T00:07:32.764582+00:00",
+    "himalayas": "2026-12-31T03:07:49.638767+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2026-12-31T02:07:30.651306+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-31T02:07:30.651306+00:00",
-    "weworkremotely": "2026-12-31T02:07:30.651306+00:00"
+    "remoteok": "2026-12-31T03:07:49.638767+00:00",
+    "weworkremotely": "2026-12-31T03:07:49.638767+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation",
+      "title": "Full-Stack Software Engineer (TypeScript, React & Automation)",
+      "company": "Luudo LLC",
+      "location": "Worldwide",
+      "pay": "USD 15–20/hr",
+      "posted_at": "2026-12-30T23:06:37+00:00",
+      "url": "https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Part-time",
+      "work_setup": "Remote",
+      "level": "Mid-level",
+      "tags": [],
+      "summary": "Remote • 20 hours per week • USD $15–$20 per hour • One-month paid trial Luudo builds software and manages websites for small businesses."
+    },
     {
       "id": "jobicy:173461",
       "title": "Software Engineer II, Risk Engineering",
@@ -676,6 +693,7 @@
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-robotics-and-manufacturing-ai-task-creation": "2026-12-25T03:07:39.150727+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation": "2026-12-25T03:07:39.150727+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation": "2026-12-25T03:07:39.150727+00:00",
+    "himalayas:https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation": "2026-12-31T03:07:49.638767+00:00",
     "himalayas:https://himalayas.app/companies/searadar/jobs/data-analyst": "2026-12-26T06:07:31.373949+00:00",
     "jobicy:171269": "2026-12-24T23:07:32.099635+00:00",
     "jobicy:171832": "2026-12-26T17:07:32.326916+00:00",
@@ -705,6 +723,7 @@
     "g2i inc|software engineer robotics and manufacturing ai task creation": "2026-12-25T03:07:39.150727+00:00",
     "g2i inc|software engineer systems compilers and runtimes ai task creation": "2026-12-25T03:07:39.150727+00:00",
     "g2i inc|software engineer weather and climate ai task creation": "2026-12-25T03:07:39.150727+00:00",
+    "luudo llc|full stack software engineer typescript react automation": "2026-12-31T03:07:49.638767+00:00",
     "searadar|data analyst": "2026-12-26T06:07:31.373949+00:00"
   }
 }
