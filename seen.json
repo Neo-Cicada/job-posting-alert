@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 391,
-    "jsearch": 407,
-    "linkedin": 390
+    "indeed": 392,
+    "jsearch": 408,
+    "linkedin": 391
   },
   "last_fetch": {
-    "himalayas": "2026-12-30T21:07:30.811100+00:00",
+    "himalayas": "2026-12-31T00:07:32.764582+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-30T22:07:30.232925+00:00",
+    "jobicy": "2026-12-31T00:07:32.764582+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-30T23:07:30.116171+00:00",
-    "weworkremotely": "2026-12-30T23:07:30.116171+00:00"
+    "remoteok": "2026-12-31T00:07:32.764582+00:00",
+    "weworkremotely": "2026-12-31T00:07:32.764582+00:00"
   },
   "pending": [],
   "recent": [
@@ -660,7 +660,6 @@
     }
   ],
   "seen": {
-    "himalayas:https://himalayas.app/companies/asg-company/jobs/senior-software-engineer-solutions-architect": "2026-12-24T00:07:32.762932+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-aerospace-ai-task-creation": "2026-12-25T03:07:39.150727+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation": "2026-12-25T12:07:32.732297+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation": "2026-12-25T03:07:39.150727+00:00",
@@ -685,7 +684,6 @@
     "jobicy:173461": "2026-12-30T16:07:32.388217+00:00"
   },
   "sent_posts": {
-    "asg company|senior software engineer solutions architect": "2026-12-24T00:07:32.762932+00:00",
     "canonical|c rust graphics and windowing system software engineer mir": "2026-12-24T23:07:32.099635+00:00",
     "canonical|cloud engineering manager": "2026-12-26T17:07:32.326916+00:00",
     "canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels": "2026-12-26T17:07:32.326916+00:00",
