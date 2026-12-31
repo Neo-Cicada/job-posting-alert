@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 397,
-    "jsearch": 413,
-    "linkedin": 396
+    "indeed": 398,
+    "jsearch": 414,
+    "linkedin": 397
   },
   "last_fetch": {
-    "himalayas": "2026-12-31T03:07:49.638767+00:00",
+    "himalayas": "2026-12-31T06:07:30.042834+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-31T04:07:28.603965+00:00",
+    "jobicy": "2026-12-31T06:07:30.042834+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-31T05:07:48.005816+00:00",
-    "weworkremotely": "2026-12-31T05:07:48.005816+00:00"
+    "remoteok": "2026-12-31T06:07:30.042834+00:00",
+    "weworkremotely": "2026-12-31T06:07:30.042834+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "jobicy:173681",
+      "title": "Software Engineer- Agentic AI & Integrations",
+      "company": "WIN Home Inspection",
+      "location": "APAC",
+      "pay": null,
+      "posted_at": "2026-12-31T01:52:22+00:00",
+      "url": "https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2",
+      "source": "Jobicy",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": null,
+      "tags": [],
+      "summary": "ABOUT THE ROLE WIN is seeking highly skilled, hands-on Software Engineers to help build innovative digital applications, AI-powered solutions, and scalable technology platforms. WIN is investing…"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation",
       "title": "Full-Stack Software Engineer (TypeScript, React & Automation)",
@@ -655,25 +672,6 @@
         "senior"
       ],
       "summary": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and…"
-    },
-    {
-      "id": "remoteok:1139082",
-      "title": "Senior Software Engineer (UI/UX)",
-      "company": "FinStrat Management",
-      "location": "Asia",
-      "pay": null,
-      "posted_at": "2026-12-17T05:20:06+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
-      "source": "Remote OK",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [
-        "design"
-      ],
-      "summary": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing…"
     }
   ],
   "seen": {
@@ -699,7 +697,8 @@
     "jobicy:171832": "2026-12-26T17:07:32.326916+00:00",
     "jobicy:171844": "2026-12-26T17:07:32.326916+00:00",
     "jobicy:173223": "2026-12-29T22:07:31.007192+00:00",
-    "jobicy:173461": "2026-12-30T16:07:32.388217+00:00"
+    "jobicy:173461": "2026-12-30T16:07:32.388217+00:00",
+    "jobicy:173681": "2026-12-31T06:07:30.042834+00:00"
   },
   "sent_posts": {
     "canonical|c rust graphics and windowing system software engineer mir": "2026-12-24T23:07:32.099635+00:00",
@@ -724,6 +723,7 @@
     "g2i inc|software engineer systems compilers and runtimes ai task creation": "2026-12-25T03:07:39.150727+00:00",
     "g2i inc|software engineer weather and climate ai task creation": "2026-12-25T03:07:39.150727+00:00",
     "luudo llc|full stack software engineer typescript react automation": "2026-12-31T03:07:49.638767+00:00",
-    "searadar|data analyst": "2026-12-26T06:07:31.373949+00:00"
+    "searadar|data analyst": "2026-12-26T06:07:31.373949+00:00",
+    "win home inspection|software engineer agentic ai integrations": "2026-12-31T06:07:30.042834+00:00"
   }
 }
