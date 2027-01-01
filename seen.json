@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 441,
-    "jsearch": 457,
-    "linkedin": 440
+    "indeed": 442,
+    "jsearch": 458,
+    "linkedin": 441
   },
   "last_fetch": {
     "himalayas": "2027-01-01T21:07:26.953845+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2027-01-01T20:07:24.531531+00:00",
+    "jobicy": "2027-01-01T22:07:23.141589+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2027-01-01T21:07:26.953845+00:00",
-    "weworkremotely": "2027-01-01T21:07:26.953845+00:00"
+    "remoteok": "2027-01-01T22:07:23.141589+00:00",
+    "weworkremotely": "2027-01-01T22:07:23.141589+00:00"
   },
   "pending": [],
   "recent": [
@@ -632,23 +632,6 @@
         "devops"
       ],
       "summary": "Job Summary: We are seeking a resource with 2-3 years’ experience, skilled L1 Engineer with good experience in Windows & Linux Server Operations and Microsoft Azure. The candidate will support…"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications",
-      "title": "AI Engineer (LLM Applications)",
-      "company": "Wansom AI",
-      "location": "Worldwide",
-      "pay": null,
-      "posted_at": "2026-12-18T21:41:01+00:00",
-      "url": "https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": "Mid-level",
-      "tags": [],
-      "summary": "Build and evaluate the retrieval, drafting, and summarization systems behind Wansom AI’s legal research and Briefly’s automated court and regulatory coverage."
     }
   ],
   "seen": {
