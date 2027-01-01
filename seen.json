@@ -5,21 +5,38 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 423,
-    "jsearch": 439,
-    "linkedin": 422
+    "indeed": 424,
+    "jsearch": 440,
+    "linkedin": 423
   },
   "last_fetch": {
-    "himalayas": "2027-01-01T03:07:27.564120+00:00",
+    "himalayas": "2027-01-01T06:07:29.103977+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2027-01-01T04:07:30.830960+00:00",
+    "jobicy": "2027-01-01T06:07:29.103977+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2027-01-01T05:07:24.543320+00:00",
-    "weworkremotely": "2027-01-01T05:07:24.543320+00:00"
+    "remoteok": "2027-01-01T06:07:29.103977+00:00",
+    "weworkremotely": "2027-01-01T06:07:29.103977+00:00"
   },
   "pending": [],
   "recent": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/bjak/jobs/lead-software-engineer-1496258634",
+      "title": "Lead Software Engineer",
+      "company": "Bjak",
+      "location": "Philippines",
+      "pay": null,
+      "posted_at": "2027-01-01T04:12:18+00:00",
+      "url": "https://himalayas.app/companies/bjak/jobs/lead-software-engineer-1496258634?utm_source=api",
+      "source": "Himalayas",
+      "remote": true,
+      "always_allowed": false,
+      "job_type": "Full-time",
+      "work_setup": "Remote",
+      "level": "Senior",
+      "tags": [],
+      "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money."
+    },
     {
       "id": "jobicy:173681",
       "title": "Software Engineer- Agentic AI & Integrations",
@@ -652,6 +669,7 @@
     }
   ],
   "seen": {
+    "himalayas:https://himalayas.app/companies/bjak/jobs/lead-software-engineer-1496258634": "2027-01-01T06:07:29.103977+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation": "2026-12-25T12:07:32.732297+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation": "2026-12-25T12:07:32.732297+00:00",
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation": "2026-12-25T12:07:32.732297+00:00",
@@ -664,6 +682,7 @@
     "jobicy:173681": "2026-12-31T06:07:30.042834+00:00"
   },
   "sent_posts": {
+    "bjak|lead software engineer": "2027-01-01T06:07:29.103977+00:00",
     "canonical|cloud engineering manager": "2026-12-26T17:07:32.326916+00:00",
     "canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels": "2026-12-26T17:07:32.326916+00:00",
     "convera|senior software engineer": "2026-12-29T22:07:31.007192+00:00",
