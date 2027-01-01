@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 417,
-    "jsearch": 433,
-    "linkedin": 416
+    "indeed": 418,
+    "jsearch": 434,
+    "linkedin": 417
   },
   "last_fetch": {
-    "himalayas": "2026-12-31T21:07:31.528396+00:00",
+    "himalayas": "2027-01-01T00:07:26.982963+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2026-12-31T22:07:24.130321+00:00",
+    "jobicy": "2027-01-01T00:07:26.982963+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2026-12-31T23:07:26.849555+00:00",
-    "weworkremotely": "2026-12-31T23:07:26.849555+00:00"
+    "remoteok": "2027-01-01T00:07:26.982963+00:00",
+    "weworkremotely": "2027-01-01T00:07:26.982963+00:00"
   },
   "pending": [],
   "recent": [
@@ -649,29 +649,6 @@
       "level": "Senior",
       "tags": [],
       "summary": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds."
-    },
-    {
-      "id": "remoteok:1139116",
-      "title": "Senior Software Engineer AI Enablement",
-      "company": "NinjaOne",
-      "location": null,
-      "pay": null,
-      "posted_at": "2026-12-18T00:00:40+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
-      "source": "Remote OK",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [
-        "dev",
-        "design",
-        "customer support",
-        "exec",
-        "senior"
-      ],
-      "summary": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and…"
     }
   ],
   "seen": {
@@ -693,7 +670,6 @@
     "himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation": "2026-12-25T03:07:39.150727+00:00",
     "himalayas:https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation": "2026-12-31T03:07:49.638767+00:00",
     "himalayas:https://himalayas.app/companies/searadar/jobs/data-analyst": "2026-12-26T06:07:31.373949+00:00",
-    "jobicy:171269": "2026-12-24T23:07:32.099635+00:00",
     "jobicy:171832": "2026-12-26T17:07:32.326916+00:00",
     "jobicy:171844": "2026-12-26T17:07:32.326916+00:00",
     "jobicy:173223": "2026-12-29T22:07:31.007192+00:00",
@@ -701,7 +677,6 @@
     "jobicy:173681": "2026-12-31T06:07:30.042834+00:00"
   },
   "sent_posts": {
-    "canonical|c rust graphics and windowing system software engineer mir": "2026-12-24T23:07:32.099635+00:00",
     "canonical|cloud engineering manager": "2026-12-26T17:07:32.326916+00:00",
     "canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels": "2026-12-26T17:07:32.326916+00:00",
     "convera|senior software engineer": "2026-12-29T22:07:31.007192+00:00",
