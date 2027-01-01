@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 428,
-    "jsearch": 444,
-    "linkedin": 427
+    "indeed": 429,
+    "jsearch": 445,
+    "linkedin": 428
   },
   "last_fetch": {
     "himalayas": "2027-01-01T09:07:23.350282+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2027-01-01T08:07:25.655780+00:00",
+    "jobicy": "2027-01-01T10:07:25.632321+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2027-01-01T09:07:23.350282+00:00",
-    "weworkremotely": "2027-01-01T09:07:23.350282+00:00"
+    "remoteok": "2027-01-01T10:07:25.632321+00:00",
+    "weworkremotely": "2027-01-01T10:07:25.632321+00:00"
   },
   "pending": [],
   "recent": [
@@ -649,23 +649,6 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "Build and evaluate the retrieval, drafting, and summarization systems behind Wansom AI’s legal research and Briefly’s automated court and regulatory coverage."
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/finstrat-management/jobs/senior-software-engineer-ui-ux",
-      "title": "Senior Software Engineer (UI/UX)",
-      "company": "FinStrat Management",
-      "location": "Philippines, India",
-      "pay": null,
-      "posted_at": "2026-12-18T09:51:03+00:00",
-      "url": "https://himalayas.app/companies/finstrat-management/jobs/senior-software-engineer-ui-ux?utm_source=api",
-      "source": "Himalayas",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": "Full-time",
-      "work_setup": "Remote",
-      "level": "Senior",
-      "tags": [],
-      "summary": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds."
     }
   ],
   "seen": {
