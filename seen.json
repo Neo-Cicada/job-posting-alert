@@ -5,19 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 450,
-    "jobicy": 1,
-    "jsearch": 466,
-    "linkedin": 449
+    "indeed": 451,
+    "jsearch": 467,
+    "linkedin": 450
   },
   "last_fetch": {
     "himalayas": "2027-01-02T06:07:25.983073+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
-    "jobicy": "2027-01-02T04:07:24.605976+00:00",
+    "jobicy": "2027-01-02T07:01:16.631397+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2027-01-02T06:07:25.983073+00:00",
-    "weworkremotely": "2027-01-02T06:07:25.983073+00:00"
+    "remoteok": "2027-01-02T07:01:16.631397+00:00",
+    "weworkremotely": "2027-01-02T07:01:16.631397+00:00"
   },
   "pending": [],
   "recent": [
@@ -638,7 +637,6 @@
   "seen": {
     "himalayas:https://himalayas.app/companies/bjak/jobs/lead-software-engineer-1496258634": "2027-01-01T06:07:29.103977+00:00",
     "himalayas:https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation": "2026-12-31T03:07:49.638767+00:00",
-    "himalayas:https://himalayas.app/companies/searadar/jobs/data-analyst": "2026-12-26T06:07:31.373949+00:00",
     "jobicy:171832": "2026-12-26T17:07:32.326916+00:00",
     "jobicy:171844": "2026-12-26T17:07:32.326916+00:00",
     "jobicy:173223": "2026-12-29T22:07:31.007192+00:00",
@@ -652,7 +650,6 @@
     "convera|senior software engineer": "2026-12-29T22:07:31.007192+00:00",
     "flex|software engineer ii risk engineering": "2026-12-30T16:07:32.388217+00:00",
     "luudo llc|full stack software engineer typescript react automation": "2026-12-31T03:07:49.638767+00:00",
-    "searadar|data analyst": "2026-12-26T06:07:31.373949+00:00",
     "win home inspection|software engineer agentic ai integrations": "2026-12-31T06:07:30.042834+00:00"
   }
 }
