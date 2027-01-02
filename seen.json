@@ -5,18 +5,18 @@
   },
   "welcome_pending": [],
   "failures": {
-    "indeed": 456,
-    "jsearch": 472,
-    "linkedin": 455
+    "indeed": 457,
+    "jsearch": 473,
+    "linkedin": 456
   },
   "last_fetch": {
-    "himalayas": "2027-01-02T09:07:48.010187+00:00",
+    "himalayas": "2027-01-02T12:07:27.428135+00:00",
     "indeed": "2026-12-16T01:07:27.656805+00:00",
     "jobicy": "2027-01-02T11:07:27.236269+00:00",
     "jsearch": "2026-12-15T10:07:29.160314+00:00",
     "linkedin": "2026-12-16T02:07:26.259210+00:00",
-    "remoteok": "2027-01-02T11:07:27.236269+00:00",
-    "weworkremotely": "2027-01-02T11:07:27.236269+00:00"
+    "remoteok": "2027-01-02T12:07:27.428135+00:00",
+    "weworkremotely": "2027-01-02T12:07:27.428135+00:00"
   },
   "pending": [],
   "recent": [
@@ -613,25 +613,6 @@
       "level": "Mid-level",
       "tags": [],
       "summary": "We are looking for a Data Analyst (Online Marketing) to support data-driven decision-making across digital marketing initiatives."
-    },
-    {
-      "id": "remoteok:1139280",
-      "title": "Azure Cloud Engineer I",
-      "company": "Rackspace",
-      "location": "Asia",
-      "pay": null,
-      "posted_at": "2026-12-19T11:20:07+00:00",
-      "url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
-      "source": "Remote OK",
-      "remote": true,
-      "always_allowed": false,
-      "job_type": null,
-      "work_setup": "Remote",
-      "level": null,
-      "tags": [
-        "devops"
-      ],
-      "summary": "Job Summary: We are seeking a resource with 2-3 years’ experience, skilled L1 Engineer with good experience in Windows & Linux Server Operations and Microsoft Azure. The candidate will support…"
     }
   ],
   "seen": {
